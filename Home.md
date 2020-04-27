@@ -4,5 +4,29 @@ This page host the pitch, and directs you to all the project documentation.
 
 # Project Pitch
 
+## Team
+
+[work in progress] This section will present the team and each one's contribution.
+
+## Goals
+
+- Features
+- Subject
+- Price
+- Usability
+- Target User
+
+# Past and Ongoing Development
+
+## Components Research
+
+Here is the documentation for all the components used in this project
+
+
+
+
+
+
+
 
 
