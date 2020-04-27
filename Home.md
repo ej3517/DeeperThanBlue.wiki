@@ -20,7 +20,7 @@ This page host the pitch, and directs you to all the project documentation.
 
 ## Components Research
 
-Here is the documentation for all the components used in this project : [Components Research]
+Here is the documentation for all the components used in this project : [Components Research](https://github.com/ej3517/DeeperThanBlue/wiki/Components-Research)
 
 
 
