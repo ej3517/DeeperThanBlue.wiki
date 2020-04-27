@@ -20,7 +20,7 @@ This page host the pitch, and directs you to all the project documentation.
 
 ## Components Research
 
-Here is the documentation for all the components used in this project
+Here is the documentation for all the components used in this project : [Components Research]
 
 
 
