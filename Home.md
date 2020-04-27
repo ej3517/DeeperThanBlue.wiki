@@ -10,17 +10,17 @@ This page host the pitch, and directs you to all the project documentation.
 
 ## Goals
 
-- Features
-- Subject
-- Price
-- Usability
-- Target User
+- Features :
+- Subject :
+- Price :
+- Usability :
+- Target User :
 
 # Past and Ongoing Development
 
 ## User Interface Instruction
 
-Here are the instruction regarding the project software : [UI Instruction]()
+Here are the instruction regarding the project software : [UI Instruction](https://github.com/ej3517/DeeperThanBlue/wiki/User-Interface-Instruction)
 
 ## Components Research
 
