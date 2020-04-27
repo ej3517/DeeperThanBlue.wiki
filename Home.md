@@ -24,7 +24,7 @@ Here is the documentation for all the components used in this project : [Compone
 
 ## Meeting Archive 
 
-Here is the archive of all the meetings :
+Here is the archive of all the meetings : [Meeting Archive](https://github.com/ej3517/DeeperThanBlue/wiki/Meeting-Archive)
 
 
 
