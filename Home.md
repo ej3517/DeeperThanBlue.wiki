@@ -10,11 +10,15 @@ This page host the pitch, and directs you to all the project documentation.
 
 ## Goals
 
-- Features :
-- Subject :
-- Price :
-- Usability :
-- Target User :
+### Game Story Line
+
+[Word Doc Game Story Line](https://drive.google.com/file/d/1YCFD8-fHFRdWcvtIQ0mSTPTf2JzSMFxx/view?usp=sharing)
+
+### Features :
+### Subject :
+### Price :
+### Usability :
+### Target User :
 
 # Past and Ongoing Development
 
