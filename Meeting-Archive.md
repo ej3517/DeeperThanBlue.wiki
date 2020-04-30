@@ -34,4 +34,5 @@ The game should have the following features:
   * Uni/Degree
   * Update about the project and your contribution this week
   * What you plan on doing for next week
+* Present a solution idea
 
