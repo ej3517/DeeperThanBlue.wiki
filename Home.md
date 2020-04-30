@@ -39,6 +39,8 @@ Here are the instruction regarding the project software : [UI Instruction](https
 5. Treasure Chest:
 - 5£ - [Animated cartoon chest (more suitable for target audience)](https://assetstore.unity.com/packages/3d/environments/fantasy/animated-cartoon-treasure-chest-146757)
 - Free [Treasure chest opens and closes](https://assetstore.unity.com/packages/3d/props/interior/treasure-set-free-chest-72345) <br/>
+6. Boat:
+- [Cartoon boat](https://assetstore.unity.com/packages/3d/lowpoly-paper-boat-61369) <br/>
 
 ## Components Research
 
