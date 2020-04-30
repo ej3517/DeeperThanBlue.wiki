@@ -12,7 +12,7 @@ This page host the pitch, and directs you to all the project documentation.
 
 ### Game Story Line
 
-[Word Doc Game Story Line](https://drive.google.com/file/d/1YCFD8-fHFRdWcvtIQ0mSTPTf2JzSMFxx/view?usp=sharing)
+Add ideas on the Word Document of the Game story line: [Story Line](https://drive.google.com/file/d/1YCFD8-fHFRdWcvtIQ0mSTPTf2JzSMFxx/view?usp=sharing)
 
 ### Features :
 ### Subject :
