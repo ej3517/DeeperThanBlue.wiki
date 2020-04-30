@@ -24,6 +24,11 @@ Add ideas on the Word Document of the Game story line: [Story Line](https://driv
 
 ## User Interface Instruction
 
+### 3D Assets for Unity:
+- [Coral Reef](https://assetstore.unity.com/packages/3d/vegetation/plants/corals-153595)
+- Free [Simple Forest](https://assetstore.unity.com/packages/3d/environments/landscapes/low-poly-simple-nature-pack-162153)
+- Free [Simple Nature](https://assetstore.unity.com/packages/3d/environments/nature-starter-kit-2-52977)
+
 Here are the instruction regarding the project software : [UI Instruction](https://github.com/ej3517/DeeperThanBlue/wiki/User-Interface-Instruction)
 
 ## Components Research
