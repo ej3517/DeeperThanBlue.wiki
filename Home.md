@@ -42,6 +42,10 @@ Here are the instruction regarding the project software : [UI Instruction](https
 6. Boat:
 - [Cartoon boat](https://assetstore.unity.com/packages/3d/lowpoly-paper-boat-61369) <br/>
 
+### 2D Assets for Unity
+1. Maps
+- 15$ - [maps include volcano](https://assetstore.unity.com/packages/2d/environments/4-maps-2d-tiles-set-7728)
+
 ## Components Research
 
 Here is the documentation for all the components used in this project : [Components Research](https://github.com/ej3517/DeeperThanBlue/wiki/Components-Research)
