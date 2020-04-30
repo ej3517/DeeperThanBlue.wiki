@@ -2,6 +2,8 @@
 
 ## Meeting 1
 
+### Game
+
 Building an autonomous is no longer an option because we must work remotely. IBM would like to turn the project into ** Educative Video Game **. It would be addressed to 10-13 years old who must stay at home because of the lockdown.
 The game should have the following features:
 
@@ -16,5 +18,20 @@ The game should have the following features:
   * Presenting the damage of the board on a dashboard
   * Presenting the feeling of the player on a dashboard
 
-* Start with the game and maybe add some IoT like a LCD screen or a raspberry py, ...
- 
+* Start with the game and maybe add some IoT like a LCD screen or a raspberry py, ... if there is enough time
+
+* Advice to do a grader list of the game features to reduce the scope:
+  * What we want
+  * What we need
+  * What could be amazing
+
+* There is someone at IBM who has already worked with Watson to Unity, apparently we could get his contact details and ask some advices.
+
+### For Next time 
+
+* Everyone should do a video about himself
+  * Who we are 
+  * Uni/Degree
+  * Update about the project and your contribution this week
+  * What you plan on doing for next week
+
