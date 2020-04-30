@@ -36,6 +36,8 @@ Add ideas on the Word Document of the Game story line: [Story Line](https://driv
 4. TRASH:
 - 10$ - [Trash Debris](https://assetstore.unity.com/packages/3d/props/exterior/multiple-decal-trash-packs-8134)
 Here are the instruction regarding the project software : [UI Instruction](https://github.com/ej3517/DeeperThanBlue/wiki/User-Interface-Instruction)
+5. Treasure Chest:
+- Free [Treasure chest opens and closes](https://assetstore.unity.com/packages/3d/props/interior/treasure-set-free-chest-72345) <br/>
 
 ## Components Research
 
