@@ -50,7 +50,8 @@ Here is the archive of all the meetings : [Meeting Archive](https://github.com/e
 - [IBM older project](https://newsroom.ibm.com/2020-03-05-Sea-Trials-Begin-for-Mayflower-Autonomous-Ships-AI-Captain)
 - [UNITY EXAMPLE - HOW TO SIMULATE AND TRAIN AN IMAGE SET WITH UNITY](https://www.youtube.com/watch?v=E-uk9DtcOS8) 
 - [Github Tutorial - Tom Clarke](https://github.com/tomcl/HowToUseGitTJWC)
-- [Weather API + Unity GET] (https://openweathermap.org/current  https://docs.unity3d.com/ScriptReference/WWW.html)
+- [Weather API](https://openweathermap.org/current)
+- [Unity web GET](https://docs.unity3d.com/ScriptReference/WWW.html)
 
 
 
