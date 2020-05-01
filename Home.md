@@ -48,13 +48,12 @@ Here are the instruction regarding the project software : [UI Instruction](https
 - 25$ - [Material blocks - sand, grass, etc...](https://assetstore.unity.com/packages/2d/environments/2d-isometric-tile-starter-pack-27944)
 - 15$ - [Retro Pixel Landscape](https://assetstore.unity.com/packages/2d/environments/retro-pixel-landscapes-151539)<br/>
 
-## Components Research
-
 2. Corals 
 - 25$ - [Corals 2D](https://assetstore.unity.com/packages/2d/environments/2d-under-water-pack-handcrafted-art-49445) 
 
 Creating own assets using Adobe Illustrator - [from around 6.00 - 12.30](https://www.youtube.com/watch?v=t0d8fPEHaqY)
 
+## Components Research
 Here is the documentation for all the components used in this project : [Components Research](https://github.com/ej3517/DeeperThanBlue/wiki/Components-Research)
 
 ## Meeting Archive 
