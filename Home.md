@@ -49,6 +49,9 @@ Here are the instruction regarding the project software : [UI Instruction](https
 - 15$ - [Retro Pixel Landscape](https://assetstore.unity.com/packages/2d/environments/retro-pixel-landscapes-151539)
 ## Components Research
 
+2. Corals 
+- 25$ - [Corals 2D](https://assetstore.unity.com/packages/2d/environments/2d-under-water-pack-handcrafted-art-49445) 
+
 Here is the documentation for all the components used in this project : [Components Research](https://github.com/ej3517/DeeperThanBlue/wiki/Components-Research)
 
 ## Meeting Archive 
