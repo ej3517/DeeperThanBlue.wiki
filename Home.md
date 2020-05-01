@@ -62,7 +62,7 @@ Here is the archive of all the meetings : [Meeting Archive](https://github.com/e
 - [Github Tutorial - Tom Clarke](https://github.com/tomcl/HowToUseGitTJWC)
 - [Weather API](https://openweathermap.org/current)
 - [Unity web GET](https://docs.unity3d.com/ScriptReference/WWW.html)
-
+- [Github IBM examples with Watson and more](https://github.com/johnwalicki?tab=repositories)
 
 
 
