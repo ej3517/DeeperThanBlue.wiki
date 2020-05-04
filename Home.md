@@ -24,7 +24,7 @@ Add ideas on the Word Document of the Game story line: [Story Line](https://driv
 
 ## User Interface Instruction
 
-Here are the information regarding the project software, unity, the assets, ... : [UI Instruction](https://github.com/ej3517/DeeperThanBlue/wiki/User-Interface-Instruction)
+Here are the information regarding the project software, unity and the potential assets: [UI Instruction](https://github.com/ej3517/DeeperThanBlue/wiki/User-Interface-Instruction)
 
 ## Components Research
 Here is the documentation for all the components used in this project : [Components Research](https://github.com/ej3517/DeeperThanBlue/wiki/Components-Research)
