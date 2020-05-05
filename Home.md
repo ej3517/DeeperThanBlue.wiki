@@ -12,9 +12,7 @@ This page host the pitch, and directs you to all the project documentation.
 
 ### Game Story Line
 
-Add ideas on the Word Document of the Game story line: 
-- [Idea 1](https://drive.google.com/file/d/1YCFD8-fHFRdWcvtIQ0mSTPTf2JzSMFxx/view?usp=sharing)
-- [Idea 2](https://drive.google.com/drive/folders/1s_wPBAHZPzPMP5Z5o4wDBfBWer0rwzc_)
+Access to all the ideas files about the story line of the game:[Story Line](https://drive.google.com/drive/folders/1s_wPBAHZPzPMP5Z5o4wDBfBWer0rwzc_)
 
 ### Features :
 ### Subject :
