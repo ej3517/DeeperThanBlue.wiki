@@ -1,6 +1,6 @@
-# List of meetings
+# Week 1
 
-## Meeting 1
+## Meeting 1 With Jon Mc Namarra
 
 ### Game
 
