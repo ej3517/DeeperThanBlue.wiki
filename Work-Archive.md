@@ -64,12 +64,28 @@ The team decided to meet again, Tuesday 5th May, to bring completely different i
 
 ### Different ideas for the game
 
-- Arcade Game :
+#### Arcade Game:
 
-| What needs to be written                                            |
-| ------------------------------------------------------------------- |
-| Teaching Environnement : **Explanation**| 
-| Bus Idea : **Explanation** |
+#### Open world learning resource:
+
+A large open world map where students interact with Watson who will guide them to questions for them to complete. The questions will be placed around the map. The teacher can write down the questions or tasks and specify what kind of format they prefer, e.g. Multiple choice or text answers. Potentially also add questions that could be answered in groups. 
+
+If multiple players, Watson may you go and help someone else answer a question you have answered before or you have been able to answer similar questions. Also, a possibility for Watson to help by analysing the tone of the reply to make sure it comes across as clear and friendly.
+
+The aim is to use Watson as a kind of friendly helper to encourage and guide the students through their homework set by the teacher. If multiplayer is possible it will also there to help the students in how they communicate when trying to assist each other. 
+ 
+IBM APIs:
+* Watson assistant
+* Natural Language Understanding
+* API connect
+* Personality Insite?
+* Natural Language Classifier?
+* Other APIs:
+* Weather API
+* Natural Language generation API (IBM third party)
+* Microsoft Teams API?
+
+#### Bus Idea:
 
 ### Final Group Meeting 
 
