@@ -66,6 +66,8 @@ The team decided to meet again, Tuesday 5th May, to bring completely different i
 
 #### Arcade Game:
 
+![Arcade Game Story Line](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/Arcade-Game-Story-Line.gif)
+
 #### Open world learning resource:
 
 A large open world map where students interact with Watson who will guide them to questions for them to complete. The questions will be placed around the map. The teacher can write down the questions or tasks and specify what kind of format they prefer, e.g. Multiple choice or text answers. Potentially also add questions that could be answered in groups. 
