@@ -38,7 +38,7 @@ The game should have the following features:
 
 ## Personal Work
 
-| What to needs to be written                                         |
+| What needs to be written                                            |
 | ------------------------------------------------------------------- |
 | the tutorials we used                                               | 
 | Present the open idea and put the link to the google drive document |
@@ -56,16 +56,22 @@ The game should have the following features:
 
 ### Open Map idea
 
-- The idea/concept of open map game presents several issues (e.g implementation of IBM API) **Explain the details**
-- We decided to rethink the game concept itself.
+| What needs to be written                                            |
+| ------------------------------------------------------------------- |
+| The idea/concept of open map game presents several issues (e.g implementation of IBM API)| 
+| We decided to rethink the game concept itself |
 
 ### Different ideas for the game
 
 - Arcade Game :
 
-- Teaching Environnement : **Explanation**
-- Bus Idea : **Explanation**
+| What needs to be written                                            |
+| ------------------------------------------------------------------- |
+| Teaching Environnement : **Explanation**| 
+| Bus Idea : **Explanation** |
 
 ### Final Group Meeting 
 
-**Explain why we decided to move forward with the arcade game project**
+| What needs to be written                                            |
+| ------------------------------------------------------------------- |
+|**Explain why we decided to move forward with the arcade game project**| 
