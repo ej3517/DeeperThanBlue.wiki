@@ -38,10 +38,8 @@ The game should have the following features:
 
 ## Personal Work
 
-<span style="color: red;">
-- tutorials used
+<span style="color: red;">tutorials used</span>
 - open map game idea
-</span>
 
 # Week 2
 
