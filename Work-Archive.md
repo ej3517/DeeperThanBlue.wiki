@@ -4,7 +4,7 @@
 
 ### Game
 
-Building an autonomous is no longer an option because we must work remotely. IBM would like to turn the project into ** Educative Video Game **. It would be addressed to 10-13 years old who must stay at home because of the lockdown.
+Building an autonomous is no longer an option because we must work remotely. IBM would like to turn the project into **Educative Video Game**. It would be addressed to 10-13 years old who must stay at home because of the lockdown.
 The game should have the following features:
 
 * The use of Watson to adapt the Game to the player 
@@ -38,8 +38,10 @@ The game should have the following features:
 
 ## Personal Work
 
+<span style="color: red;">
 - tutorials used
 - open map game idea
+</span>
 
 # Week 2
 
