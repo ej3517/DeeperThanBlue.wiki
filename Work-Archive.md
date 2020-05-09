@@ -62,7 +62,7 @@ After careful consideration and a further discussion with our supervisor, it bec
 
 The team decided to meet again, Tuesday 5th May, to bring completely different ideas which would still help the communities during the COVID-19 crisis. 
 
-### Different ideas for the game
+### Different New ideas for the game
 
 #### Arcade Game
 <br />
