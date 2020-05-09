@@ -36,3 +36,4 @@ The game should have the following features:
   * What you plan on doing for next week
 * Present a solution idea
 
+## Personal Work
