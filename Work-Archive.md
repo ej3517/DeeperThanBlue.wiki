@@ -56,10 +56,11 @@ The game should have the following features:
 
 ### Open Map idea
 
-| What needs to be written                                            |
-| ------------------------------------------------------------------- |
-| The idea/concept of open map game presents several issues (e.g implementation of IBM API)| 
-| We decided to rethink the game concept itself |
+![Open Map Game](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/open%20map%20game.png)
+
+After careful consideration and a further discussion with our supervisor, it became evident that to have a full functioning game as initially planned, at the least the one aimed at start, might be over ambitious in the timeframe given. Besides, the game does not seem interactive enough and we lack enough ideas to use the IBM APIs in this type of game. 
+
+The team decided to meet again, Tuesday 5th May, to bring completely different ideas which would still help the communities during the COVID-19 crisis. 
 
 ### Different ideas for the game
 
