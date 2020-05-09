@@ -54,7 +54,7 @@ The game should have the following features:
 
 ## Personnal Work
 
-### Open Map idea
+### Issues with the Open Map idea
 
 ![Open Map Game](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/open%20map%20game.png)
 
@@ -64,9 +64,8 @@ The team decided to meet again, Tuesday 5th May, to bring completely different i
 
 ### Different ideas for the game
 
-#### Arcade Game:
-
-
+#### Arcade Game
+\n
 
 ![Arcade Game Story Line](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/Arcade-Game-Story-Line.gif)
 
