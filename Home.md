@@ -31,7 +31,7 @@ Here is the documentation for all the components used in this project : [Compone
 
 ## Work Archive 
 
-Here is the archive of what have been done during each week : [Work Archive](https://github.com/ej3517/DeeperThanBlue/wiki/Meeting-Archive)
+Here is the archive of what have been done during each week : [Work Archive](https://github.com/ej3517/DeeperThanBlue/wiki/Work-Archive)
 
 # Interesting Links 
 
