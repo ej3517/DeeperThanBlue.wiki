@@ -54,16 +54,16 @@ The game should have the following features:
 
 ### Open Map idea
 
-- The idea/concept of open map game presents several issues (e.g implementation of IBM API) ** Explain the details**
+- The idea/concept of open map game presents several issues (e.g implementation of IBM API) **Explain the details**
 - We decided to rethink the game concept itself.
 
 ### Different ideas for the game
 
 - Arcade Game :
 
-- Teaching Environnement : ** Explanation **
-- Bus Idea : ** Explanation **
+- Teaching Environnement : **Explanation**
+- Bus Idea : **Explanation**
 
 ### Final Group Meeting 
 
-** Explain why we decided to move forward with the arcade game project **
+**Explain why we decided to move forward with the arcade game project**
