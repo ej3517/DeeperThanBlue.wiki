@@ -37,3 +37,33 @@ The game should have the following features:
 * Present a solution idea
 
 ## Personal Work
+
+- tutorials used
+- open map game idea
+
+# Week 2
+
+## Meeting 1 with Ayush Bhandari
+
+### Advices:
+- We should use StackOverflow if we have have very specific questions.
+- We should create a Word document on google drive so we can share our our on going work with both instructors. 
+- Contact Mc Namarra for addition information on the project description.
+
+## Personnal Work
+
+### Open Map idea
+
+- The idea/concept of open map game presents several issues (e.g implementation of IBM API) ** Explain the details**
+- We decided to rethink the game concept itself.
+
+### Different ideas for the game
+
+- Arcade Game :
+
+- Teaching Environnement : ** Explanation **
+- Bus Idea : ** Explanation **
+
+### Final Group Meeting 
+
+** Explain why we decided to move forward with the arcade game project **
