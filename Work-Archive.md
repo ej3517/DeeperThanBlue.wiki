@@ -40,6 +40,7 @@ The game should have the following features:
 
 <span style="color: red;">tutorials used</span>
 - open map game idea
+<span style="color:blue">some *This is Blue italic.* text</span>
 
 # Week 2
 
