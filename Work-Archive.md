@@ -38,10 +38,10 @@ The game should have the following features:
 
 ## Personal Work
 
-```python
-tutorials used
-open map game idea
-```
+| What to needs to be written                                         |
+| ------------------------------------------------------------------- |
+| the tutorials we used                                               | 
+| Present the open idea and put the link to the google drive document |
 
 # Week 2
 
