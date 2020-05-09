@@ -38,9 +38,10 @@ The game should have the following features:
 
 ## Personal Work
 
-<span style="color: red;">tutorials used</span>
-- open map game idea
-<span style="color:blue">some *This is Blue italic.* text</span>
+```python
+tutorials used
+open map game idea
+```
 
 # Week 2
 
