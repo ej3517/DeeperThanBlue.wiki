@@ -29,7 +29,7 @@ Here are the information regarding the project software, unity and the potential
 ## Components Research
 Here is the documentation for all the components used in this project : [Components Research](https://github.com/ej3517/DeeperThanBlue/wiki/Components-Research)
 
-## Meeting Archive 
+## Week Archive 
 
 Here is the archive of all the meetings : [Meeting Archive](https://github.com/ej3517/DeeperThanBlue/wiki/Meeting-Archive)
 
