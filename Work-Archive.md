@@ -38,10 +38,14 @@ The game should have the following features:
 
 ## Personal Work
 
-| What needs to be written                                            |
-| ------------------------------------------------------------------- |
-| the tutorials we used                                               | 
-| Present the open idea and put the link to the google drive document |
+The first week consisted in becoming familiar with the Unity Software and researched possible resources for the project. All team members looked for online tutorials classes about Unity and different resources shared them to the group. Here are few examples: 
+
+- [How to simulate and train an image set with Unity](https://www.youtube.com/watch?v=E-uk9DtcOS8) 
+- [Github Tutorial - Tom Clarke](https://github.com/tomcl/HowToUseGitTJWC)
+- [Weather API](https://openweathermap.org/current)
+- [Unity web GET](https://docs.unity3d.com/ScriptReference/WWW.html)
+- [Github IBM examples with Watson and more](https://github.com/johnwalicki?tab=repositories)
+- [Flappy Bird Unity tutorial](https://www.youtube.com/watch?v=b5Wpni9KPik)              
 
 # Week 2
 
