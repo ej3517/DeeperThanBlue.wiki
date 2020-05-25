@@ -31,13 +31,20 @@ This is the main scene where the user play the game.
 
 Work in progress
 
+# Camera
+
+A Camera is a device through which the player views the world.
+A screen space point is defined in pixels. The bottom-left of the screen is (0,0); the right-top is (pixelWidth,pixelHeight). The z position is in world units from the Camera.
+
+A world space point is defined in global coordinates (for example, Transform.position).
+
 # Fish move
 
 **Definition of Game Objects** : GameObjects are the fundamental objects in Unity that represent characters, props and scenery. They do not accomplish much in themselves but they act as containers for Components, which implement the real functionality.
 
-The Fish is the GameObject, the main character, that the user can control. It contains a **Rigidbody2d** which puts it under the control of the physics engine. By itself, this means that the avatar will be affected by gravity and can be controlled from scripts using forces. By adding the appropriate collider component, the sprite will also respond to collisions with other sprites. 
+The **Fish** is the GameObject, the main character, that the user can control. It contains a **Rigidbody2d** which puts it under the control of the physics engine. By itself, this means that the avatar will be affected by gravity and can be controlled from scripts using forces. By adding the appropriate collider component, the sprite will also respond to collisions with other sprites. 
 
-Here the Fish movement is constrains to the vertical axis. While playing it falls naturally and by pressing the adequate key, its **Velocity** varies to make is move upward.
+Here the **Fish** movement is constrains to the vertical axis. While playing it falls naturally and by pressing the space bar, its **Velocity** varies to make is move upward.
 
 ```c#
 private void Jump()
@@ -46,13 +53,22 @@ private void Jump()
     }
 ```
 
+During the game the gravity of the **Fish** is inverted for certain cases. Pressing the space bat will result in downward movement.
+
 # How is the ground generated
+
+The game is designed so that the **Fish** remains in the centre of the scene and everything else moves horizontally from the left to the right. It gives the illusion that the **Fish** is moving forward.
+
+The ground is composed of 2 types of objects, **Pipe** and **Reef**. Different types create a more lively environment. 
+
+![Ground](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/Reef_Pipe.png)
+
 
 # How the back ground created 
 
 # Spawning of the floating objects
 
-Once the bird location boundaries are defined the floating objects are spawned based on probability rules:
+Once the **Fish** location boundaries are defined the floating objects are spawned based on probability rules:
 The floating objects are spawned at random frequency **f**. **f** follows a uniform distribution between **f1** and **f2** to make the game unpredictable. **f1** and **f2** evolve along the game to increase the difficulty.
 
 Then the type of floating object spawned is also chosen based on a probability distribution. To perform the selection we generate a uniformly generated float “randomSelector” between 0..1.
