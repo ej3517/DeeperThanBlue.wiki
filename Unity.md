@@ -47,7 +47,7 @@ Then the type of floating object spawned is also chosen based on a probability d
 - Speed Ring —> 25% ->0.70 <= randomSelector < 0.95 —> Speed Ring
 - Deadly Question —> 5% -> 0.95 <= randomSelector < 1 —> Deadly Question 
 
-```python 
+```c# 
 private void HandleFloatingObjectSpawning()
     {
         spawnFloatingTimer -= Time.deltaTime;
