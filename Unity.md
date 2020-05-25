@@ -1,8 +1,24 @@
 # Different Scene 
-- Main Menu
-- Loading
-- Game Scene
-- Leaderboard 
+
+**Definition** : Scenes contain the environments and menus of your game. Think of each unique Scene file as a unique level. In each Scene, you place your environments, obstacles, and decorations, essentially designing and building your game in pieces.
+
+Our game is currently composed of 4 Scenes:
+
+## Main Menu
+
+![Main Menu](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/MainMenuScene.png)
+
+## Loading
+
+![Loading Scene](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/LoadingScene.png)
+
+## Game Scene
+
+![Game Scene](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/GameScene.png)
+
+## Leaderboard 
+
+Work in progress
 
 # Bird move
 
