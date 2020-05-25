@@ -22,9 +22,9 @@ Access to all the ideas files about the story line of the game:[Story Line](http
 
 # Past and Ongoing Development
 
-## User Interface Instruction
+## Unity
 
-Here are the information regarding the project software, unity and the potential assets: [UI Instruction](https://github.com/ej3517/DeeperThanBlue/wiki/User-Interface-Instruction)
+All the decisions made, explanation of the C# code, the the potential game games assets, ... :[Unity](https://github.com/ej3517/DeeperThanBlue/wiki/User-Interface-Instruction)
 
 ## Components Research
 Here is the documentation for all the components used in this project : [Components Research](https://github.com/ej3517/DeeperThanBlue/wiki/Components-Research)
