@@ -57,12 +57,33 @@ During the game the gravity of the **Fish** is inverted for certain cases. Press
 
 # How is the ground generated
 
+## Description
+
 The game is designed so that the **Fish** remains in the centre of the scene and everything else moves horizontally from the left to the right. It gives the illusion that the **Fish** is moving forward.
 
 The ground is composed of 2 types of objects, **Pipe** and **Reef**. Different types create a more lively environment. 
 
-![Ground](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/Reef_Pipe.png)
+![Ground](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/Ground.png)
 
+## Explanation
+
+### The ground GameObject are created beyond the left bound of the camera
+
+The createdGapPipes() calls the prefabs (pf) of the **Pipe** and the **Reef** and create a GameObject
+
+```c#
+public static void CreatePipes()
+{
+   Transform pipe = Instantiate(GameAssets.GetInstance().pfPipe);
+   pipe.position = new Vector3(xPosition, yPosition);
+}
+
+public static void CreateReefs()
+{
+   Transform reef = Instantiate(GameAssets.GetInstance().pfReef);
+   reef.position = new Vector3(xPosition, yPosition);
+}
+```
 
 # How the back ground created 
 
