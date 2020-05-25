@@ -39,16 +39,40 @@ Work in progress
 
 # Spawning of the floating objects
 
-Once the bounds are set up the floating objects are spawned with respect to probability distribution:
-The floating objects are spawned at random frequency ( f follow a uniform distribution between f1 = 1/0.8 =1.25 and f2 = 1/1.2= 0.8333) -> unpredictability
-The type of object spawned is chosen based on probability -> unpredictability
-- Trash —> 70% 
-- Speed Ring —> 25%
-- Deadly Question —> 5%
-To perform the selection we generate a uniformly generated float “randomSelector” between 0..1.
-- 0 <= randomSelector < 0.70 —> Trash
-- 0.70 <= randomSelector < 0.95 —> Speed Ring
-- 0.95 <= randomSelector < 1 —> Deadly Question 
+Once the bird location boundaries are defined the floating objects are spawned based on probability rules:
+The floating objects are spawned at random frequency **f**. **f** follows a uniform distribution between **f1** and **f2** to make the game unpredictable. **f1** and **f2** evolve along the game to increase the difficulty.
+
+Then the type of floating object spawned is also chosen based on a probability distribution. To perform the selection we generate a uniformly generated float “randomSelector” between 0..1.
+- Trash —> 70% —> 0 <= randomSelector < 0.70 —> Trash
+- Speed Ring —> 25% ->0.70 <= randomSelector < 0.95 —> Speed Ring
+- Deadly Question —> 5% -> 0.95 <= randomSelector < 1 —> Deadly Question 
+
+```python 
+private void HandleFloatingObjectSpawning()
+    {
+        spawnFloatingTimer -= Time.deltaTime;
+        if (spawnFloatingTimer < 0)
+        {
+            spawnFloatingTimer = spawnFloatingTimerMax + Random.Range(-0.2f, 0.2f);
+            randomSelector = Random.Range(0f, 1f);
+            if (0f <= randomSelector && randomSelector < 0.70f) // Trash
+            {
+                HandleObstacles.CreateGarbage(garbageList);
+            }
+            else if (0.70f <= randomSelector && randomSelector < 0.95f) // Speed Ring
+            {
+                HandleSpeedRing.CreateSpeedRing(MyGlobals.SPAWN_X_POSITION + birdScript.transform.position.x, speedRingList);
+            }
+            else // Deadly Question
+            {
+                float minHeight = 10f;
+                float maxHeight = 40f;
+                float height = Random.Range(minHeight, maxHeight);
+                HandleQuestionBlob.SpawnQuestion(height/2 , MyGlobals.SPAWN_X_POSITION, questionBlobList);
+            }
+        }
+    }
+```
 
 # Question generation
 
