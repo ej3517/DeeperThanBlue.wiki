@@ -85,6 +85,29 @@ public static void CreateReefs()
 }
 ```
 
+### The ground GameObject are slowly shifted to the left.
+
+```c#
+public void Move(float speed)
+        {
+            reefTransform.position += new Vector3(-1, 0, 0) * speed * Time.deltaTime;
+        }
+```
+
+### until they are outside of the camera view and where they are destroyed
+
+```c#
+if (pipe.GetXPosition() < MyGlobals.DESTROY_X_POSITION)
+            {
+                pipe.DestroySelf();
+            }
+
+if (reef.GetXPosition() < MyGlobals.DESTROY_X_POSITION)
+            {
+                reef.DestroySelf();
+            }
+```
+
 # How the back ground created 
 
 # Spawning of the floating objects
