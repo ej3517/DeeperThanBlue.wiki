@@ -28,7 +28,7 @@ All the decisions made, explanation of the C# code, the the potential game games
 
 ## Database / Watson API
 
-All the decisions made on the database and :[Database/Watson API](https://github.com/ej3517/DeeperThanBlue/wiki/Unity)
+All the decisions made on the database and :[Database/Watson API](https://github.com/ej3517/DeeperThanBlue/wiki/Database---Watson-API)
 
 ## Possible Resources
 
