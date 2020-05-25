@@ -24,7 +24,7 @@ Access to all the ideas files about the story line of the game:[Story Line](http
 
 ## Unity
 
-All the decisions made, explanation of the C# code, the the potential game games assets, ... :[Unity](https://github.com/ej3517/DeeperThanBlue/wiki/User-Interface-Instruction)
+All the decisions made, explanation of the C# code, the the potential game games assets, ... :[Unity](https://github.com/ej3517/DeeperThanBlue/wiki/Unity)
 
 ## Possible Resources 
 Here is the documentation for all the possible resources that could be used for the project : [Possible Resources](https://github.com/ej3517/DeeperThanBlue/wiki/Possible-Resources)
