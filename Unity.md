@@ -6,13 +6,24 @@ Our game is currently composed of 4 Scenes:
 
 ## Main Menu
 
-![Main Menu](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/MainMenuScene.png)
+The player has here 3 options :
+- PLAY button : start playing the game
+- LEADERBOARD button : check his overall ranking and his weekly ranking
+- QUIT button : quit the game
+![Main Menu](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/MainMenuScene.png) 
 
 ## Loading
+
+This scene is here to warn the player that the app is running for different reasons : 
+- Calculation
+- fetching new questions
+- etc
 
 ![Loading Scene](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/LoadingScene.png)
 
 ## Game Scene
+
+This is the main scene where the user play the game.
 
 ![Game Scene](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/GameScene.png)
 
