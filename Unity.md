@@ -31,7 +31,20 @@ This is the main scene where the user play the game.
 
 Work in progress
 
-# Bird move
+# Fish move
+
+**Definition of Game Objects** : GameObjects are the fundamental objects in Unity that represent characters, props and scenery. They do not accomplish much in themselves but they act as containers for Components, which implement the real functionality.
+
+The Fish is the GameObject, the main character, that the user can control. It contains a **Rigidbody2d** which puts it under the control of the physics engine. By itself, this means that the avatar will be affected by gravity and can be controlled from scripts using forces. By adding the appropriate collider component, the sprite will also respond to collisions with other sprites. 
+
+Here the Fish movement is constrains to the vertical axis. While playing it falls naturally and by pressing the adequate key, its **Velocity** varies to make is move upward.
+
+```c#
+private void Jump()
+    {
+        birdrigidbody2D.velocity = Vector2.up * JUMP_AMOUNT; 
+    }
+```
 
 # How is the ground generated
 
