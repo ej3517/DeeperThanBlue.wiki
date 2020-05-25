@@ -108,7 +108,32 @@ if (reef.GetXPosition() < MyGlobals.DESTROY_X_POSITION)
             }
 ```
 
+### No waste of memory -> recycle your objects using prefabs.
+
+**Prefabs definition** : Unity’s Prefab system allows you to create, configure, and store a GameObject complete with all its components, property values, and child GameObjects as a reusable Asset. The Prefab Asset acts as a template from which you can create new Prefab instances in the Scene
+
+The game is somehow periodic as the **Pipes** and **Reefs** are continuously spawned. In order to optimise this a characteristic, GameObjects are created during the game using prefabs and destroy when they become useless to the game. As the result the number of GameObject on the scene is almost constant. It reduces the computational cost of the game while and running and prevents the Engine to encounter any memory limitation.
+
+### Colliders
+
+Both Pipes and Reefs are bounded by **2DColliders** that are triggered when never then come in contact with the **Fish Collider** in which case the gravity is inverted to force the player to be always in motion.
+
 # How the back ground created 
+
+The background is composed of a **Quad**, it is a a 3D GameObject that represents flat surfaces in Unity (a **Plane** could have been an alternative alternative).
+
+The Texture/Image associated to the **Background** is set to *Repeat Wrap Mode* which mean the texture will be tiling on the **Quad**. This mode will make the texture repeat itself infinitely if the size of the quad increases or if the offset changes. Here, the offset is incremented to shift the Texture to the left in order to animate the Background.
+
+```c#
+void Update()
+    {
+        material.mainTextureOffset += offset * Time.deltaTime;
+    }
+```
+
+Tiling in somehow tricky for custom images as the left and right bounds must be the same so the that the shift gives the illusion that the BackGround is an infinite. The final result is a scrolling repeating background that is actually static.
+
+
 
 # Spawning of the floating objects
 
