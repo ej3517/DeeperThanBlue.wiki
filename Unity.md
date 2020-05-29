@@ -179,3 +179,15 @@ private void HandleFloatingObjectSpawning()
 # Game Score
 
 # Game Over UI
+
+# Teacher Platform
+
+The teacher platform will be the central place in which the teacher or supervisor will be able to submit new questions for their students as well as keeping track of the students engagement.  
+
+![Form for teacher](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/formBasis.png)
+
+After submission, the teacher can head to the questions report and track the most hard working students from the class as well as the number of times each students participates in the game. 
+
+The management of this data is done with a local MongoDB framework database and a javascript local run server. At this stage, this local management approach is the easiest and most reliable to implement, however it is important to note a final solution would very likely host the servers on a Cloud based platform. 
+
+The link between the Unity Game and the local database will be made through an HTTP request to the 
