@@ -172,9 +172,77 @@ private void HandleFloatingObjectSpawning()
     }
 ```
 
-# Question generation
+# Question Generation
 
 # Boat Speed 
+
+# Coding Challenge
+## Blocks Area
+[Currently under development]
+
+The blocks use a polymorphic approach so that they can easily link together and be traversed by a single function call. Each program block inherits from the _block_ class. Most blocks have the same implementation of a function, so it will not overload the base class. An example of this is the validate function. As most blocks do not directly depend on another block, the structure will always be valid. 
+
+```c# 
+    public virtual bool Validate()
+    {
+        if(belowBlock==null)
+            return true;
+        else
+            return belowBlock.Validate();
+    }
+```
+
+However, the loop block can be invalid if there is not specified how many times it should loop. That block will therefore have an overridden version of the Validate function. To make this block true, the condition has to be valid, and it also has to check that the content of the loop and what comes after is both valid. 
+
+```c# 
+    public override bool Validate()
+    {
+        bool cond, inside, below;
+        
+        if (loopCond == null)
+            return false;
+        else
+            cond = loopCond.Validate();
+
+        if (loopNext == null)
+            inside = true;
+        else
+            inside = loopNext.Validate();
+
+        if (belowBlock == null)
+            below =  true;
+        else
+            below = belowBlock.Validate();
+
+        return cond && inside && below;
+    }
+```
+
+
+
+
+<!---
+Write about some blocks and how they are overloaded
+-->
+
+## Coding Area
+The coding area is where the user will create the program. After dragging blocks over from the blocks area they can reorganise them as they wish. The area is also scrollable if more space is required.
+
+Blocks can be dragged around and dropped on top of other blocks to link them together. Several blocks can be dragged at once by only moving the top block. This is also how you split connected blocks. 
+
+The bin is used to remove blocks that are not needed. The user can either drag a single block or a section of blocks on to the bin to delete them. They can also click the bin to have the option to delete all blocks. 
+
+Once the user has built their program they can hit the play button which will always be pointing next to the start block. The start block can neither be moved nor deleted. The first thing that is done is to check if the program is a valid structure. If it is not, the program will not run at all. Each block behaves differently as explained in the block area section above. As the program is traversed each block will send off a different event to be caught by the game area. 
+
+## Game Area
+The game area is where the user can see the map they need to navigate through. The grid-map is currently being loaded from a file and scaled to fit the given area.
+The map file can currently contain the following symbols to specify the state of a cell:
++ o - Indicates an empty cell
++ x - Indicates an occupied cell
++ s - Indicate the starting point
++ e - Indicates the end   
+
+When the user hits the play button in the coding area, the button will fire off events as it traverses the program. These events will be caught by the game area which will update the grid. 
 
 # Game Score
 
