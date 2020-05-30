@@ -180,6 +180,12 @@ private void HandleFloatingObjectSpawning()
 
 # Game Over UI
 
+# Profile Scene
+
+The profile scene is the place where the user can access their personal best scores and have access to a list of the questions that were not answered correctly or remained unanswered in the past. This enables to view the questions, together with an explanation on the correct answer. 
+
+The scene can be accessed with buttons both from the MainMenu and the GameOver windows. Once in scene, the left part of the screen remains fixed as a menu, whilst the right side changes according to what the player decides to view.
+
 # Teacher Platform
 
 The teacher platform will be the central place in which the teacher or supervisor will be able to submit new questions for their students as well as keeping track of the students engagement.  
