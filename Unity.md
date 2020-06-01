@@ -267,8 +267,18 @@ The management of this data is done with a local MongoDB framework database and 
 The link between the Unity Game and the local database will be made through an HTTP request to the 
 
 # Database classes:
+## Question database
 
 | Module |         Questions         |  Difficulty | Number Question | Answer 1 | Answer 2  | Answer 3 |
 |:------:|:-------------------------:|:-----------:|:---------------:|----------|-----------|----------|
 | French | How do you say a canvas ? | Easy / Hard |        3        | toile    | sac       | cave     | 
 
+## User account data 
+| User |      Email    | Password | School | Classes | Highest score | Modules signed up |
+|:----:|:-------------:|:--------:|:------:|:-------:|:-------------:|:-----------------:|
+| jmb  | jmb@mail.com  |   fakeP  |  ICL   |   EEE   |      24       |  {ENG, MAT, SCI}  |
+
+## Teacher account data 
+| User |     Email    | Password | School |   Classes  | Modules taught | 
+|:----:|:------------:|:--------:|:------:|:----------:|:--------------:|
+| tom  | tom@mail.com |  fakeT   |   ICL  | {EEE, BIO} |   {ENG, MAT}   |
