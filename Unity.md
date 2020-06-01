@@ -265,3 +265,10 @@ After submission, the teacher can head to the questions report and track the mos
 The management of this data is done with a local MongoDB framework database and a javascript local run server. At this stage, this local management approach is the easiest and most reliable to implement, however it is important to note a final solution would very likely host the servers on a Cloud based platform. 
 
 The link between the Unity Game and the local database will be made through an HTTP request to the 
+
+# Database classes:
+
+| Module |         Questions         |  Difficulty | Number Question | Answer 1 | Answer 2  | Answer 3 |
+|:------:|:-------------------------:|:-----------:|:---------------:|----------|-----------|----------|
+| French | How do you say a canvas ? | Easy / Hard |        3        | toile    | sac       | cave     | 
+
