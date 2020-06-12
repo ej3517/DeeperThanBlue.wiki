@@ -14,5 +14,5 @@ Taking the above into account, the game has been designed such that profiles can
 * The game itself is based around ocean wildlife and perpetuates the idea of the negative impact fishing can have on marine life.
 * The scope of the game can be easily extended to teachers setting questions based on geography/science, so that questions can teach children about the impact and management of climate change.
 
-# Physical Sustainability Impacts
+## Physical Sustainability Impacts
 The game requires no manufacturing and hence there are no negative impacts from development.
