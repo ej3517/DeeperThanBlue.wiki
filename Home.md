@@ -2,6 +2,9 @@ Welcome to the DeeperThanBlue wiki!
 
 This page host the pitch, and directs you to all the project documentation.
 
+# Sustainability and ethical considerations
+[Sustainability](https://github.com/ej3517/DeeperThanBlue/wiki/Sustainability)
+
 # Project Pitch
 
 ## Team
@@ -37,6 +40,11 @@ Here is the documentation for all the possible resources that could be used for 
 ## Work Archive 
 
 Here is the archive of what have been done during each week : [Work Archive](https://github.com/ej3517/DeeperThanBlue/wiki/Work-Archive)
+
+
+# Sustainability and ethical considerations
+[Sustainability](https://github.com/ej3517/DeeperThanBlue/wiki/Sustainability)
+
 
 # Interesting Links 
 
