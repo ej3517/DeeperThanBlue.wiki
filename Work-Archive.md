@@ -99,3 +99,7 @@ IBM APIs:
 | What needs to be written                                            |
 | ------------------------------------------------------------------- |
 |**Explain why we decided to move forward with the arcade game project**| 
+
+# Week 3
+# Week 4
+# Week 5
