@@ -43,7 +43,7 @@ Here is the archive of what have been done during each week : [Work Archive](htt
 
 
 # Sustainability and ethical considerations
-Here are the considerations of the game : [Sustainability and ethics](https://github.com/ej3517/DeeperThanBlue/wiki/Sustainability)
+Here are the considerations of the game : [Sustainability and ethics](https://github.com/ej3517/DeeperThanBlue/wiki/Sustainability-and-Ethics)
 
 
 # Interesting Links 
