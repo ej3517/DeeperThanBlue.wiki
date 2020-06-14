@@ -5,7 +5,8 @@
 * There are stricter laws based on certain parameters like race and gender, which is not applicable to DeeperThanBlue because the game does not log these.
 
 ### Impact of DPA 2018 on DeeperThanBlue
-<img src="https://github.com/ej3517/DeeperThanBlue/blob/nl1117/gdpr.jpg" width="250">
+<img src="https://github.com/ej3517/DeeperThanBlue/blob/nl1117/gdpr.jpg" width="500">
+
 Taking the above into account, the game has been designed such that profiles can be deleted easily and the emails stored aren't used for any other purpose other than creating a game profile.
 
 # Sustainability
