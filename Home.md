@@ -2,8 +2,23 @@ Welcome to the DeeperThanBlue wiki!
 
 This page host the pitch, and directs you to all the project documentation.
 
-# Sustainability and ethical considerations
-[Sustainability](https://github.com/ej3517/DeeperThanBlue/wiki/Sustainability)
+# Idea development
+
+### Idea 1 
+[Environmental game](https://drive.google.com/file/d/1YCFD8-fHFRdWcvtIQ0mSTPTf2JzSMFxx/view?usp=sharing)
+### Idea 2 
+[Watson based learning resource](https://drive.google.com/file/d/1Zfsk-VFXW4yOoj7JCJomXhrvF1wdJ-MT/view?usp=sharing)
+### Idea 3 
+[Arcade Game](https://drive.google.com/file/d/1_mgXOplV8QXQcWRsxtvVPhkRE0c3e8VC/view?usp=sharing)
+
+
+ |**Advantages**|**Disadvantages**|
+|:-----:|:-----:|:-----:|
+
+Idea 1| Engaging and varied to play| Ambitious to pursue given the timeframe, theme too specific for KS2 curriculum
+Idea 2|Useful for teachers to monitor|Not straight-forward to play
+Idea 3|Easy to play, teachers can monitor|Maybe too simple to play so might get repetitive
+
 
 # Project Pitch
 
