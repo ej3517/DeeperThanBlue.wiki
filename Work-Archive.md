@@ -1,4 +1,4 @@
-# Week 1
+# Week 1 - 27/04
 
 ## Meeting 1 With Jon Mc Namarra
 
@@ -18,7 +18,7 @@ The game should have the following features:
   * Presenting the damage of the board on a dashboard
   * Presenting the feeling of the player on a dashboard
 
-* Start with the game and maybe add some IoT like a LCD screen or a raspberry py, ... if there is enough time
+* Start with the game and maybe add some IoT like a LCD screen or a RaspberryPi, ... if there is enough time
 
 * Advice to do a grader list of the game features to reduce the scope:
   * What we want
@@ -47,7 +47,7 @@ The first week consisted in becoming familiar with the Unity Software and resear
 - [Github IBM examples with Watson and more](https://github.com/johnwalicki?tab=repositories)
 - [Flappy Bird Unity tutorial](https://www.youtube.com/watch?v=b5Wpni9KPik)              
 
-# Week 2
+# Week 2 - 04/05
 
 ## Meeting 1 with Ayush Bhandari
 
@@ -62,7 +62,7 @@ The first week consisted in becoming familiar with the Unity Software and resear
 
 ![Open Map Game](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/open%20map%20game.png)
 
-After careful consideration and a further discussion with our supervisor, it became evident that to have a full functioning game as initially planned, at the least the one aimed at start, might be over ambitious in the timeframe given. Besides, the game does not seem interactive enough and we lack enough ideas to use the IBM APIs in this type of game. 
+After careful consideration and a further discussion with our supervisor, it became evident that to have a full functioning game as initially planned, at the least the one aimed at start, might be **over-ambitious** in the timeframe given. Besides, the game does **not seem interactive enough** and we lack enough ideas to use the IBM APIs in this type of game. 
 
 The team decided to meet again, Tuesday 5th May, to bring completely different ideas which would still help the communities during the COVID-19 crisis. 
 
@@ -92,14 +92,47 @@ IBM APIs:
 * Natural Language generation API (IBM third party)
 * Microsoft Teams API?
 
-#### Bus Idea:
 
 ### Final Group Meeting 
 
-| What needs to be written                                            |
-| ------------------------------------------------------------------- |
-|**Explain why we decided to move forward with the arcade game project**| 
+#### Choosing final idea
+We evaluated the other ideas we came up with and explored the feasibility of it by testing features in Unity and IBM APIs to see how easy it would be to adapt to each idea. The criteria we used to evaluate included the following:
+* Is it suitable for the target audience: engaging and easy to play?
+* Can we deliver the project to a good standard in the given timeframe?
+* Can we use IBM APIs to showcase their technologies?
+* Does it fit the brief such that it encourages remote studying in a fun and effective way?
 
-# Week 3
-# Week 4
-# Week 5
+Based on this criteria, we chose to develop the arcade game (more thorough analysis shown in the Idea Development section).
+
+#### Work for next meeting
+* Consult the idea with Jon
+* Continue learning and getting familiar with the technologies that will be potentially used.
+
+
+# Week 3 - 11/05
+
+## Meeting 2 With Jon McNamara
+We described the game that we are changing to since the last meeting we had with Jon. He loved the idea! Suggestions given:
+* Add a coding game to teach students programming at a basic level
+* Disregard the idea of incorporating NodeRed since the game is complicated enough to develop in the timeframe.
+
+Following this meeting, we went and further developed the idea (explained in detail in the Idea Development section). After this, we split up tasks to start developing the game.
+
+#### Elliot and Toby: Unity
+-
+-
+-
+
+#### Nikki and Leo: Database
+Used node.js and MongoDB (as suggested by Jon) to create a CRUD app that would allow teachers to set questions.
+#### Joao: Leaderboard
+-
+-
+-
+
+
+# Week 4 - 18/05
+# Week 5 - 25/05
+# Week 6 - 1/06
+# Week 7 - 8/06
+# Week 8 - 15/06
