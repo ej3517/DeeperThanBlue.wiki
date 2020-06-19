@@ -12,12 +12,12 @@ This page host the pitch, and directs you to all the project documentation.
 [Arcade Game](https://drive.google.com/file/d/1_mgXOplV8QXQcWRsxtvVPhkRE0c3e8VC/view?usp=sharing)
 
 
- |**Advantages**|**Disadvantages**|
-|:-----:|:-----:|:-----:|
 
-Idea 1| Engaging and varied to play| Ambitious to pursue given the timeframe, theme too specific for KS2 curriculum
-Idea 2|Useful for teachers to monitor|Not straight-forward to play
-Idea 3|Easy to play, teachers can monitor|Maybe too simple to play so might get repetitive
+|**Idea #**|**Advantages**|**Disadvantages**|
+|:------:|:------:|:------:|
+|**1**| Engaging and varied to play| Ambitious to pursue given the timeframe, theme too specific for KS2 curriculum|
+|**2**|Useful for teachers to monitor, multiplayer (like Minecraft) so more fun for students|Not straight-forward to play|
+|**3**|Easy to play, teachers can monitor|Maybe too simple to play so might get repetitive|
 
 
 # Project Pitch
