@@ -124,7 +124,7 @@ Following this meeting, we went and further developed the idea (explained in det
 -
 
 #### Nikki and Leo: Database
-Used node.js and MongoDB (as suggested by Jon) to create a CRUD app that would allow teachers to set questions.
+Used node.js and MongoDB (as suggested by Jon) to create a CRUD app that would allow teachers to set questions. Basic framework used is found on [this website](https://zellwk.com/blog/crud-express-mongodb/). Tried using HTML to make the UI but there was no way of dynamically adding content which is what would be required for the teachers. Hence, used a template engine (embedded JavaScript) to generate the HTML.
 #### Joao: Leaderboard
 -
 -
@@ -132,6 +132,7 @@ Used node.js and MongoDB (as suggested by Jon) to create a CRUD app that would a
 
 
 # Week 4 - 18/05
+
 # Week 5 - 25/05
 # Week 6 - 1/06
 # Week 7 - 8/06
