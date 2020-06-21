@@ -134,6 +134,14 @@ Used node.js and MongoDB (as suggested by Jon) to create a CRUD app that would a
 # Week 4 - 18/05
 
 # Week 5 - 25/05
+
+### Miscellaneous
+Draft leaflet produced and sent to supervisors for further feedback. Version 1 of the leaflet was modified to reduce the amount of text and include more diagrams for clearer view of how technologies link to each other.
+
 # Week 6 - 1/06
+
+### Miscellaneous
+* Leaflet changed according to feedback from supervisors and submitted
+* For next week, create an introductory video about the project for McNamara
 # Week 7 - 8/06
 # Week 8 - 15/06
