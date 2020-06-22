@@ -48,6 +48,10 @@ All the decisions made, explanation of the C# code, the the potential game games
 
 This work revolves around the format on which the questions for KS2 students would come up. The idea development can be found here :[Ideas development](https://github.com/ej3517/DeeperThanBlue/wiki/Database---Watson-API)
 
+## Player Profiles
+
+Development of implementing different student profiles in the game: [Player profiles](https://github.com/ej3517/DeeperThanBlue/wiki/Player-profiles)
+
 ## Possible Resources
 
 Here is the documentation for all the possible resources that could be used for the project : [Possible Resources](https://github.com/ej3517/DeeperThanBlue/wiki/Possible-Resources)
