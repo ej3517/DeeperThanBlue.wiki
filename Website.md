@@ -38,7 +38,7 @@ Nevertheless, our team decided to choose Cloudant. Cloudant has a similar NoSQL 
 
 Another great feature of Cloudant is its REST HTTP API. This means Cloudant can be used as a serverless database, processing data CRUD requests directly at the database location. This facilitated the game development as new highscores and queries from the player would not require any server request. One can visualise the application structure in the image below. 
 
-<img src="https://github.com/ej3517/DeeperThanBlue/tree/master/Images/appstruct.png" width="500">
+<img src="https://github.com/ej3517/DeeperThanBlue/blob/master/Images/appstruct.png" width="500">
 
 ## Backend programming language - Node.js 
 
