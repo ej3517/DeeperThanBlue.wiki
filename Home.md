@@ -76,6 +76,8 @@ Here are the considerations of the game : [Sustainability and ethics](https://gi
 - [Unity web GET](https://docs.unity3d.com/ScriptReference/WWW.html)
 - [Github IBM examples with Watson and more](https://github.com/johnwalicki?tab=repositories)
 - [Flappy Bird Unity tutorial](https://www.youtube.com/watch?v=b5Wpni9KPik)
+- [Scrolling Background}(https://www.youtube.com/watch?v=epRPKFsOPck)
+- [Quiz Game Tutorial](https://learn.unity.com/tutorial/live-session-quiz-game-1)
 
 
 
