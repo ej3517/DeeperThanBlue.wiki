@@ -36,6 +36,9 @@ The main database which at first seemed to follow our requirements was MongoDB. 
 
 Nevertheless, our team decided to choose Cloudant. Cloudant has a similar NoSQL document oriented architecture as MongoDB. In addition to this, it was built with the open-source Apache CouchDB. This means that it is a particularly reliable database which uses replication throughout different database centres to ensure data will not be lost or corrupted. 
 
+Another great feature of Cloudant is its REST HTTP API. This means Cloudant can be used as a serverless database, processing data CRUD requests directly at the database location. This facilitated the game development as new highscores and queries from the player would not require any server request. One can visualise the application structure in the image below. 
+
+
 ## Backend programming language - Node.js 
 
 Another decision taken was the language and asynchronous event driven runtime chosen to program the server. 
