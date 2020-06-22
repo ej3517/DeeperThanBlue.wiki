@@ -44,9 +44,9 @@ Access to all the ideas files about the story line of the game:[Story Line](http
 
 All the decisions made, explanation of the C# code, the the potential game games assets, ... :[Unity](https://github.com/ej3517/DeeperThanBlue/wiki/Unity)
 
-## Database / Watson API
+## Database / Website / Watson API
 
-All the decisions made on the database and :[Database/Watson API](https://github.com/ej3517/DeeperThanBlue/wiki/Database---Watson-API)
+This work revolves around the format on which the questions for KS2 students would come up. The idea development can be found here :[Ideas development](https://github.com/ej3517/DeeperThanBlue/wiki/Database---Watson-API)
 
 ## Possible Resources
 
