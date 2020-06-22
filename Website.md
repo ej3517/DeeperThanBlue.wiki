@@ -34,4 +34,14 @@ Document oriented databases are not only simpler than traditional SQL, but they 
 This decision proved right and useful when a different method for score counting was implemented later on the project which was greatly facilitated by the database architecture used. 
 The main database which at first seemed to follow our requirements was MongoDB. A widely popular NoSQL document oriented database. In addition to the architecture, MongoDB has a lot of support online and can be incorporated as an IBM Cloud resource. 
 
-Nevertheless, our team decided to choose Cloudant. Cloudant has a similar NoSQL document oriented architecture as MongoDB. In addition to this, it was built with the open-source Apache CouchDB. This means that it is a particularly reliable database which uses  
+Nevertheless, our team decided to choose Cloudant. Cloudant has a similar NoSQL document oriented architecture as MongoDB. In addition to this, it was built with the open-source Apache CouchDB. This means that it is a particularly reliable database which uses replication throughout different database centres to ensure data will not be lost or corrupted. 
+
+## Backend programming language - Node.js 
+
+Another decision taken was the language and asynchronous event driven runtime chosen to program the server. 
+
+The final decision was to program the server on JavaScript with the Node.js runtime. JavaScript is a very powerful language with a large online community and fast execution. In addition to this, Cloudant, the database chosen for our application, has a JavaScript library which meant it was easier to integrate in our server. 
+
+Lastly, JavaScript was also used in the front-end where we used EJS - embedded JavaScript - to add functionality and dynamic to the HTML front-end. Programming both the front-end and back-end in the same programming language was essential to speed up the development stage of our application. 
+
+ 
