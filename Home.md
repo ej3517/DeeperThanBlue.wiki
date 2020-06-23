@@ -393,7 +393,8 @@ However, the loop block would need to check if the content of it's loop is valid
 Write about some blocks and how they are overloaded
 -->
 
-## Coding Area
+#### Coding Area
+
 The coding area is where the user will create the program. After dragging blocks over from the blocks area they can reorganise them as they wish. The area is also scrollable if more space is required.
 
 Blocks can be dragged around and dropped on top of other blocks to link them together. Several blocks can be dragged at once by only moving the top block. This is also how you split connected blocks. 
