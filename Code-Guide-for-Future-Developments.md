@@ -45,4 +45,6 @@ Otherwise, when cloning our repo, you should make sure you have the ```npm``` co
 2. ```npm build:css``` - it will build the Tailwind CSS library locally
 3. To run the server on local host you will just need to run ```npm start```
 
+If you followed the previous [tutorial](https://cloud.ibm.com/docs/cloud-foundry/getting-started.html) correctly and you don't aim to test your server with localhost, you can just push the application to the cloud server from IBM. 
+
 
