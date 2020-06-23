@@ -650,7 +650,16 @@ Draft leaflet produced and sent to supervisors for further feedback. Version 1 o
 * Change the design of the game, choose the final sprites for the game
 
 ## Week 7 - 8/06
+
+### Work for next time:
+#### Elliot and Toby: Unity
+* Used the loading page to fetch the question from the database and then use the data to update the quiz game.
+
 ## Week 8 - 15/06
+
+#### Elliot and Toby: Unity
+* Added animation to the game
+* Added music and sound effect
 
 # Record of testing
 
