@@ -9,6 +9,7 @@ This page host the pitch, and directs you to all the project documentation.
    1. [Idea 1](#Idea-1)
    2. [Idea 2](#Idea-2)
    3. [Idea 3](#Idea-3)
+   4. [Ideas table](#Ideas-table)
 3. [Final Solution](#Final-Solution)
    1. [Database](#Database)
    2. [Website and Backend decision making ](#Website-and-Backend-decision-making )
@@ -56,6 +57,14 @@ IBM APIs:
 * Weather API
 * Natural Language generation API (IBM third party)
 * Microsoft Teams API?
+
+## Ideas table
+
+|**Idea #**|**Advantages**|**Disadvantages**|
+|:------:|:------:|:------:|
+|**1**| Engaging and varied to play| Ambitious to pursue given the timeframe, theme too specific for KS2 curriculum|
+|**2**|Useful for teachers to monitor, multiplayer (like Minecraft) so more fun for students|Not straight-forward to play|
+|**3**|Easy to play, teachers can monitor|Maybe too simple to play so might get repetitive|
 
 # Final Solution
 
@@ -187,22 +196,6 @@ The game requires no manufacturing and hence there are no negative impacts from 
 
 # Record of meeting
 # Sources 
-
-# Idea development
-
-
-### Idea 2 
-[Watson based learning resource](https://drive.google.com/file/d/1Zfsk-VFXW4yOoj7JCJomXhrvF1wdJ-MT/view?usp=sharing)
-### Idea 3 
-[Arcade Game](https://drive.google.com/file/d/1_mgXOplV8QXQcWRsxtvVPhkRE0c3e8VC/view?usp=sharing)
-
-
-
-|**Idea #**|**Advantages**|**Disadvantages**|
-|:------:|:------:|:------:|
-|**1**| Engaging and varied to play| Ambitious to pursue given the timeframe, theme too specific for KS2 curriculum|
-|**2**|Useful for teachers to monitor, multiplayer (like Minecraft) so more fun for students|Not straight-forward to play|
-|**3**|Easy to play, teachers can monitor|Maybe too simple to play so might get repetitive|
 
 ### Game Story Line
 
