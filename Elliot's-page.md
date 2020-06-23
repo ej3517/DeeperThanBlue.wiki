@@ -41,7 +41,7 @@ The GetComponent<LevelManager>() is a local call. Whatever file is making this c
 
 ### Use the Unity Engine
 
-The Unity software is a very powerful tool. The easiest to call a GameObject in a script only requires to declare a public global variable and then to drag and drop the GameObject desired in Unity. 
+The Unity software is a very powerful tool and you often don't need any line of code to control your GameObjects. The easiest way to call and modify a GameObject is to declare a public global variable in the script and then to drag and drop the GameObject desired in the **Inspector** in Unity.
 
 ```C#
 public class QuizGameController : MonoBehaviour
@@ -51,6 +51,8 @@ public class QuizGameController : MonoBehaviour
 ```
 
 ![Drag and drop Object](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/drag_drop_object.png)
+
+Here we declared the **levelScript** variable within the **QuizGameController** script. The public variable then appears in the QuizGameController Inspector and we just to drop the **Level** GameObject to make the connection.
 
 ## The most important files of the arcade game projects
 
