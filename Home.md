@@ -630,6 +630,11 @@ MongoDB is suitable but doesn't have a good HTTP REST API and because of that, i
 ### Miscellaneous
 Draft leaflet produced and sent to supervisors for further feedback. Version 1 of the leaflet was modified to reduce the amount of text and include more diagrams for clearer view of how technologies link to each other.
 
+### Work for next time:
+#### Elliot and Toby: Unity
+* Designed the quiz game : the question appear with a timer when the fish hits a shell.
+* tuned the score update according to the 
+
 ## Week 6 - 1/06
 
 ### Miscellaneous
