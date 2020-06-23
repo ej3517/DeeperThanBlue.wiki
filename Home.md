@@ -454,11 +454,11 @@ The game requires no manufacturing and hence there are no negative impacts from 
 
 # Record of meeting
 
-# Week 1 - 27/04
+## Week 1 - 27/04
 
-## Meeting 1 With Jon Mc Namarra
+### Meeting 1 With Jon Mc Namarra
 
-### Game
+#### Game
 
 Building an autonomous is no longer an option because we must work remotely. IBM would like to turn the project into **Educative Video Game**. It would be addressed to 10-13 years old who must stay at home because of the lockdown.
 The game should have the following features:
@@ -483,7 +483,7 @@ The game should have the following features:
 
 * There is someone at IBM who has already worked with Watson to Unity, apparently we could get his contact details and ask some advices.
 
-### For Next time 
+#### For Next time 
 
 * Everyone should do a video about himself
   * Who we are 
@@ -492,7 +492,7 @@ The game should have the following features:
   * What you plan on doing for next week
 * Present a solution idea
 
-## Personal Work
+### Personal Work
 
 The first week consisted in becoming familiar with the Unity Software and researched possible resources for the project. All team members looked for online tutorials classes about Unity and different resources shared them to the group. Here are few examples: 
 
@@ -503,11 +503,11 @@ The first week consisted in becoming familiar with the Unity Software and resear
 - [Github IBM examples with Watson and more](https://github.com/johnwalicki?tab=repositories)
 - [Flappy Bird Unity tutorial](https://www.youtube.com/watch?v=b5Wpni9KPik)              
 
-# Week 2 - 04/05
+## Week 2 - 04/05
 
-## Meeting 1 with Ayush Bhandari
+### Meeting 1 with Ayush Bhandari
 
-### Advices:
+#### Advices:
 - We should use StackOverflow if we have have very specific questions.
 - We should create a Word document on google drive so we can share our our on going work with both instructors. 
 - Contact Mc Namarra for addition information on the project description.
