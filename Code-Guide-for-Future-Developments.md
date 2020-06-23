@@ -50,6 +50,20 @@ If you followed the previous [tutorial](https://cloud.ibm.com/docs/cloud-foundry
 
 ### Cloudant setup 
 
+```json
+{
+  "apikey": "l___d9Xyos-tvaiAGb3TFJ0F5E1VL3m7xJq0J3BSlkwv",
+  "host": "5a395d49-fbe3-4d7d-a999-29a1463932f1-bluemix.cloudantnosqldb.appdomain.cloud",
+  "iam_apikey_description": "Auto-generated for key e9c02af3-bc61-417d-83f6-95b349bc09a0",
+  "iam_apikey_name": "ReaderForAll",
+  "iam_role_crn": "crn:v1:bluemix:public:iam::::serviceRole:Reader",
+  "iam_serviceid_crn": "crn:v1:bluemix:public:iam-identity::a/699a344dfe0b48689a9b287bbd4a14b6::serviceid:ServiceId-2e8fdaf4-2374-45b7-8977-c02bd6d91623",
+  "password": "61ea763f4c23474b6328259df24ff74e6aa82ff15491aed83e9da9ab99a32585",
+  "port": 443,
+  "url": "https://5a395d49-fbe3-4d7d-a999-29a1463932f1-bluemix:61ea763f4c23474b6328259df24ff74e6aa82ff15491aed83e9da9ab99a32585@5a395d49-fbe3-4d7d-a999-29a1463932f1-bluemix.cloudantnosqldb.appdomain.cloud",
+  "username": "5a395d49-fbe3-4d7d-a999-29a1463932f1-bluemix"
+}
+```
 <img src="https://github.com/ej3517/DeeperThanBlue/blob/master/Images/Cloudant.png" width="1000">
 
 
