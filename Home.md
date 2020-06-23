@@ -601,6 +601,12 @@ No serious problems encountered during the development of the CRUD app but at on
 #### Nikki and Leo: Database
 From last week, Watson has been integrated with the database and the translations come up automatically on the host website. However, the quality of translations was not always acceptable for the use. For words with several correct translations, Watson would only identify one. For the purposes of teaching children languages, this would not be effective. **Hence, Watson is no longer used to aid the language translation features.** We discussed this with Jon and he agreed that our alternative solution (whereby the teacher would input the correct answers themselves) is more suitable. 
 
+#### Elliot and Toby: Unity
+- Added the Game Over UI
+- Added a score counter
+- Designed the boat and tuned the relative speed of the fish with respect to the boat. The fish speed is fluctuation according to the objects touched.
+
+
 ## Week 5 - 25/05
 
 ### Changes in database:
