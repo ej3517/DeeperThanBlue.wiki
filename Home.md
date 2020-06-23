@@ -9,7 +9,7 @@ This page host the pitch, and directs you to all the project documentation.
    1. [Idea 1](#Idea-1)
    2. [Idea 2](#Idea-2)
    3. [Idea 3](#Idea-3)
-   4. [Ideas table](#Ideas-table)
+   4. [Ideas table](#Comparison-of-initial-ideas)
 3. [Final solution implementation and build](#Final-solution-implementation-and-build)
    1. [Database](#Database)
    2. [Website and Backend decision making ](#Website-and-Backend-decision-making )
@@ -59,13 +59,16 @@ Other APIs:
 * Natural Language generation API (IBM third party)
 * Microsoft Teams API?
 
-## Ideas table
+## Comparison of initial ideas
 
 |**Idea #**|**Advantages**|**Disadvantages**|
 |:------:|:------:|:------:|
 |**1**| Engaging and varied to play| Ambitious to pursue given the timeframe, theme too specific for KS2 curriculum|
-|**2**|Useful for teachers to monitor, multiplayer (like Minecraft) so more fun for students|Not straight-forward to play|
-|**3**|Easy to play, teachers can monitor|Maybe too simple to play so might get repetitive|
+|**2**|Easy to play, teachers can monitor|Maybe too simple to play so might get repetitive|
+|**3**|Useful for teachers to monitor, multiplayer (like Minecraft) so more fun for students|Not straight-forward to play|
+
+Based on the comparisons, the arcade game (idea 2) looks like the option most suited to our brief. The problem highlighted (too simple to play) can be solved with further discussion and development.
+
 
 # Final solution implementation and build
 
