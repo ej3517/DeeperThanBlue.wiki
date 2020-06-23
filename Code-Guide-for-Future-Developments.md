@@ -39,10 +39,10 @@ The maximum memory allowed for the Lite Cloud Foundry version is 256Mb - same si
 
 Our Web App was built with a Node.js server run with Cloud Foundry. When setting up a new server, several procedures need to be done such as - installing dependencies, building libraries such as the Tailwind CSS, etc... The original project was forked from an [IBM Tutorial](https://github.com/IBM-Cloud/get-started-node) and we highly recommend to fork their repo if you look to develop a similar app from scratch. 
 
-Otherwise, when cloning our repo, you should make sure you have the _npm_ command line installed and use the following commands:
+Otherwise, when cloning our repo, you should make sure you have the ```npm``` command line installed and use the following commands:
 
-1. ```npm install ``` - it will install all the dependencies required to operate the server locally. 
-2. ```npm build:css ``` - it will build the Tailwind CSS library locally
+1. ```npm install``` - it will install all the dependencies required to operate the server locally. 
+2. ```npm build:css``` - it will build the Tailwind CSS library locally
 3. To run the server on local host you will just need to run ```npm start```
 
 
