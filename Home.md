@@ -161,6 +161,18 @@ The final decision was to program the server on JavaScript with the Node.js runt
 
 Lastly, JavaScript was also used in the front-end where we used EJS - embedded JavaScript - to add functionality and dynamic to the HTML front-end. Programming both the front-end and back-end in the same programming language was essential to speed up the development stage of our application. 
 
+#### Teacher Platform
+
+The teacher platform will be the central place in which the teacher or supervisor will be able to submit new questions for their students as well as keeping track of the students engagement.  
+
+![Form for teacher](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/formBasis.png)
+
+After submission, the teacher can head to the questions report and track the most hard working students from the class as well as the number of times each students participates in the game. 
+
+The management of this data is done with a local MongoDB framework database and a javascript local run server. At this stage, this local management approach is the easiest and most reliable to implement, however it is important to note a final solution would very likely host the servers on a Cloud based platform. 
+
+The link between the Unity Game and the local database will be made through an HTTP request to the 
+
 ## Arcade game
 
 ### Different Scene 
@@ -409,18 +421,6 @@ When the user hits the play button in the coding area, the button will fire off 
 The profile scene is the place where the user can access their personal best scores and have access to a list of the questions that were not answered correctly or remained unanswered in the past. This enables to view the questions, together with an explanation on the correct answer. 
 
 The scene can be accessed with buttons both from the MainMenu and the GameOver windows. Once in scene, the left part of the screen remains fixed as a menu, whilst the right side changes according to what the player decides to view.
-
-### Teacher Platform
-
-The teacher platform will be the central place in which the teacher or supervisor will be able to submit new questions for their students as well as keeping track of the students engagement.  
-
-![Form for teacher](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/formBasis.png)
-
-After submission, the teacher can head to the questions report and track the most hard working students from the class as well as the number of times each students participates in the game. 
-
-The management of this data is done with a local MongoDB framework database and a javascript local run server. At this stage, this local management approach is the easiest and most reliable to implement, however it is important to note a final solution would very likely host the servers on a Cloud based platform. 
-
-The link between the Unity Game and the local database will be made through an HTTP request to the 
 
 ## Programming game
 TODO - The coding game can be found [here](/ej3517/DeeperThanBlue/wiki/Unity#Coding-Challenge)
