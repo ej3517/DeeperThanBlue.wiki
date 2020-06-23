@@ -620,9 +620,9 @@ Draft leaflet produced and sent to supervisors for further feedback. Version 1 o
 
 # Record of testing
 
-|Date| What is being tested | How is correct operation confirmed| Additional notes|
-|---|---|---|---|
-|x|Unity player scene working with basground, moving fish, and correct death|x|x|
+|Date| What is being tested | Any problems encountered| 
+|---|---|---|
+|x|Unity player scene working with background, moving fish, and correct death| Game continues after death of character. Fixed with adding script for to make a 'Game Over' window pop up |
 
 # Conclusion
 
