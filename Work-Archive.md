@@ -135,6 +135,10 @@ Used node.js and MongoDB (as suggested by Jon) to create a CRUD app that would a
 
 # Week 5 - 25/05
 
+### Changes in database:
+1. Database technology: IBM Cloudant instead of MongoDB. 
+2. Hosted using IBM Bluemix
+
 ### Miscellaneous
 Draft leaflet produced and sent to supervisors for further feedback. Version 1 of the leaflet was modified to reduce the amount of text and include more diagrams for clearer view of how technologies link to each other.
 
