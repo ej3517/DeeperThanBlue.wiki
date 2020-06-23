@@ -10,15 +10,14 @@ This page host the pitch, and directs you to all the project documentation.
    2. [Idea 2](#Idea-2)
    3. [Idea 3](#Idea-3)
 3. [Final Solution](#Final-Solution)
-4. [Implementation](#Implementation)
    1. [Database](#Database)
    2. [Website](#Website)
    3. [Arcade game](#Arcade-game)
    4. [Programming game](#Programming-game)
    5. [Profile and leaderboard](#Profile-and-leaderboard)
-5. [Ethical and sustainability report](#Ethical-and-sustainability-report)
-6. [Record of meeting](#Record-of-meeting)
-7. [Sources](#Sources)
+4. [Ethical and sustainability report](#Ethical-and-sustainability-report)
+5. [Record of meeting](#Record-of-meeting)
+6. [Sources](#Sources)
 
 
 # Introduction
@@ -59,7 +58,6 @@ IBM APIs:
 * Microsoft Teams API?
 
 # Final Solution
-# Implementation
 
 ## Database
 
