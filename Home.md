@@ -10,7 +10,7 @@ This page host the pitch, and directs you to all the project documentation.
    2. [Idea 2](#Idea-2)
    3. [Idea 3](#Idea-3)
    4. [Ideas table](#Ideas-table)
-3. [Final Solution](#Final-Solution)
+3. [Final solution implementation and build](#Final-solution-implementation-and-build)
    1. [Database](#Database)
    2. [Website and Backend decision making ](#Website-and-Backend-decision-making )
    3. [Arcade game](#Arcade-game)
@@ -66,7 +66,7 @@ IBM APIs:
 |**2**|Useful for teachers to monitor, multiplayer (like Minecraft) so more fun for students|Not straight-forward to play|
 |**3**|Easy to play, teachers can monitor|Maybe too simple to play so might get repetitive|
 
-# Final Solution
+# Final solution implementation and build
 
 ## Database
 
