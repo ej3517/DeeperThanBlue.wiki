@@ -26,7 +26,7 @@ The IBM Cloud Foundry files hold the required information for the application to
 
 The current Manifest.yml in TeacherPlat folder will need to be replaced such that: 
 
-'''.yml
+'''yaml
 ---
 applications:
  - name: AppName
