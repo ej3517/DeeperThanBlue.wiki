@@ -85,6 +85,23 @@ Image above shows the use cases and their respective solutions.
 
 **Added feature**: enables several profiles which can play and track points for the leaderboard.
 
+### Database classes:
+#### Question database
+
+| Module |         Questions         |  Difficulty | Number Question | Answer 1 | Answer 2  | Answer 3 |
+|:------:|:-------------------------:|:-----------:|:---------------:|----------|-----------|----------|
+| French | How do you say a canvas ? | Easy / Hard |        3        | toile    | sac       | cave     | 
+
+#### User account data 
+| User |      Email    | Password | School | Classes | Highest score | Modules signed up |
+|:----:|:-------------:|:--------:|:------:|:-------:|:-------------:|:-----------------:|
+| jmb  | jmb@mail.com  |   fakeP  |  ICL   |   EEE   |      24       |  {ENG, MAT, SCI}  |
+
+#### Teacher account data 
+| User |     Email    | Password | School |   Classes  | Modules taught | 
+|:----:|:------------:|:--------:|:------:|:----------:|:--------------:|
+| tom  | tom@mail.com |  fakeT   |   ICL  | {EEE, BIO} |   {ENG, MAT}   |
+
 ## Website and Backend decision making 
 
 The website for this application served the important purpose of providing a platform for the teachers to submit new material which will be accessed by the students in the game and offer feedback on their performance and participation. 
