@@ -5,10 +5,18 @@ This page host the pitch, and directs you to all the project documentation.
 # Contents
 
 1. [Introduction](#Introduction)
-1. [Introduction](#Introduction)
-1. [Introduction](#Introduction)
-1. [Introduction](#Introduction)
-1. [Introduction](#Introduction)
+2. [Full Design History](#Full-Design-History)
+3. [Final Solution](#Final-Solution)
+4. [Implementation](#Implementation)
+a. [Database](#Database)
+b. [Website](#Website)
+c. [Arcade game](#Arcade-game)
+d. [Programming game](#Programming-game)
+e. [Profile and leaderboard](#Profile-and-leaderboard)
+5. [Ethical and sustainability report](#Ethical-and-sustainability-report)
+6. [Record of meeting](#Record-of-meeting)
+7. [Sources](#Sources)
+
 
 # Introduction
 # Full Design History
