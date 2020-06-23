@@ -11,10 +11,12 @@ This section does not aim to explain how the Unity Software works but rather to 
 ```C#
 public class QuizGameController : MonoBehaviour
 {
-private DataController dataController;
-private void Start(){
-dataController = FindObjectOfType<DataController>();
-}
+   private DataController dataController;
+
+   private void Start()
+   {
+      dataController = FindObjectOfType<DataController>();
+   }
 }
 ```
 
