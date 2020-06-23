@@ -14,7 +14,7 @@ To do this we will show which folders contain what part of the code and how they
    * IBM Watson Api
 
    * Web App - Teacher Platform 
-     * [IBM Cloud Foundry Files](#IBM Cloud Foundry Files)
+     * [IBM Cloud Foundry Files](#IBM-Cloud-Foundry-Files)
      * Server
      * Configs 
 
