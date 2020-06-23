@@ -9,7 +9,7 @@ This page host the pitch, and directs you to all the project documentation.
    1. [Idea 1](#Idea-1)
    2. [Idea 2](#Idea-2)
    3. [Idea 3](#Idea-3)
-   4. [Ideas table](#Comparison-of-initial-ideas)
+   4. [Comparison of initial ideas](#Comparison-of-initial-ideas)
 3. [Final solution implementation and build](#Final-solution-implementation-and-build)
    1. [Database](#Database)
    2. [Website and Backend decision making ](#Website-and-Backend-decision-making )
