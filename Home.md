@@ -53,7 +53,8 @@ IBM APIs:
 * API connect
 * Personality Insite?
 * Natural Language Classifier?
-* Other APIs:
+
+Other APIs:
 * Weather API
 * Natural Language generation API (IBM third party)
 * Microsoft Teams API?
