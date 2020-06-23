@@ -34,12 +34,16 @@ This page host the pitch, and directs you to all the project documentation.
 
 ![Image_1](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/idea1.png)
 
+[Back to contents](#Contents)
+
 ## Idea 2 
 
 #### Arcade Game
 <br />
 
 ![Arcade Game Story Line](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/Arcade-Game-Story-Line.gif)
+
+[Back to contents](#Contents)
 
 ## Idea 3 
 
@@ -78,6 +82,8 @@ Based on discussions with our supervisor, the game could include the following:
 1. Add coding game: teach coding concepts suitable for children, taking inspiration from block-based programming languages like [Scratch](https://scratch.mit.edu/).
 2. Include a leaderboards: promoting healthy competition to make the game more engaging for students as well as promoting them to answer questions to the best of their abilities.
 3. Teacher and student profiles: An interface where teachers can add questions themselves and monitor progress of individual students over time. Arrange a way for teachers to be able to create separate question banks differentiated by subject. This fits the brief even better since there is the scope for the game to comply with the entire key stage 2 curriculum rather than just a few subjects.
+
+[Back to contents](#Contents)
 
 # Final solution implementation and build
 
