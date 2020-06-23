@@ -19,7 +19,7 @@ This page host the pitch, and directs you to all the project documentation.
 4. [Ethical and sustainability report](#Ethical-and-sustainability-report)
 5. [Record of meeting](#Record-of-meeting)
 6. [Sources](#Sources)
-
+7. [Conclusion](#Conclusion) 
 
 # Introduction
 # Idea development
