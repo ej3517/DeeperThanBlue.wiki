@@ -50,6 +50,12 @@ If you followed the previous [tutorial](https://cloud.ibm.com/docs/cloud-foundry
 
 ### Cloudant setup 
 
+The reasoning to choose Cloudant was explained in the [homepage](https://github.com/ej3517/DeeperThanBlue/wiki). 
+
+However, access to the database might be limited as the repo evolves. The only used Cloudant credential in the current repo has a Manager Access level, but it will be phased out as more secure measures to ensure users privacy are taken. 
+
+If you wish to read data from the database, this will be allowed so far. To do it, just copy paste the following JSON key into a file in TeacherPlat folder called ```vcap-local.json```. This will give you reading rights from the database. Or you can create your own database from scratch and attach it to this project. 
+
 ```json
 {
   "apikey": "l___d9Xyos-tvaiAGb3TFJ0F5E1VL3m7xJq0J3BSlkwv",
