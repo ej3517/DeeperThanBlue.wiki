@@ -428,6 +428,10 @@ The profile scene is the place where the user can access their personal best sco
 
 The scene can be accessed with buttons both from the MainMenu and the GameOver windows. Once in scene, the left part of the screen remains fixed as a menu, whilst the right side changes according to what the player decides to view.
 
+![Profile1](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/ProfileScene1.png)
+
+![Profile2](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/ProfileScene1.png)
+
 # Ethical and sustainability report
 
 ### Ethics
