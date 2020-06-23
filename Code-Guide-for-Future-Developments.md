@@ -26,12 +26,12 @@ The IBM Cloud Foundry files hold the required information for the application to
 
 The current Manifest.yml in TeacherPlat folder will need to be replaced such that: 
 
-'''yaml
+```yaml
 ---
 applications:
  - name: AppName
    random-route: true
    memory: 256M
-''' 
+```
 The maximum memory allowed for the Lite Cloud Foundry version is 256Mb - same size used in our application. 
 
