@@ -633,13 +633,19 @@ Draft leaflet produced and sent to supervisors for further feedback. Version 1 o
 ### Work for next time:
 #### Elliot and Toby: Unity
 * Designed the quiz game : the question appear with a timer when the fish hits a shell.
-* tuned the score update according to the 
+* tuned the score update and the fish state with the player answer.
 
 ## Week 6 - 1/06
 
 ### Miscellaneous
 * Leaflet changed according to feedback from supervisors and submitted
 * For next week, create an introductory video about the project for McNamara
+
+### Work for next time:
+#### Elliot and Toby: Unity
+* Designed the quiz game : the question appear with a timer when the fish hits a shell.
+* tuned the score update according to the 
+
 ## Week 7 - 8/06
 ## Week 8 - 15/06
 
