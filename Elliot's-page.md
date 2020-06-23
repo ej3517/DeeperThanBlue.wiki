@@ -50,7 +50,7 @@ public class QuizGameController : MonoBehaviour
 }
 ```
 
-(Drag and drop Object)[https://github.com/ej3517/DeeperThanBlue/blob/master/Images/drag_drop_object.png]
+![Drag and drop Object](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/drag_drop_object.png)
 
 ## The most important files of the arcade game projects
 
