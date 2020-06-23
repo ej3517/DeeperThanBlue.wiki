@@ -437,7 +437,7 @@ The scene can be accessed with buttons both from the MainMenu and the GameOver w
 (TO DO)
 
 #### PlayerPrefs
-The information is stored in PlayerPrefs (i.e. in the game) rather than in the database because personal information does not need to be shared with anyone else, apart from the case when one achieves a particularly good result, in which case this is likely to be included in the Leaderboard. Moreover, using playerPrefs is much less expensive in terms of computational effort. 
+The information is stored in PlayerPrefs (i.e. in the game) rather than in the database because personal information does not need to be shared with anyone else, apart from the case when one achieves a particularly good result, in which case this is likely to be included in the Leaderboard. Moreover, using playerPrefs is much less expensive in terms of computational effort when compared to sending data to the cloud. 
 
 ### Reset
 The reset button activates a window on top of the scene (a picture can be found at the end of the subsection), where one can choose to preserve the information and go back to the menu, or reset its data.
