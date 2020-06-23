@@ -1,1 +1,1 @@
-To not write with someone on the page
+To not write with someone on the home page
