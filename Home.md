@@ -7,9 +7,6 @@ This page host the pitch, and directs you to all the project documentation.
 1. [Introduction](#Introduction)
 2. [Idea development](#Idea-development)
    1. [Idea 1](#Idea-1)
-
-![Image_1](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/idea1.png)
-
    2. [Idea 2](#Idea-2)
    3. [Idea 3](#Idea-3)
 3. [Final Solution](#Final-Solution)
@@ -28,6 +25,9 @@ This page host the pitch, and directs you to all the project documentation.
 # Idea development
 
 ## Idea 1 
+
+![Image_1](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/idea1.png)
+
 ## Idea 2 
 ## Idea 3 
 
