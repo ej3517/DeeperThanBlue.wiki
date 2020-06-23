@@ -567,14 +567,17 @@ No serious problems encountered during the development of the CRUD app but at on
 -
 
 ### Work for next time:
-* Include Watson API 
+* Include Watson Language Translator API such that when the teacher inputs a word to be translated, the translation is done automatically.
 ## Week 4 - 18/05
+
+#### Nikki and Leo: Database
+From last week, Watson has been integrated with the database and the translations come up automatically on the host website. However, the quality of translations was not always acceptable for the use. For words with several correct translations, Watson would only identify one. For the purposes of teaching children languages, this would not be effective. **Hence, Watson is no longer used to aid the language translation features.** We discussed this with Jon and he agreed that our alternative solution (whereby the teacher would input the correct answers themselves) is more suitable. 
 
 ## Week 5 - 25/05
 
 ### Changes in database:
-1. Database technology: IBM Cloudant instead of MongoDB. 
-2. Hosted using IBM Bluemix
+After 
+MongoDB is suitable but doesn't have a good HTTP REST API and because of that, it is easier to integrate a serverless database with IBM Cloudant. Moreover, Cloudant is built on open source Apache CouchDB: this means that it is easy to replicate data across different databases. It is logical to use IBM Bluemix to host this website.
 
 ### Miscellaneous
 Draft leaflet produced and sent to supervisors for further feedback. Version 1 of the leaflet was modified to reduce the amount of text and include more diagrams for clearer view of how technologies link to each other.
