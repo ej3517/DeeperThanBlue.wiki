@@ -7,7 +7,7 @@ To do this we will show which folders contain what part of the code and how they
 ## Main Repo Tree
 
  * Repo
-  * Main Game
+   * Main Game
 
   * Multiplayer scripts
 
