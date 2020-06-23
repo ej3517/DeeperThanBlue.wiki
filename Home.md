@@ -34,7 +34,6 @@ This page host the pitch, and directs you to all the project documentation.
 
 ![Image_1](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/idea1.png)
 
-[Back to contents](#Contents)
 
 ## Idea 2 
 
@@ -43,7 +42,6 @@ This page host the pitch, and directs you to all the project documentation.
 
 ![Arcade Game Story Line](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/Arcade-Game-Story-Line.gif)
 
-[Back to contents](#Contents)
 
 ## Idea 3 
 
@@ -130,6 +128,8 @@ Image above shows the use cases and their respective solutions.
 |:----:|:------------:|:--------:|:------:|:----------:|:--------------:|
 | tom  | tom@mail.com |  fakeT   |   ICL  | {EEE, BIO} |   {ENG, MAT}   |
 
+[Back to contents](#Contents)
+
 ## Website and Backend decision making 
 
 The website for this application served the important purpose of providing a platform for the teachers to submit new material which will be accessed by the students in the game and offer feedback on their performance and participation. 
@@ -191,6 +191,8 @@ After submission, the teacher can head to the questions report and track the mos
 The management of this data is done with a local MongoDB framework database and a javascript local run server. At this stage, this local management approach is the easiest and most reliable to implement, however it is important to note a final solution would very likely host the servers on a Cloud based platform. 
 
 The link between the Unity Game and the local database will be made through an HTTP request to the 
+
+[Back to contents](#Contents)
 
 ## Arcade game
 
@@ -366,6 +368,8 @@ private void HandleFloatingObjectSpawning()
 
 ### Boat Speed 
 
+[Back to contents](#Contents)
+
 ## Coding game
 
 ![CodingChallengeScene](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/CodingChallengeScene.png)
@@ -459,6 +463,8 @@ The reset button activates a window on top of the scene (a picture can be found 
 
 Confirming the reset allows to clear the information stored in PlayerPrefs regarding the best scores and statistics on the performance and number of questions correctly answered, without deleting the rest of the information stored in PlayerPrefs (username and password). The code that does this is profileButtonHnadler.cs 
 
+[Back to contents](#Contents)
+
 # Ethical and sustainability report
 
 ### Ethics
@@ -486,6 +492,8 @@ Taking the above into account, the game has been designed such that profiles can
 
 #### Physical Sustainability Impacts
 The game requires no manufacturing and hence there are no negative impacts from development.
+
+[Back to contents](#Contents)
 
 # Record of meeting
 
