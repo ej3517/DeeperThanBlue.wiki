@@ -609,6 +609,8 @@ Draft leaflet produced and sent to supervisors for further feedback. Version 1 o
 ## Week 7 - 8/06
 ## Week 8 - 15/06
 
+# Conclusion
+
 # Sources 
 
 - [IBM older project](https://newsroom.ibm.com/2020-03-05-Sea-Trials-Begin-for-Mayflower-Autonomous-Ships-AI-Captain)
