@@ -8,13 +8,7 @@ This page host the pitch, and directs you to all the project documentation.
 2. [Idea development](#Idea-development)
    1. [Idea 1](#Idea-1)
 
-![Image_1](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/idea_1_image/idea_00.png)
-![Image_2](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/idea_1_image/idea_0.png)
-![Image_3](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/idea_1_image/idea_1.png)
-![Image_4](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/idea_1_image/idea_2.png)
-![Image_5](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/idea_1_image/idea_3.png)
-![Image_6](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/idea_1_image/idea_4.png)
-![Image_7](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/idea_1_image/idea_5.png)
+![Image_1](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/idea1.png)
 
    2. [Idea 2](#Idea-2)
    3. [Idea 3](#Idea-3)
