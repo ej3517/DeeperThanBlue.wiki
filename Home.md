@@ -10,6 +10,7 @@ This page host the pitch, and directs you to all the project documentation.
    2. [Idea 2](#Idea-2)
    3. [Idea 3](#Idea-3)
    4. [Comparison of initial ideas](#Comparison-of-initial-ideas)
+   5. [Final idea development](#Final-idea-development)
 3. [Final solution implementation and build](#Final-solution-implementation-and-build)
    1. [Database](#Database)
    2. [Website and Backend decision making ](#Website-and-Backend-decision-making )
@@ -18,8 +19,10 @@ This page host the pitch, and directs you to all the project documentation.
    5. [Profile and leaderboard](#Profile-and-leaderboard)
 4. [Ethical and sustainability report](#Ethical-and-sustainability-report)
 5. [Record of meeting](#Record-of-meeting)
-6. [Sources](#Sources)
+6. [Record of testing](#Record-of-testing)
 7. [Conclusion](#Conclusion) 
+8. [Sources](#Sources)
+
 
 # Introduction
 # Idea development
@@ -69,6 +72,12 @@ Other APIs:
 
 Based on the comparisons, the arcade game (idea 2) looks like the option most suited to our brief. The problem highlighted (too simple to play) can be solved with further discussion and development.
 
+## Final idea development
+
+Based on discussions with our supervisor, the game could include the following:
+1. Add coding game: teach coding concepts suitable for children, taking inspiration from block-based programming languages like [Scratch](https://scratch.mit.edu/).
+2. Include a leaderboards: promoting healthy competition to make the game more engaging for students as well as promoting them to answer questions to the best of their abilities.
+3. Teacher and student profiles: An interface where teachers can add questions themselves and monitor progress of individual students over time. Arrange a way for teachers to be able to create separate question banks differentiated by subject. This fits the brief even better since there is the scope for the game to comply with the entire key stage 2 curriculum rather than just a few subjects.
 
 # Final solution implementation and build
 
@@ -608,6 +617,8 @@ Draft leaflet produced and sent to supervisors for further feedback. Version 1 o
 * For next week, create an introductory video about the project for McNamara
 ## Week 7 - 8/06
 ## Week 8 - 15/06
+
+# Record of testing
 
 # Conclusion
 
