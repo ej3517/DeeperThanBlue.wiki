@@ -580,8 +580,8 @@ We described the game that we are changing to since the last meeting we had with
 Following this meeting, we went and further developed the idea (explained in detail in the Idea Development section). After this, we split up tasks to start developing the game.
 
 #### Elliot and Toby: Unity
--
--
+- Designed Flappy bird as a base for the project
+- Added object spawning : trash, speedRing and QuestionBlob
 -
 
 #### Nikki and Leo: Database
