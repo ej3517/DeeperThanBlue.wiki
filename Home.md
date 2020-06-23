@@ -14,7 +14,7 @@ This page host the pitch, and directs you to all the project documentation.
    1. [Database](#Database)
    2. [Website and Backend decision making ](#Website-and-Backend-decision-making )
    3. [Arcade game](#Arcade-game)
-   4. [Programming game](#Programming-game)
+   4. [Coding game](#Coding-game)
    5. [Profile and leaderboard](#Profile-and-leaderboard)
 4. [Ethical and sustainability report](#Ethical-and-sustainability-report)
 5. [Record of meeting](#Record-of-meeting)
@@ -347,7 +347,8 @@ private void HandleFloatingObjectSpawning()
 
 ### Boat Speed 
 
-### Coding Challenge
+## Coding game
+
 ![CodingChallengeScene](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/CodingChallengeScene.png)
 #### Description
 The coding challenge aims to teach children the fundamental reasoning behind programming. This is done by using a simple drag and drop interface for them to create their programs. The blue [Blocks Area](#Blocks-Area) bellow shows which blocks they can use as well as making it clear what each block does. The user can drag blocks from here over to the red [Coding Area](#Coding-Area) on the right to build their programs. When the user presses play, the green arrow will guide them through their program and showing the output in the [Game Area](#Game-Area).
@@ -423,8 +424,6 @@ The profile scene is the place where the user can access their personal best sco
 
 The scene can be accessed with buttons both from the MainMenu and the GameOver windows. Once in scene, the left part of the screen remains fixed as a menu, whilst the right side changes according to what the player decides to view.
 
-## Programming game
-TODO - The coding game can be found [here](/ej3517/DeeperThanBlue/wiki/Unity#Coding-Challenge)
 ## Profile and leaderboard
 # Ethical and sustainability report
 
