@@ -423,14 +423,23 @@ When the user hits the play button in the coding area, the button will fire off 
 ### Game Over UI
 
 ## Profile and leaderboard
+### Introduction and design
 
 The profile scene is the place where the user can access their personal best scores and have access to a list of the questions that were not answered correctly or remained unanswered in the past. This enables to view the questions, together with an explanation on the correct answer. 
 
-The scene can be accessed with buttons both from the MainMenu and the GameOver windows. Once in scene, the left part of the screen remains fixed as a menu, whilst the right side changes according to what the player decides to view.
+The scene can be accessed with buttons both from the MainMenu and the GameOver windows. Once in scene, the left part of the screen remains fixed as a menu, whilst the right side changes according to what the player decides to view. The implementation can be seen in the following pictures.
 
 ![Profile1](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/ProfileScene1.png)
 
-![Profile2](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/ProfileScene1.png)
+![Profile2](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/ProfileScene2.png)
+
+### Coding
+(TO DO)
+
+### Reset
+The reset button activates a window on top of the scene (a picture can be found at the end of the subsection), where one can choose to preserve the information and go back to the menu, or reset its data.
+
+Confirming the reset allows to clear the information stored in PlayerPrefs regarding the best scores and statistics on the performance and number of questions correctly answered, without deleting the rest of the information stored in PlayerPrefs (username and password). The code that does this is profileButtonHnadler.cs 
 
 # Ethical and sustainability report
 
