@@ -48,24 +48,9 @@ This page host the pitch, and directs you to all the project documentation.
 |**2**|Useful for teachers to monitor, multiplayer (like Minecraft) so more fun for students|Not straight-forward to play|
 |**3**|Easy to play, teachers can monitor|Maybe too simple to play so might get repetitive|
 
-
-# Project Pitch
-
-## Team
-
-[work in progress] This section will present the team and each one's contribution.
-
-## Goals
-
 ### Game Story Line
 
 Access to all the ideas files about the story line of the game:[Story Line](https://drive.google.com/drive/folders/1s_wPBAHZPzPMP5Z5o4wDBfBWer0rwzc_)
-
-### Features :
-### Subject :
-### Price :
-### Usability :
-### Target User :
 
 # Past and Ongoing Development
 
