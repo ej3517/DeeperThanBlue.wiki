@@ -20,7 +20,12 @@ public class QuizGameController : MonoBehaviour
 }
 ```
 
+The **QuizGameController** is the GameObject that updates the questions and add the answer buttons to the answer panel during the game. Here we are calling the **DataController** which contains all the data fetched at the beginning of the game.
+However the **GameObject.FindObjectOfType** is more of a scene wide search and isn't the optimal way of getting an GameObject. Here we are sure that the **DataController** is in the game as it is initialised when the  game starts in the **Login scene**. This method should only be used as a last resort as it risks to crash the game if the GameObject you are looking for is not found.
+
 ### GetComponent 
+
+The GetComponent<LevelManager>() is a local call. Whatever file is making this call will only search the GameObject that it is attached to. So in the inspector, the file will only search other things in the same inspector window. Such as Mesh Renderer, Mesh Filter, Etc. Or that objects children. I believe there is a separate call for this, though.
 
 ### Use the Unity Engine wisely
 
