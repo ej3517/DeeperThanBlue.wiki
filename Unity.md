@@ -177,10 +177,14 @@ private void HandleFloatingObjectSpawning()
 # Boat Speed 
 
 # Coding Challenge
+![CodingChallengeScene](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/CodingChallengeScene.png)
+## Description
+The coding challenge aims to teach children the fundamental reasoning behind programming. This is done by using a simple drag and drop interface for them to create their programs. The blue [Blocks Area](#Blocks-Area) bellow shows which blocks they can use as well as making it clear what each block does. The user can drag blocks from here over to the red [Coding Area](#Coding-Area) on the right to build their programs. When the user presses play, the green arrow will guide them through their program and showing the output in the [Game Area](#Game-Area).
+## Design Decisions
 ## Blocks Area
 [Currently under development]
 
-The blocks use a polymorphic approach so that they can easily link together and be traversed by a single function call. Each program block inherits from the _block_ class. Most blocks have the same implementation of a function, so it will not overload the base class. An example of this is the validate function. As most blocks do not directly depend on another block, the structure will always be valid. 
+The blocks use a polymorphic approach so that they can easily link together and be traversed by a single function call. Each program block inherits from the _block_ class. Most blocks have the same implementation of a function, so it will not overload the base class. An example of this is the validate function. As most blocks do not directly depend on another block and the structure will always be valid. 
 
 ```c# 
     public virtual bool Validate()
@@ -192,32 +196,27 @@ The blocks use a polymorphic approach so that they can easily link together and 
     }
 ```
 
-However, the loop block can be invalid if there is not specified how many times it should loop. That block will therefore have an overridden version of the Validate function. To make this block true, the condition has to be valid, and it also has to check that the content of the loop and what comes after is both valid. 
+However, the loop block would need to check if the content of it's loop is valid as well as the blocks after. The block therefore needs to have an overridden version of the validate function. To make this block true, the loop content and what comes after both have to be valid.
 
 ```c# 
     public override bool Validate()
     {
-        bool cond, inside, below;
-        
-        if (loopCond == null)
-            return false;
-        else
-            cond = loopCond.Validate();
+        bool inside, below;
 
         if (loopNext == null)
-            inside = true;
+            inside = false;      //Change to allow empty scopes
         else
             inside = loopNext.Validate();
 
         if (belowBlock == null)
-            below =  true;
+            below = true;
         else
             below = belowBlock.Validate();
 
-        return cond && inside && below;
+        return inside && below;
     }
 ```
-
+![Polymorphism](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/BlockInheritance.png)
 
 
 
