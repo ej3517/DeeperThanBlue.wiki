@@ -38,4 +38,6 @@ The GetComponent<LevelManager>() is a local call. Whatever file is making this c
 ### QuizGameController.cs 
 ### ButtonHandler.cs 
 
-## The correct procedure to spawn GameObjetcs during the game
+hello
+
+## The correct procedure to spawn GameObjects
