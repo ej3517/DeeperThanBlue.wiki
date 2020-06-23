@@ -50,6 +50,6 @@ If you followed the previous [tutorial](https://cloud.ibm.com/docs/cloud-foundry
 
 ### Cloudant setup 
 
-<img src="https://github.com/ej3517/DeeperThanBlue/blob/master/Images/Cloudant.png" width="750">
+<img src="https://github.com/ej3517/DeeperThanBlue/blob/master/Images/Cloudant.png" width="1000">
 
 
