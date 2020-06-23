@@ -643,8 +643,11 @@ Draft leaflet produced and sent to supervisors for further feedback. Version 1 o
 
 ### Work for next time:
 #### Elliot and Toby: Unity
-* Designed the quiz game : the question appear with a timer when the fish hits a shell.
-* tuned the score update according to the 
+* Tuned the all game :
+   * Fish speed / Boat speed / Floating object speed
+   * The way the points are gained : distance / easy question / hard question
+* Design a continuous scrolling background (animation)
+* Change the design of the game, choose the final sprites for the game
 
 ## Week 7 - 8/06
 ## Week 8 - 15/06
