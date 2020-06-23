@@ -418,13 +418,12 @@ When the user hits the play button in the coding area, the button will fire off 
 
 ### Game Over UI
 
-### Profile Scene
+## Profile and leaderboard
 
 The profile scene is the place where the user can access their personal best scores and have access to a list of the questions that were not answered correctly or remained unanswered in the past. This enables to view the questions, together with an explanation on the correct answer. 
 
 The scene can be accessed with buttons both from the MainMenu and the GameOver windows. Once in scene, the left part of the screen remains fixed as a menu, whilst the right side changes according to what the player decides to view.
 
-## Profile and leaderboard
 # Ethical and sustainability report
 
 ### Ethics
