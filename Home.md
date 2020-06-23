@@ -5,7 +5,10 @@ This page host the pitch, and directs you to all the project documentation.
 # Contents
 
 1. [Introduction](#Introduction)
-2. [Full Design History](#Full-Design-History)
+2. [Idea development](#Idea-development)
+   1. [Idea 1](#Idea-1)
+   2. [Idea 2](#Idea-2)
+   3. [Idea 3](#Idea-3)
 3. [Final Solution](#Final-Solution)
 4. [Implementation](#Implementation)
    1. [Database](#Database)
@@ -19,13 +22,23 @@ This page host the pitch, and directs you to all the project documentation.
 
 
 # Introduction
-# Full Design History
+# Idea development
+
+## Idea 1 
+## Idea 2 
+## Idea 3 
+
 # Final Solution
 # Implementation
+
 ## Database
+
 ## Website
+
 ## Arcade game
+
 ## Programming game
+
 ## Profile and leaderboard
 # Ethical and sustainability report
 # Record of meeting
@@ -33,8 +46,7 @@ This page host the pitch, and directs you to all the project documentation.
 
 # Idea development
 
-### Idea 1 
-[Environmental game](https://drive.google.com/file/d/1YCFD8-fHFRdWcvtIQ0mSTPTf2JzSMFxx/view?usp=sharing)
+
 ### Idea 2 
 [Watson based learning resource](https://drive.google.com/file/d/1Zfsk-VFXW4yOoj7JCJomXhrvF1wdJ-MT/view?usp=sharing)
 ### Idea 3 
