@@ -125,19 +125,30 @@ Following this meeting, we went and further developed the idea (explained in det
 
 #### Nikki and Leo: Database
 Used node.js and MongoDB (as suggested by Jon) to create a CRUD app that would allow teachers to set questions. Basic framework used is found on [this website](https://zellwk.com/blog/crud-express-mongodb/). Tried using HTML to make the UI but there was no way of dynamically adding content which is what would be required for the teachers. Hence, used a template engine (embedded JavaScript) to generate the HTML.
+
+No key problems encountered when developing the app, although at one point the server wasn't processing the post request consistently and as expected. This was due to some error within MongoDB where the collection being called from the post function was not found. This was redone by deleting the collection and making a new one.
+
 #### Joao: Leaderboard
 -
 -
 -
 
-
+### Work for next week
+*
+* Integrate Watson language translator API with the database server such that when the teacher inputs a language question, the word is translated automatically using the API. **Note:** it was considered that we don't use Watson for the database, and instead use it in the game itself using the Watson Unity SDK, but since Watson is quite slow to translate it would make the game slow-paced and impact how engaging it is for players.
+*
 # Week 4 - 18/05
+
+#### Nikki and Leo: Database
+From last week, the CRUD app used for teachers to post questions was already done and we were required to use the Watson API. The API key was added and the app worked such that Watson automatically translated. However, we noticed there were problems with the quality of the translation and some of the translations were not accurate or didn't offer alternative current translations. **Since these issues would negatively impact the educative aspect of learning the languages, we decided to exclude the use of Watson API.** In Week 3, Jon had mentioned this problem, so after discussing the alternatives he agreed that it would be better to find a different way of processing language questions.
 
 # Week 5 - 25/05
 
 ### Changes in database:
 1. Database technology: IBM Cloudant instead of MongoDB. 
 2. Hosted using IBM Bluemix
+
+Reasons for this changes were that it was easier to use
 
 ### Miscellaneous
 Draft leaflet produced and sent to supervisors for further feedback. Version 1 of the leaflet was modified to reduce the amount of text and include more diagrams for clearer view of how technologies link to each other.
