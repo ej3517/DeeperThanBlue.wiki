@@ -98,6 +98,30 @@ private void HandleFloatingObjectSpawning() {
 ```
 
 #### StateController.cs 
+
+The whole game is based of state transition. All the ```GameObject``` behaviour are controlled with the different ```currentState``` variable. Before calling or modifying any ```Object``` property within another script try to update the ```currentState``` first.
+
+```C#
+public class StateController : MonoBehaviour
+{
+    public enum State
+    {
+        WaitingToStart,
+        Playing,
+        WaitingAnswer,
+        Dead,
+        Won
+    }
+
+    public State currentState;
+
+    private void Awake()
+    {
+        currentState = State.WaitingToStart; // Fist state of the game
+    }
+
+```
+
 #### QuizGameController.cs 
 #### ButtonHandler.cs 
 
