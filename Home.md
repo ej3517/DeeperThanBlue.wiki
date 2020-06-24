@@ -375,15 +375,11 @@ As our experience grew during the project, the first objects we designed are gen
 
 #### The ```Instance()``` and the ```Destroy()``` methods explained with the ground generation
 
-##### Description
-
 The game is designed so that the **Fish** remains in the centre of the scene and everything else moves horizontally from the left to the right. It gives the illusion that the **Fish** is moving forward.
 
 The ground is composed of 2 types of objects, **Pipe** and **Reef**. Different types create a more lively environment. 
 
 ![Ground](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/GameSceneObjects.png)
-
-##### Explanation
 
 The ground GameObject are created beyond the left bound of the camera.
 
@@ -442,6 +438,35 @@ List of the GameObjects that use the ```Instance()```/```Destruction()``` option
 #### Object pooling explained with the Quiz Game
 
 ![QuizGame](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/QuizGameScene.png)
+
+
+The answer buttons in the answer panel of the question window pop-up are updated using **Object Pooling**. It is done in *QuizGameController.cs* and *SimpleObjectPool.cs*.
+
+```C#
+ private void ShowQuestion()
+    {
+        //////////////////////////  FIRST PHASE  //////////////////////////// 
+        while (answerButtonGameObjects.Count > 0)
+        {
+            answerButtonObjectPool.ReturnObject(answerButtonGameObjects[0]); // SimpleObjectPool.ReturnObject()
+            answerButtonGameObjects.RemoveAt(0);
+        }
+        //////////////////////////  SECOND PHASE  ///////////////////////////  
+        for (int i = 0; i < questionData.answers.Length; i++) // for all the possible answers to this question
+        {
+            GameObject answerButtonGameObject = answerButtonObjectPool.GetObject(); // SimpleObjectPool.GetObject()
+            AnswerButton answerButton = answerButtonGameObject.GetComponent<AnswerButton>();
+            answerButton.SetUp(questionData.answers[i]);
+            answerButtonGameObject.transform.SetParent(answerButtonParent, false); // add the buttons to the Answer panel
+        }
+    } 
+``` 
+
+The ```ShowQuestion()``` method performs the **Object Pooling**.
+
+**First phase** : remove all the answer buttons from the panel by calling ```SimpleObjectPool.ReturnObject()```. This method pushes all the answer buttons from the previous question into a pool, a ```Stack``` of GameObjects, while deactivating them.
+
+**Second phase** : activate some of the GameObjects from the pool with the updated content by calling ```SimpleObjectPool.GetObject() ```. If there are not enough answer buttons in the pool to display all the possible answers a new answer button GameObject is instantiated. Therefore we only call ```Instantiate()``` when it is necessary and we never use ```Destroy()```. Finally allocate all the new answer buttons into answer panel to be displayed during the game.
 
 ### Game difficulty
 
