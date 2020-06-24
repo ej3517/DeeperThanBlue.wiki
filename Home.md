@@ -28,6 +28,9 @@ This page host the pitch, and directs you to all the project documentation.
 # Introduction
 As a project started in the midst of a quarantine due to COVID-19, we realised the lack of unique methods in which teachers could interact with their students. The inspiration for the project was a final product where students could play a game while actively learning from source material which can be selected by the teacher. While the quarantine caused by COVID-19 is a temporary situation there are many other examples where products such as the one we aimed of developing would be useful. Many countries with large rural areas such as India report a relatively low literacy rate compared to other countries, mainly due to lack of schools and transportation infrastructure. Hence, a less costly solution in the form of online education can be used. Finally, the current market exhibits a large sector for online education given the explosive rise of internet in rural areas of countries such as India. Given these advantageous prerequisites we decided to go forth and develop our idea into a product. The following documentation will provide information on the product and insight on certain design choices from which we had to choose from.
 
+**quick sum up of the Code guide for future developments page:**
+[Code guide for future developments](https://github.com/ej3517/DeeperThanBlue/wiki/Code-Guide-for-Future-Developments). 
+
 # Idea development
 
 ## Idea 1 
