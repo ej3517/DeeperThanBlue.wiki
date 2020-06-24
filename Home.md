@@ -426,7 +426,7 @@ if (reef.GetXPosition() < MyGlobals.DESTROY_X_POSITION)
 
 **Prefabs definition** : Unity’s Prefab system allows you to create, configure, and store a GameObject complete with all its components, property values, and child GameObjects as a reusable Asset. The Prefab Asset acts as a template from which you can create new Prefab instances in the Scene
 
-The game is somehow periodic as the **Pipes** and **Reefs** are continuously spawned. In order to optimise this a characteristic, GameObjects are created during the game using prefabs and destroy when they become useless to the game. As the result the number of GameObject on the scene is almost constant. It reduces the computational cost of the game while and running and prevents the Engine to encounter any memory limitation.
+The **Reef** is continuously spawned during the game. In order to optimise the code, GameObjects are created during the game using prefabs and destroy when they become useless to the game. As the result the number of GameObject on the scene is almost constant and it reduces the complexity.
 
 #### Other moving GameObject
 
