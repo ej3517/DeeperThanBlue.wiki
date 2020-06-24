@@ -123,6 +123,8 @@ List of the GameObjects that use the ```Instance()```/```Destruction()``` option
 
 #### Object pooling explained with the Quiz Game
 
+![QuizGame](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/QuizGameScene.png)
+
 ### Game difficulty
 
 Once the **Fish** location boundaries are defined the floating objects are spawned based on probability rules:
