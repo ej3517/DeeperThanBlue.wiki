@@ -8,7 +8,8 @@ To do this we will show which folders contain what part of the code and how they
 
  * Repo
    * Main Game
-
+     * [Managing objects](#arcade-game)
+     * [Cloudant Interface](#cloudant-interface)
    * Multiplayer scripts
 
    * IBM Watson Api
