@@ -749,6 +749,7 @@ Draft leaflet produced and sent to supervisors for further feedback. Version 1 o
 #### Elliot and Toby: Unity
 * Designed the quiz game : the question appear with a timer when the fish hits a shell.
 * tuned the score update and the fish state with the player answer.
+* Added the loop block and fixed so that the size changes with the scope length. 
 
 #### Joao: Web App
 * Implemented basic website on the IBM Cloud Foundry server
@@ -767,6 +768,8 @@ Draft leaflet produced and sent to supervisors for further feedback. Version 1 o
    * The way the points are gained : distance / easy question / hard question
 * Design a continuous scrolling background (animation)
 * Change the design of the game, choose the final sprites for the game
+* Added the variable blocks and block spawning
+
 
 #### Joao: WebApp 
 * WebApp MainPage:
@@ -782,6 +785,8 @@ Draft leaflet produced and sent to supervisors for further feedback. Version 1 o
 ### Work done during week
 #### Elliot and Toby: Unity
 * Used the loading page to fetch the question from the database and then use the data to update the quiz game.
+* Added menus and pop-up boxes to the coding game
+
 
 #### Joao and Leo: Web App 
 * Website: 
@@ -801,6 +806,7 @@ Draft leaflet produced and sent to supervisors for further feedback. Version 1 o
   * Matched module and school queries to fill leaderboard entries for TOP 10 students on each module
 * Cloudant Interface:
   * Implemented the ```CloudantInterface.cs``` container and processed the JSON string data into a C# object to be used by the ```QuizGameController.cs```
+* Fixed bugs and improved the overall player experience. 
 
 #### Joao and Leo: WebApp 
 * Added dynamic module registering to the database
