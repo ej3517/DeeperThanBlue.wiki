@@ -148,7 +148,7 @@ The ```ShowQuestion()``` method performs the **Object Pooling**.
 
 **First phase** : remove all the answer buttons from the panel by calling ```SimpleObjectPool.ReturnObject()```. This method pushes all the answer buttons from the previous question into a pool, a ```Stack``` of GameObjects, while deactivating them.
 
-**Second phase** : activate some of the GameObjects from the pool and allocate them into answer panel with the updated content by calling ```SimpleObjectPool.GetObject() ```. If there are not enough answer buttons in the pool to display all the possible answers a new answer button GameObject is instantiated. Therefore we only call ```Instantiate()``` when it is necessary and we never use ```Destroy()```.
+**Second phase** : activate some of the GameObjects from the pool with the updated content by calling ```SimpleObjectPool.GetObject() ```. If there are not enough answer buttons in the pool to display all the possible answers a new answer button GameObject is instantiated. Therefore we only call ```Instantiate()``` when it is necessary and we never use ```Destroy()```. Finally allocate all the new answer buttons into answer panel to be displayed during the game.
 
 ### Game difficulty
 
