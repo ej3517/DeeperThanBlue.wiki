@@ -16,7 +16,8 @@ This page host the pitch, and directs you to all the project documentation.
    2. [Website and Backend decision making ](#Website-and-Backend-decision-making )
    3. [Arcade game](#Arcade-game)
    4. [Coding game](#Coding-game)
-   5. [Profile and leaderboard](#Profile-and-leaderboard)
+   5. [Data Controller](#Data-Controller)
+   6. [Profile and leaderboard](#Profile-and-leaderboard)
 4. [Ethical and sustainability report](#Ethical-and-sustainability-report)
 5. [Record of meeting](#Record-of-meeting)
 6. [Record of testing](#Record-of-testing)
@@ -455,6 +456,17 @@ The information is stored in PlayerPrefs (i.e. in the game) rather than in the d
 The reset button activates a window on top of the scene (a picture can be found at the end of the subsection), where one can choose to preserve the information and go back to the menu, or reset its data.
 
 Confirming the reset allows to clear the information stored in PlayerPrefs regarding the best scores and statistics on the performance and number of questions correctly answered, without deleting the rest of the information stored in PlayerPrefs (username and password). The code that does this is ```profileButtonHnadler.cs``` 
+
+## Data Controller
+
+The game requires to be connected with the Cloudant Database in some way. It is from the Cloudant Database that the game will fetch the username details such as its school, modules signed up to and corresponding highscore. As a summary, the game will need to fetch: 
+
+  * Classes and modules to which the user is signed up to; 
+  * Questions and corresponding answers for each of these modules; 
+  * Scores from other players signed up to this modules so that it can fill leaderboard.
+
+Fetching this data as it is required would be unpractical as it would require the user to have constant access to a Wifi connection as well as it would cause an overhead at the database server. To  
+
 
 ## Leaderboard 
 
