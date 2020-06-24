@@ -77,9 +77,9 @@ If you wish to read data from the database, this will be allowed so far. To do i
 
 ### How to connect Objects together
 
-This section does not aim to explain how the Unity Software works but rather to describe and explain where we wasted the most time. Objects are the essence Game design, they continuously call each other and you often want to change their property using another Object script. However, coding games is different than traditional programming and calling and modifying an Object property can become tricky if you don't know how to do it. There are different options to do it and we are going to explain them with examples.
+This section does not aim to explain how **Unity** works but rather to describe and explain where we spent the most time. **Objects** are the essence of the game design, they continuously call and modify each other. You often want to change their property using other Objects script. However, coding games requires some specific skills and linking references become tricky if you don't know how to do it. Here are the different options to do it.
 
-#### FindObjectOfType method
+#### ```GameObject.FindObjectOfType()``` and ```GameObject.Find()``` method 
 
 ```C#
 public class QuizGameController : MonoBehaviour
@@ -88,15 +88,18 @@ public class QuizGameController : MonoBehaviour
 
    private void Start()
    {
-      dataController = FindObjectOfType<DataController>();
+      dataController = GameObject.FindObjectOfType<DataController>();
    }
 }
 ```
+The ```GameObject.FindObjectOfType<type>()``` returns the Object that matches the specified ```type```. It returns ```null``` if no Object matches the type.
 
-The **QuizGameController** is the GameObject that updates the questions and add the answer buttons to the answer panel during the game. Here we are calling the **DataController** which contains all the data fetched at the beginning of the game.
-However the **GameObject.FindObjectOfType** is more of a scene wide search and isn't the optimal way of getting an GameObject. Here we can use it because we are sure that the **DataController** is in the **Game scene** because it is initialised when the  game starts in the **Login scene**. This method should only be used as a last resort as it risks to crash the game if the GameObject you are looking for is not found.
+In this example the **QuizGameController** updates the questions and answers buttons during the game. Here we are referring to the **DataController** which contains all the data fetched at the beginning of the game.
+```GameObject.FindObjectOfType()``` is more of a scene wide search and isn't the optimal way of getting an GameObject. It should only be used as a last resort as it returns ```null``` if no Object matches the type and may crash the entire game. We are here in a specific situation where the app must start at the **Login scene** where the DataController is initialised and stored for the rest of the game so we are certain to find in **Game scene*.
 
-#### GetComponent 
+The ```GameObject.Find( str name )``` method finds a GameObject by ```name``` in the scene and and returns it.
+
+#### ```GameObject.GetComponent()``` 
 
 ```C#
 public class QuizGameController : MonoBehaviour
@@ -110,11 +113,12 @@ public class QuizGameController : MonoBehaviour
 }
 ```
 
-The GetComponent<LevelManager>() is a local call. Whatever file is making this call will only search the GameObject that it is attached to. So in the inspector, the file will only search other things in the same inspector window. Or that objects children. Yet it is a safest option to call a GameObject it also gives a lot of restriction on the Objects.
+The ```GameObject.GetComponent<type>()``` returns the component of type ```type``` if the game object has one attached, null if it doesn't.
+It is a local call where the file making the call will only search for the GameObject that it is attached to. Therefore it will only look for Objects in the same inspector window or for Objects children. Yet it is a safer option than ```GameObject.Find()``` it also gives a lot of restriction on the Objects you can call.
 
 #### Use the Unity Engine
 
-The Unity software is a very powerful tool and you often don't need any line of code to control your GameObjects. The easiest way to call and modify a GameObject is to declare a public global variable in the script and then to drag and drop the GameObject desired in the **Inspector** in Unity.
+The Unity software is a very powerful tool and not using it would be a mistake. You can often replace 15 lines of code in your editor with a single click in Unity. The easiest way to actually call and modify a GameObject is to declare a public global variable in the script and then to drag and drop the desired GameObject **Inspector**.
 
 ```C#
 public class QuizGameController : MonoBehaviour
@@ -125,7 +129,7 @@ public class QuizGameController : MonoBehaviour
 
 ![Drag and drop Object](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/drag_drop_object.png)
 
-Here we declared the **levelScript** variable within the **QuizGameController** script. The public variable then appears in the QuizGameController Inspector and we just to drop the **Level** GameObject to make the connection.
+Here we declared the **levelScript** variable within the **QuizGameController** script. The public variable then appears in the QuizGameController Inspector and dragging and dropping the **Level** GameObject automatically makes the connection.
 
 ### The most important files of the arcade game projects
 
