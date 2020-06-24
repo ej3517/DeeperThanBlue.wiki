@@ -202,7 +202,7 @@ The link between the Unity Game and the local database will be made through an H
 
 Our game is currently composed of 7 Scenes:
 
-![Game Architecture](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/game-architecture.png
+![Game Architecture](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/game-architecture.png)
 
 #### Main Menu
 
