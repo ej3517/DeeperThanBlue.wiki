@@ -66,12 +66,32 @@ private void OnTriggerEnter2D(Collider2D col)
 ```
 
 #### Boat.cs 
+
+The *Boat.cs* is the **Boat GameObject**'s script. It controls the relative speed of the **Boat** with respect to the **Fish**.
+
+```C#
+private void Update()
+{
+    switch (stateControllerScript.currentState)
+    {
+        case StateController.State.Playing:
+            relativeSpeedOfBoatWrtFish = boatSpeed - Level.GetInstance().birdSpeed;
+            // Compare the speed of the boat and the fish
+            Move(relativeSpeedOfBoatWrtFish);
+            break;
+    }
+}
+
+private void Move(float speed)
+{
+    boatRigidBody2D.velocity = Vector2.right * speed;
+    // exertion of forward force 
+}
+```
 #### Level.cs 
 #### StateController.cs 
 #### QuizGameController.cs 
 #### ButtonHandler.cs 
-
-hello
 
 ## Spawning new GameObjects
 
