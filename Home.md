@@ -676,9 +676,14 @@ Draft leaflet produced and sent to supervisors for further feedback. Version 1 o
 * Added animation to the game
 * Added music and sound effect
 * Leaderboard:
-  * // 
+  * Added the Leaderboard UI 
+  * Matched module and school queries to fill leaderboard entries for TOP 10 students on each module
 * Cloudant Interface:
-  * // 
+  * Implemented the ```CloudantInterface.cs``` container and processed the JSON string data into a C# object to be used by the ```QuizGameController.cs```
+
+#### Joao and Leo: WebApp 
+* Added dynamic module registering to the database
+* Fixed minor bugs throughout the App 
 
 
 # Record of testing
