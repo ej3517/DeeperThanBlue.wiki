@@ -63,7 +63,7 @@ The game is designed so that the **Fish** remains in the centre of the scene and
 
 The ground is composed of 2 types of objects, **Pipe** and **Reef**. Different types create a more lively environment. 
 
-![Ground](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/Ground.png)
+![Ground](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/GameSceneObjects.png)
 
 ##### Explanation
 
