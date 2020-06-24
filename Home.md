@@ -595,6 +595,7 @@ We described the game that we are changing to since the last meeting we had with
 
 Following this meeting, we went and further developed the idea (explained in detail in the Idea Development section). After this, we split up tasks to start developing the game.
 
+### Work done during week
 #### Elliot, Joao and Toby: Unity
 - Designed Flappy bird as a base for the project
 - Added object spawning : trash, speedRing and QuestionBlob
@@ -609,6 +610,7 @@ No serious problems encountered during the development of the CRUD app but at on
 * Include Watson Language Translator API such that when the teacher inputs a word to be translated, the translation is done automatically.
 ## Week 4 - 18/05
 
+### Work done during week
 #### Nikki and Leo: Database
 From last week, Watson has been integrated with the database and the translations come up automatically on the host website. However, the quality of translations was not always acceptable for the use. For words with several correct translations, Watson would only identify one. For the purposes of teaching children languages, this would not be effective. **Hence, Watson is no longer used to aid the language translation features.** We discussed this with Jon and he agreed that our alternative solution (whereby the teacher would input the correct answers themselves) is more suitable. 
 
@@ -631,10 +633,14 @@ MongoDB is suitable but doesn't have a good HTTP REST API and because of that, i
 ### Miscellaneous
 Draft leaflet produced and sent to supervisors for further feedback. Version 1 of the leaflet was modified to reduce the amount of text and include more diagrams for clearer view of how technologies link to each other.
 
-### Work for next time:
+### Work done during week
 #### Elliot and Toby: Unity
 * Designed the quiz game : the question appear with a timer when the fish hits a shell.
 * tuned the score update and the fish state with the player answer.
+
+#### Joao: Web App
+* Implemented basic website on the IBM Cloud Foundry server
+* Experimented with different databases and did research on which would suit the project better
 
 ## Week 6 - 1/06
 
@@ -642,7 +648,7 @@ Draft leaflet produced and sent to supervisors for further feedback. Version 1 o
 * Leaflet changed according to feedback from supervisors and submitted
 * For next week, create an introductory video about the project for McNamara
 
-### Work for next time:
+### Work done during week
 #### Elliot and Toby: Unity
 * Tuned the all game :
    * Fish speed / Boat speed / Floating object speed
@@ -650,17 +656,39 @@ Draft leaflet produced and sent to supervisors for further feedback. Version 1 o
 * Design a continuous scrolling background (animation)
 * Change the design of the game, choose the final sprites for the game
 
+#### Joao: WebApp 
+* WebApp MainPage:
+  * Added login and register page with redirect to main form 
+  * Implemented login with cookie emission
+* Database:
+  * Associated Cloudant to the server App
+  * Implemented basic insert and query functions in server on Node.js 
+
+
 ## Week 7 - 8/06
 
-### Work for next time:
+### Work done during week
 #### Elliot and Toby: Unity
 * Used the loading page to fetch the question from the database and then use the data to update the quiz game.
 
+#### Joao and Leo: Web App 
+* Website: 
+  * Added side bar for account navigation
+  * Added question view form to give user info in regard to submitted questions
+* Database: 
+  * Tested database with CURL command line to get better API intuition
+
+
 ## Week 8 - 15/06
 
-#### Elliot and Toby: Unity
+#### Elliot, Joao and Toby: Unity
 * Added animation to the game
 * Added music and sound effect
+* Leaderboard:
+  * // 
+* Cloudant Interface:
+  * // 
+
 
 # Record of testing
 
