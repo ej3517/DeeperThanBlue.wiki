@@ -16,7 +16,7 @@ Our game is currently composed of 7 Scenes:
 
 **Definition of Game Objects** : GameObjects are the fundamental objects in Unity that represent characters, props and scenery. They do not accomplish much in themselves but they act as containers for Components, which implement the real functionality.
 
-#### The Fish example
+#### The Fish Object example
 
 ##### Rigidbody2D
 
