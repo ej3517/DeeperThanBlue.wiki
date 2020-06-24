@@ -121,7 +121,8 @@ List of the GameObjects that use the ```Instance()```/```Destruction()``` option
 
 ![QuizGame](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/QuizGameScene.png)
 
-The ```Answer Button``` pooling is performed in *QuizGameController.cs* and *SimpleObjectPool.cs*.
+
+The answer buttons in the answer panel of the question window pop-up are updated using **Object Pooling**. It is done in *QuizGameController.cs* and *SimpleObjectPool.cs*.
 
 ```C#
  private void ShowQuestion()
@@ -129,14 +130,13 @@ The ```Answer Button``` pooling is performed in *QuizGameController.cs* and *Sim
         //////////////////////////  FIRST PHASE  //////////////////////////// 
         while (answerButtonGameObjects.Count > 0)
         {
-            answerButtonObjectPool.ReturnObject(answerButtonGameObjects[0]);
+            answerButtonObjectPool.ReturnObject(answerButtonGameObjects[0]); // SimpleObjectPool.ReturnObject()
             answerButtonGameObjects.RemoveAt(0);
         }
         //////////////////////////  SECOND PHASE  ///////////////////////////  
-        // for all the possible answers to this question
-        for (int i = 0; i < questionData.answers.Length; i++) 
+        for (int i = 0; i < questionData.answers.Length; i++) // for all the possible answers to this question
         {
-            GameObject answerButtonGameObject = answerButtonObjectPool.GetObject(); // activate the inactive answer buttons or Instantiate new ones if necessary
+            GameObject answerButtonGameObject = answerButtonObjectPool.GetObject(); // SimpleObjectPool.GetObject()
             AnswerButton answerButton = answerButtonGameObject.GetComponent<AnswerButton>();
             answerButton.SetUp(questionData.answers[i]);
         // add the buttons to the Answer panel
@@ -145,11 +145,11 @@ The ```Answer Button``` pooling is performed in *QuizGameController.cs* and *Sim
     } 
 ``` 
 
-The ```ShowQuestion()``` methods updates the questions and answers and add the new buttons to the answer panel using **Object Pooling.
+The ```ShowQuestion()``` method performs the **Object Pooling**.
 
-**First phase** : remove all the answer buttons by calling ```SimpleButtonObjectPool.ReturnObject(answerButtonGameObjects[i]```. This method pushes all the used buttons to a pool, a ```Stack``` of GameObject, while turning them into inactive instances.
+**First phase** : remove all the answer buttons from the panel by calling ```SimpleButtonObjectPool.ReturnObject(answerButtonGameObjects[i]```. This method pushes all the answer buttons from the previous question into a pool, a ```Stack``` of GameObjects, while turning deactivating them.
 
-**Second phase** : add answer button to the panel with the updated content by activating the GameObjects from the pool. If there are not enough answer buttons in the stack to display all the possible answer the method Instantiate a new answer button GameObject. Therefore we only call ```Instantiate()``` when it is necessary.
+**Second phase** : activate some of the GameObjects from the pool and allocate them into answer panel with the updated content. If there are not enough answer buttons in the pool to display all the possible answers a new answer button GameObject is instantiated. Therefore we only call ```Instantiate()``` when it is necessary and we never use ```Destroy()```.
 
 ### Game difficulty
 
