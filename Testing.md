@@ -1,6 +1,6 @@
 |Date| What is being tested | Any problems encountered|
 |---|---|---| 
-|Watson| 
+|Watson/IBM Cloud| 
 |---|How well does Watson translator API work|Tested on NodeRED but found that the time taken for translation is too long for it to be feasible for playing during the game|
 |Database| 
 |---|MongoDB and node.js CRUD app's ability to process post, get, put and post requests with the EJS interface| Worked fine, small problem with MongoDB collections but fixed with replacing the old collection|
