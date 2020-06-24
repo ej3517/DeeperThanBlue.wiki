@@ -1,5 +1,9 @@
 ## Arcade game
 
+### Unity
+
+Unity is the game engine where are going to design our 2D game. As game designers, our role is going to create scenes, levels and sprites, to apply 2D physics to the GameObjects, to write scripts and to add audio and animation.
+
 ### Different Scene 
 
 **Definition** : Scenes contain the environments and menus of your game. Think of each unique Scene file as a unique level. In each Scene, you place your environments, obstacles, and decorations, essentially designing and building your game in pieces.
@@ -15,10 +19,12 @@ A screen space point is defined in pixels. The bottom-left of the screen is (0,0
 
 A world space point is defined in global coordinates (for example, Transform.position).
 
-### Fish move
+### Handle GameObjects
 
 **Definition of Game Objects** : GameObjects are the fundamental objects in Unity that represent characters, props and scenery. They do not accomplish much in themselves but they act as containers for Components, which implement the real functionality.
 
+Your 
+### Fish move
 The **Fish** is the GameObject, the main character, that the user can control. It contains a **Rigidbody2d** which puts it under the control of the physics engine. By itself, this means that the avatar will be affected by gravity and can be controlled from scripts using forces. By adding the appropriate collider component, the sprite will also respond to collisions with other sprites. 
 
 Here the **Fish** movement is constrains to the vertical axis. While playing it falls naturally and by pressing the space bar, its **Velocity** varies to make is move upward.
