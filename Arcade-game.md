@@ -126,16 +126,30 @@ The ```Answer Button``` pooling is performed in *QuizGameController.cs* and *Sim
 ```C#
  private void ShowQuestion()
     {
-        RemoveAnswerButton(); // deactivate the previous answer buttons without destroying 
+        // First phase : 
+        while (answerButtonGameObjects.Count > 0)
+        {
+            answerButtonObjectPool.ReturnObject(answerButtonGameObjects[0]);
+            answerButtonGameObjects.RemoveAt(0);
+        }
+        // Second phase : 
         // for all the possible answers to this question
         for (int i = 0; i < questionData.answers.Length; i++) 
         {
             GameObject answerButtonGameObject = answerButtonObjectPool.GetObject(); // activate the inactive answer buttons or Instantiate new ones if necessary
+            AnswerButton answerButton = answerButtonGameObject.GetComponent<AnswerButton>();
+            answerButton.SetUp(questionData.answers[i]);
         // add the buttons to the Answer panel
             answerButtonGameObject.transform.SetParent(answerButtonParent, false); // worldPositionStays argument set to false -> This will retain local orientation and scale
         }
-    }
+    } 
 ``` 
+
+The ```ShowQuestion()``` methods updates the questions and answers and add the new buttons to the answer panel using **Object Pooling.
+
+**First phase** : remove all the answer buttons by calling ```SimpleButtonObjectPool.ReturnObject(answerButtonGameObjects[i]```. This method pushes all the used buttons to a pool, a ```Stack``` of GameObject, while turning them into inactive instances.
+
+**Second phase** : add answer button to the panel with the updated content by activating the GameObjects from the pool. If there are not enough answer buttons in the stack to display all the possible answer the method Instantiate a new answer button GameObject. Therefore we only call ```Instantiate()``` when it is necessary.
 
 ### Game difficulty
 
