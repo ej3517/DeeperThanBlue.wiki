@@ -33,7 +33,7 @@ private void Jump()
     }
 ```
 
-#### Colliders
+##### Colliders
 
 Now that we have added a Rigidbody2D to the **Fish**, it has a mass and it can interact with forces applied to it. However, it also needs to to understand when it comes in contact with these other elements. The **Fish** needs a collision type that will allow it to be affected by these forces it comes in contact with. There are different collision types available to us. We will use here 2 **Circle collider 2D** to cover the entire **Fish** sprite. 
 
