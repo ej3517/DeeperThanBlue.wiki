@@ -279,3 +279,10 @@ Controls all the **Buttons** functionalities.  You should rather create a new me
 ### Spawning new GameObjects
 
 Object Spawning is one of the most important feature and subject of the game. If you wish to spawn new object I would recommend to look at [Object Spawning](https://github.com/ej3517/DeeperThanBlue/wiki/Home/#Object-Spawning) in the Arcade Game section of the Home page (warning : the link is unstable so you might end up in the wrong section of the  [Home page](https://github.com/ej3517/DeeperThanBlue/wiki/Home)).
+
+
+## Cloudant Interface 
+
+Cloudant has mentioned in the the homepage has a great HTTP REST API interface. This was one of the main reasons why we chose it as our database. 
+
+One of its advantages is one can make the basic CRUD requests - Create, read, update, delete - with simple HTTP requests. To do this in the game, we had to create our own container which performs these operations - ```CloudantInterface.cs```.  
