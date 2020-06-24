@@ -854,6 +854,9 @@ Draft leaflet produced and sent to supervisors for further feedback. Version 1 o
 
 # Conclusion
 
+Concluding, we believe that the project has great potential and room for further development:
+* Web App:
+  * Detailed statistics page for displaying the student's performance.
 # Sources 
 
 - [IBM older project](https://newsroom.ibm.com/2020-03-05-Sea-Trials-Begin-for-Mayflower-Autonomous-Ships-AI-Captain)
