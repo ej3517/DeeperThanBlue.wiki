@@ -37,7 +37,7 @@ This page host the pitch, and directs you to all the project documentation.
 
 ## Idea 2 
 
-#### Arcade Game
+#### Phone Game
 <br />
 
 ![Arcade Game Story Line](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/Arcade-Game-Story-Line.gif)
