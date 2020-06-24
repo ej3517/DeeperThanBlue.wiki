@@ -371,4 +371,4 @@ To make a successful request to the database, you will require an authorisation 
         }
 ``` 
 
-The AuthenticationValue string to be sent is a BASIC token produced in the following manner: 
+The AuthenticationValue string to be sent is a BASIC token produced by using a Python script. A tutorial on how to produce this authorization token can be found [here](https://cloud.ibm.com/docs/Cloudant?topic=Cloudant-authorized-curl-acurl-). 
