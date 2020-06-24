@@ -119,18 +119,19 @@ List of the GameObjects that use the ```Instance()```/```Destruction()``` option
 
 #### Object pooling explained with the Quiz Game
 
-```C#
 ![QuizGame](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/QuizGameScene.png)
 
+
+```C#
 // A very simple object pooling class
 public class SimpleObjectPool : MonoBehaviour
 {
-    // the prefab that this object pool returns instances of
+    // the prefab of the answer button
     public GameObject prefab;
     // collection of currently inactive instances of the prefab
     private Stack<GameObject> inactiveInstances = new Stack<GameObject>();
 
-    // Returns an instance of the prefab
+    // Returns an instance of the prefab which is here an answer Button
     public GameObject GetObject() 
     {
         GameObject spawnedGameObject;
