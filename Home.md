@@ -698,7 +698,8 @@ Based on this criteria, we chose to develop the arcade game (more thorough analy
 
 ### Meeting 2 With Jon McNamara
 We described the game that we are changing to since the last meeting we had with Jon. He loved the idea! Suggestions given:
-* Add a coding game to teach students programming at a basic level
+* Add a coding game to teach students programming at a basic level.
+* Keep the game in single player.
 * Disregard the idea of incorporating NodeRed since the game is complicated enough to develop in the timeframe.
 
 Following this meeting, we went and further developed the idea (explained in detail in the Idea Development section). After this, we split up tasks to start developing the game.
@@ -707,6 +708,8 @@ Following this meeting, we went and further developed the idea (explained in det
 #### Elliot, Joao and Toby: Unity
 - Designed Flappy bird as a base for the project
 - Added object spawning : trash, speedRing and QuestionBlob
+- Created Multiplayer scripts in case McNamara accepted it to be multiplayer compatible.
+- Started basic work on designing the coding game
 
 
 #### Nikki and Leo: Database
@@ -726,6 +729,7 @@ From last week, Watson has been integrated with the database and the translation
 - Added the Game Over UI
 - Added a score counter
 - Designed the boat and tuned the relative speed of the fish with respect to the boat. The fish speed is fluctuation according to the objects touched.
+- Added drag and drop blocks to the coding game.
 
 #### Joao: Web App
 - Started to build web app in Node.js 
