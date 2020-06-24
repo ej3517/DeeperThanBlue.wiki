@@ -151,5 +151,5 @@ Controls all the **Buttons** functionalities.  You should rather create a new me
 
 ## Spawning new GameObjects
 
-Object Spawning is one most important feature and subject of the game. If you wish to spawn new object I would recommend to look at [Object Spawning](https://github.com/ej3517/DeeperThanBlue/wiki/Home/#Object-Spawning) section in the Home page.
+Object Spawning is one most important feature and subject of the game. If you wish to spawn new object I would recommend to look at [Object Spawning](https://github.com/ej3517/DeeperThanBlue/wiki/Home/#Object-Spawning) section in the Home page (warning : the link is unstable so you might end up in the wrong section of the Home page).
 
