@@ -52,7 +52,7 @@ Additionally, Unity uses Garbage Collection to deallocate memory that’s no lon
 This behavior is critical in resource-constrained environments such as mobile devices and web builds.
 Object pooling is where you pre-instantiate all the objects you’ll need at any specific moment before gameplay — for instance, during a loading screen. Instead of creating new objects and destroying old ones during gameplay, your game reuses objects from a “pool”.
 
-![Object Spawning](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/spawningObjectExplained.png = 20x100)
+![Object Spawning](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/spawningObjectExplained.png =20x100)
 
 #### The ```Instance()``` and the ```Destroy()``` methods explained with the ground generation
 
