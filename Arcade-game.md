@@ -40,8 +40,14 @@ Now that we have added a Rigidbody2D to the **Fish**, it has a mass and it can i
 **Is trigger** is an important collider attribute, it triggers an event when it colliders with another GameObject. In the **Game Scene**, all the GameObjects but the **Fish** have their **Is trigger** unchecked. This means that when the **Fish** collides with any of the other GameObject, an even is triggers.
 
 Example : ```Fish collides Boat -> event = Game Over```  
- 
-### How is the ground generated
+
+### Object Spawning
+
+#### Comparison of the two options to spawn objects 
+
+### The ```Instance()``` and the ```Destroy()``` methods explained with the ground generation
+
+### Object pooling explained with the Quiz Game
 
 #### Description
 
@@ -100,28 +106,14 @@ if (reef.GetXPosition() < MyGlobals.DESTROY_X_POSITION)
 
 The game is somehow periodic as the **Pipes** and **Reefs** are continuously spawned. In order to optimise this a characteristic, GameObjects are created during the game using prefabs and destroy when they become useless to the game. As the result the number of GameObject on the scene is almost constant. It reduces the computational cost of the game while and running and prevents the Engine to encounter any memory limitation.
 
-### Object Spawning
+#### Other moving GameObject
 
-##### Colliders
+List of the GameObjects that use the ```Instance()```/```Destruction()``` option to be generated :
+* The trash : ```Obstacles``` class
+* The shell : ```SpeedRing``` class
+* The Skull : ```QuestionBlob``` class
 
-Both Pipes and Reefs are bounded by **2DColliders** that are triggered when never then come in contact with the **Fish Collider** in which case the gravity is inverted to force the player to be always in motion.
-
-### How the back ground created 
-
-The background is composed of a **Quad**, it is a a 3D GameObject that represents flat surfaces in Unity (a **Plane** could have been an alternative alternative).
-
-The Texture/Image associated to the **Background** is set to *Repeat Wrap Mode* which mean the texture will be tiling on the **Quad**. This mode will make the texture repeat itself infinitely if the size of the quad increases or if the offset changes. Here, the offset is incremented to shift the Texture to the left in order to animate the Background.
-
-```c#
-void Update()
-    {
-        material.mainTextureOffset += offset * Time.deltaTime;
-    }
-```
-
-Tiling in somehow tricky for custom images as the left and right bounds must be the same so the that the shift gives the illusion that the BackGround is an infinite. The final result is a scrolling repeating background that is actually static.
-
-### Spawning of the floating objects
+### Game difficulty
 
 Once the **Fish** location boundaries are defined the floating objects are spawned based on probability rules:
 The floating objects are spawned at random frequency **f**. **f** follows a uniform distribution between **f1** and **f2** to make the game unpredictable. **f1** and **f2** evolve along the game to increase the difficulty.
@@ -158,8 +150,19 @@ private void HandleFloatingObjectSpawning()
     }
 ```
 
-### Question Generation
+### The continuous scrolling Background
 
-### Boat Speed 
+The background is composed of a **Quad**, it is a a 3D GameObject that represents flat surfaces in Unity (a **Plane** could have been an alternative alternative).
+
+The Texture/Image associated to the **Background** is set to *Repeat Wrap Mode* which mean the texture will be tiling on the **Quad**. This mode will make the texture repeat itself infinitely if the size of the quad increases or if the offset changes. Here, the offset is incremented to shift the Texture to the left in order to animate the Background.
+
+```c#
+void Update()
+    {
+        material.mainTextureOffset += offset * Time.deltaTime;
+    }
+```
+
+Tiling in somehow tricky for custom images as the left and right bounds must be the same so the that the shift gives the illusion that the BackGround is an infinite. The final result is a scrolling repeating background that is actually static.
 
 [Back to contents](#Contents)
