@@ -865,6 +865,14 @@ Concluding, we believe that the project has great potential and room for further
   * Implementation of the Watson text to speech feature to the arcade game.
   * Addition of Watson assistant to the coding game.
   * Character and scenery customisation and milestones to student profile.
+
+In terms of the economical model of the project there are several options available:
+* Free-to-Play and partnership with advertisement companies.
+* Free-to-Play and added microtransactions for cosmetic content.
+* Free-to-Play but add a cost to the creation of a teacher account.
+* Spliting game features such as the arcade and coding game into Free-to-Play and Pay-to-Play content.
+
+
 # Sources 
 
 - [IBM older project](https://newsroom.ibm.com/2020-03-05-Sea-Trials-Begin-for-Mayflower-Autonomous-Ships-AI-Captain)
