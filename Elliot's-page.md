@@ -9,39 +9,60 @@ The *Bird.cs* is the script of the **Fish GameObject**. Everything related to ga
 ##### Command
 
 ```C#
-private void Jump()
+
+private void Update()
+{
+    switch (stateControllerScript.currentState)
     {
-        birdrigidbody2D.velocity = Vector2.up * JUMP_AMOUNT;
-    }
+        case StateController.State.Playing:
+            if (Input.GetKey(KeyCode.Space)) // Single command of the game
+            {
+                Jump();
+            }
+            break;
+}
+
+private void Jump()
+{
+    birdrigidbody2D.velocity = Vector2.up * JUMP_AMOUNT;
+    // exertion of upward force 
+}
 ```
 
 ##### Collision
 
 ```C#
 private void OnTriggerEnter2D(Collider2D col)
+{
+    if (col.gameObject.CompareTag("SpeedRing"))
     {
-        if (col.gameObject.CompareTag("SpeedRing"))
-        {
-            stateControllerScript.currentState = StateController.State.WaitingAnswer;
-            /* SpeedRing corresponds to the "Shell" in the game and is one of the power-ups.
-             If Fish collides with it a question pops up and and the game "State" becomes "WaitingAnswer */
-        }
-        else if (col.gameObject.CompareTag("QuestionBlob"))
-        {
-            stateControllerScript.currentState = StateController.State.WaitingAnswer;
-        }
-        else if (col.gameObject.CompareTag("Reef"))
-        {
-            Jump();
-        }
-        else if (col.gameObject.CompareTag("Obstacles"))
-        {
-            levelScript.birdSpeed -= MyGlobals.SPEED_OBSTACLE_REDUCTION;
-        }
-        else if (col.gameObject.CompareTag("Boat"))
-        {
-            stateControllerScript.currentState = StateController.State.Dead;
-        }
+        stateControllerScript.currentState = StateController.State.WaitingAnswer;
+        // SpeedRing corresponds to the "Shell" in the game and is one of the power-ups.
+        // If Fish collides with it a question pops up and and the game "State" becomes "WaitingAnswer
+    }
+    else if (col.gameObject.CompareTag("QuestionBlob"))
+    {
+        stateControllerScript.currentState = StateController.State.WaitingAnswer;
+        // SpeedRing corresponds to the "Shell" in the game and is one of the power-ups.
+        // If Fish collides with it a question pops up and and the game "State" becomes "WaitingAnswer
+    }
+    else if (col.gameObject.CompareTag("Reef"))
+    {
+        Jump();
+        // Reef corresponds to the ground in the game.
+        // If "Fish" jumps when it collides with the "Reef" otherwise it would go through it.
+    }
+    else if (col.gameObject.CompareTag("Obstacles"))
+    {
+        levelScript.birdSpeed -= MyGlobals.SPEED_OBSTACLE_REDUCTION;
+        // "Obstacles" corresponds to the Trash in the game.  The "Fish" slows down when it hits one.
+    }
+    else if (col.gameObject.CompareTag("Boat"))
+    {
+        stateControllerScript.currentState = StateController.State.Dead;
+        // If "Fish" is caught the Fishing net or the boat the game "State" becomes "Dead" and it is Game Over.
+    }
+}
 ```
 
 #### Boat.cs 
