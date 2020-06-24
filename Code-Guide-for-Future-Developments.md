@@ -95,7 +95,7 @@ public class QuizGameController : MonoBehaviour
 The ```GameObject.FindObjectOfType<type>()``` returns the Object that matches the specified ```type```. It returns ```null``` if no Object matches the type.
 
 In this example the **QuizGameController** updates the questions and answers buttons during the game. Here we are referring to the **DataController** which contains all the data fetched at the beginning of the game.
-```GameObject.FindObjectOfType()``` is more of a scene wide search and isn't the optimal way of getting an GameObject. It should only be used as a last resort as it returns ```null``` if no Object matches the type and may crash the entire game. We are here in a specific situation where the app must start at the **Login scene** where the DataController is initialised and stored for the rest of the game so we are certain to find in **Game scene*.
+```GameObject.FindObjectOfType()``` is more of a scene wide search and isn't the optimal way of getting an GameObject. It should only be used as a last resort as it returns ```null``` if no Object matches the type and may crash the entire game. We are here in a specific situation where the app must start at the **Login scene** where the DataController is initialised and stored for the rest of the game so we are certain to find in **Game scene**.
 
 The ```GameObject.Find( str name )``` method finds a GameObject by ```name``` in the scene and and returns it.
 
