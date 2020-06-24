@@ -470,13 +470,26 @@ Fetching this data as it is required would be unpractical as it would require th
 This process is handled by the ```DataController.cs``` script. 
 
 ```C# 
-        // Creates a new Interface Object defined in the CloudantInterface container
-        interfaceLink = new Interface();
-        // Gets JSON string from the queried Cloudant data
-        var classesJson = await interfaceLink.GetSignUpClasses(gameUser); 
-        // Converts JSON string to C# object used throughout the game 
-        UserSpecs specs = JsonConvert.DeserializeObject<UserSpecs>(classesJson);
+// Creates a new Interface Object defined in the CloudantInterface container
+interfaceLink = new Interface();
+// Gets JSON string from the queried Cloudant data
+var classesJson = await interfaceLink.GetSignUpClasses(gameUser); 
+// Converts JSON string to C# object used throughout the game 
+UserSpecs specs = JsonConvert.DeserializeObject<UserSpecs>(classesJson);
 ``` 
+
+Because Cloudant returns a list of JSON data which needs to be converted to another object type, each JSON string conversion will require several a child object for every query. In this case:
+> UserSpecs
+> > StudyItem
+> > > _id
+> > > email
+> > > school 
+> > > classes
+> > > > Maths
+> > > > Bio
+> > > > etc...
+> > > etc... 
+ 
 
 
 ## Leaderboard 
