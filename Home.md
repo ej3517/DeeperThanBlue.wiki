@@ -200,7 +200,9 @@ The link between the Unity Game and the local database will be made through an H
 
 **Definition** : Scenes contain the environments and menus of your game. Think of each unique Scene file as a unique level. In each Scene, you place your environments, obstacles, and decorations, essentially designing and building your game in pieces.
 
-Our game is currently composed of 4 Scenes:
+Our game is currently composed of 7 Scenes:
+
+![Game Architecture](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/game-architecture.png
 
 #### Main Menu
 
