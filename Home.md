@@ -857,6 +857,14 @@ Draft leaflet produced and sent to supervisors for further feedback. Version 1 o
 Concluding, we believe that the project has great potential and room for further development:
 * Web App:
   * Detailed statistics page for displaying the student's performance.
+  * Improved classification and personalisation of questions for students
+  * API's for automatically fetching questions from sources to reduce time required to input them.
+  * Integrating similar functionality into the game app.
+* Game:
+  * Improving design and aesthetics of the game and menu.
+  * Implementation of the Watson text to speech feature to the arcade game.
+  * Addition of Watson assistant to the coding game.
+  * Character and scenery customisation and milestones to student profile.
 # Sources 
 
 - [IBM older project](https://newsroom.ibm.com/2020-03-05-Sea-Trials-Begin-for-Mayflower-Autonomous-Ships-AI-Captain)
