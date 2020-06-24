@@ -465,7 +465,18 @@ The game requires to be connected with the Cloudant Database in some way. It is 
   * Questions and corresponding answers for each of these modules; 
   * Scores from other players signed up to this modules so that it can fill leaderboard.
 
-Fetching this data as it is required would be unpractical as it would require the user to have constant access to a Wifi connection as well as it would cause an overhead at the database server. To  
+Fetching this data as it is required would be unpractical as it would require the user to have constant access to a Wifi connection as well as it would cause an overhead at the database server. To solve this problem, all required data is fetched from the Cloud database after the login. This is done in three steps as the bullet points above. First, fetch the data corresponding to the user, then the questions for the user and, lastly, fetch the scores of other students signed up to the modules being played. 
+
+This process is handled by the ```DataController.cs``` script. 
+
+```C# 
+        // Creates a new Interface Object defined in the CloudantInterface container
+        interfaceLink = new Interface();
+        // Gets JSON string from the queried Cloudant data
+        var classesJson = await interfaceLink.GetSignUpClasses(gameUser); 
+        // Converts JSON string to C# object used throughout the game 
+        UserSpecs specs = JsonConvert.DeserializeObject<UserSpecs>(classesJson);
+``` 
 
 
 ## Leaderboard 
