@@ -57,15 +57,11 @@ As our experience grew during the project, the first objects we designed are gen
 
 #### The ```Instance()``` and the ```Destroy()``` methods explained with the ground generation
 
-##### Description
-
 The game is designed so that the **Fish** remains in the centre of the scene and everything else moves horizontally from the left to the right. It gives the illusion that the **Fish** is moving forward.
 
 The ground is composed of 2 types of objects, **Pipe** and **Reef**. Different types create a more lively environment. 
 
 ![Ground](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/GameSceneObjects.png)
-
-##### Explanation
 
 The ground GameObject are created beyond the left bound of the camera.
 
@@ -123,7 +119,74 @@ List of the GameObjects that use the ```Instance()```/```Destruction()``` option
 
 #### Object pooling explained with the Quiz Game
 
+```C#
 ![QuizGame](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/QuizGameScene.png)
+
+// A very simple object pooling class
+public class SimpleObjectPool : MonoBehaviour
+{
+    // the prefab that this object pool returns instances of
+    public GameObject prefab;
+    // collection of currently inactive instances of the prefab
+    private Stack<GameObject> inactiveInstances = new Stack<GameObject>();
+
+    // Returns an instance of the prefab
+    public GameObject GetObject() 
+    {
+        GameObject spawnedGameObject;
+
+        // if there is an inactive instance of the prefab ready to return, return that
+        if (inactiveInstances.Count > 0) 
+        {
+            // remove the instance from the collection of inactive instances
+            spawnedGameObject = inactiveInstances.Pop();
+        }
+        // otherwise, create a new instance
+        else 
+        {
+            spawnedGameObject = Instantiate(prefab);
+
+            // add the PooledObject component to the prefab so we know it came from this pool
+            PooledObject pooledObject = spawnedGameObject.AddComponent<PooledObject>();
+            pooledObject.pool = this;
+        }
+
+        // enable the instance
+        spawnedGameObject.SetActive(true);
+
+        // return a reference to the instance
+        return spawnedGameObject;
+    }
+
+    // Return an instance of the prefab to the pool
+    public void ReturnObject(GameObject toReturn) 
+    {
+        PooledObject pooledObject = toReturn.GetComponent<PooledObject>();
+
+        // if the instance came from this pool, return it to the pool
+        if(pooledObject != null && pooledObject.pool == this)
+        {
+            // disable the instance
+            toReturn.SetActive(false);
+
+            // add the instance to the collection of inactive instances
+            inactiveInstances.Push(toReturn);
+        }
+        // otherwise, just destroy it
+        else
+        {
+            Debug.LogWarning(toReturn.name + " was returned to a pool it wasn't spawned from! Destroying.");
+            Destroy(toReturn);
+        }
+    }
+}
+
+// a component that simply identifies the pool that a GameObject came from
+public class PooledObject : MonoBehaviour
+{
+    public SimpleObjectPool pool;
+}
+```
 
 ### Game difficulty
 
