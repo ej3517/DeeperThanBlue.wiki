@@ -480,14 +480,21 @@ UserSpecs specs = JsonConvert.DeserializeObject<UserSpecs>(classesJson);
 
 Because Cloudant returns a list of JSON data which needs to be converted to another object type, each JSON string conversion will require several a child object for every query. In this case:
 > UserSpecs
+
 > > StudyItem
+
 > > > _id
+
 > > > email
+
 > > > school 
 
 > > > classes
+
 > > > > Maths
+
 > > > > Bio
+
 > > > > etc...
 
 > > > etc... 
