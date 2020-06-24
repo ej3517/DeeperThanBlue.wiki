@@ -310,7 +310,11 @@ An example can be seen here:
 
 ## Arcade game
 
-### Different Scene 
+### Unity
+
+Unity is the game engine where are going to design our 2D game. As game designers, our role is going to create scenes, levels and sprites, to apply 2D physics to the GameObjects, to write scripts and to add audio and animation.
+
+### Scenes 
 
 **Definition** : Scenes contain the environments and menus of your game. Think of each unique Scene file as a unique level. In each Scene, you place your environments, obstacles, and decorations, essentially designing and building your game in pieces.
 
@@ -318,20 +322,19 @@ Our game is currently composed of 7 Scenes:
 
 ![Game Architecture](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/game-architecture.png)
 
-### Camera
-
-A Camera is a device through which the player views the world.
-A screen space point is defined in pixels. The bottom-left of the screen is (0,0); the right-top is (pixelWidth,pixelHeight). The z position is in world units from the Camera.
-
-A world space point is defined in global coordinates (for example, Transform.position).
-
-### Fish move
+### Handle GameObjects
 
 **Definition of Game Objects** : GameObjects are the fundamental objects in Unity that represent characters, props and scenery. They do not accomplish much in themselves but they act as containers for Components, which implement the real functionality.
 
-The **Fish** is the GameObject, the main character, that the user can control. It contains a **Rigidbody2d** which puts it under the control of the physics engine. By itself, this means that the avatar will be affected by gravity and can be controlled from scripts using forces. By adding the appropriate collider component, the sprite will also respond to collisions with other sprites. 
+#### The Fish Object example
 
-Here the **Fish** movement is constrains to the vertical axis. While playing it falls naturally and by pressing the space bar, its **Velocity** varies to make is move upward.
+##### Rigidbody2D
+
+The **Fish** is the main character of the game, it is the only GameObject that the user can control. 
+
+It contains a **Rigidbody2d** which puts it under the control of the physics engine. By itself, this means that the avatar will be affected by gravity and can be controlled from scripts using forces. Although physics is outside of the scope of the project, having a basic understanding of it will help us design some realistic behaviours.
+
+For instance, here the **Fish** movements are constrained to the vertical axis. While playing, the fish falls naturally because of the gravity . The only command available for the player is to modify the **Fish**'s vertical **Velocity** to make it move upward by pressing the space bar.
 
 ```c#
 private void Jump()
@@ -340,21 +343,41 @@ private void Jump()
     }
 ```
 
-During the game the gravity of the **Fish** is inverted for certain cases. Pressing the space bat will result in downward movement.
+##### Colliders
 
-### How is the ground generated
+Now that we have added a Rigidbody2D to the **Fish**, it has a mass and it can interact with forces applied to it. However, it also needs to to understand when it comes in contact with these other elements. The **Fish** needs a collision type that will allow it to be affected by these forces it comes in contact with. There are different collision types available to us. We will use here 2 **Circle collider 2D** to cover the entire **Fish** sprite. 
 
-#### Description
+**Is trigger** is an important collider attribute, it triggers an event when it colliders with another GameObject. In the **Game Scene**, all the GameObjects but the **Fish** have their **Is trigger** unchecked. This means that when the **Fish** collides with any of the other GameObject, an even is triggers.
+
+Example : ```Fish collides Boat -> event = Game Over```  
+
+### Object Spawning
+
+#### Comparison of the two options to spawn objects 
+
+Instantiate() and Destroy() are two useful methods and they both requires minimal CPU time. However, for objects created during gameplay that get destroyed quickly in vast numbers, the CPU needs considerably more time.
+
+Additionally, Unity uses Garbage Collection to deallocate memory that’s no longer in use. Repeated calls to Destroy() frequently trigger this task, and it slows down CPUs and introduces pauses to gameplay. This behaviour is critical in our game as we are continuously spawning new objects throughout the gameplay.
+
+**Object pooling** consists in pre-instantiating all the objects you’ll need at any specific moment before gameplay. Instead of spawning new objects and destroying old ones during gameplay, the game reuses objects from a *pool*.
+
+As our experience grew during the project, the first objects we designed are generated with the ```Instance()/Destroy()``` methods but the last ones were designed using **Object Pooling**.
+
+![Object Spawning](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/spawningObjectExplained.png)
+
+#### The ```Instance()``` and the ```Destroy()``` methods explained with the ground generation
+
+##### Description
 
 The game is designed so that the **Fish** remains in the centre of the scene and everything else moves horizontally from the left to the right. It gives the illusion that the **Fish** is moving forward.
 
 The ground is composed of 2 types of objects, **Pipe** and **Reef**. Different types create a more lively environment. 
 
-![Ground](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/Ground.png)
+![Ground](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/GameSceneObjects.png)
 
-#### Explanation
+##### Explanation
 
-##### The ground GameObject are created beyond the left bound of the camera
+The ground GameObject are created beyond the left bound of the camera.
 
 The createdGapPipes() calls the prefabs (pf) of the **Pipe** and the **Reef** and create a GameObject
 
@@ -372,7 +395,7 @@ public static void CreateReefs()
 }
 ```
 
-##### The ground GameObject are slowly shifted to the left.
+The ground GameObject are slowly shifted to the left.
 
 ```c#
 public void Move(float speed)
@@ -381,7 +404,7 @@ public void Move(float speed)
         }
 ```
 
-##### until they are outside of the camera view and where they are destroyed
+Until they are outside of the camera view and where they are destroyed
 
 ```c#
 if (pipe.GetXPosition() < MyGlobals.DESTROY_X_POSITION)
@@ -395,34 +418,24 @@ if (reef.GetXPosition() < MyGlobals.DESTROY_X_POSITION)
             }
 ```
 
-#### No waste of memory -> recycle your objects using prefabs.
+##### No waste of memory -> recycle your objects using prefabs.
 
 **Prefabs definition** : Unity’s Prefab system allows you to create, configure, and store a GameObject complete with all its components, property values, and child GameObjects as a reusable Asset. The Prefab Asset acts as a template from which you can create new Prefab instances in the Scene
 
 The game is somehow periodic as the **Pipes** and **Reefs** are continuously spawned. In order to optimise this a characteristic, GameObjects are created during the game using prefabs and destroy when they become useless to the game. As the result the number of GameObject on the scene is almost constant. It reduces the computational cost of the game while and running and prevents the Engine to encounter any memory limitation.
 
-### Object Spawning
+#### Other moving GameObject
 
-##### Colliders
+List of the GameObjects that use the ```Instance()```/```Destruction()``` option to be generated :
+* The trash : ```Obstacles``` class
+* The shell : ```SpeedRing``` class
+* The Skull : ```QuestionBlob``` class
 
-Both Pipes and Reefs are bounded by **2DColliders** that are triggered when never then come in contact with the **Fish Collider** in which case the gravity is inverted to force the player to be always in motion.
+#### Object pooling explained with the Quiz Game
 
-### How the back ground created 
+![QuizGame](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/QuizGameScene.png)
 
-The background is composed of a **Quad**, it is a a 3D GameObject that represents flat surfaces in Unity (a **Plane** could have been an alternative alternative).
-
-The Texture/Image associated to the **Background** is set to *Repeat Wrap Mode* which mean the texture will be tiling on the **Quad**. This mode will make the texture repeat itself infinitely if the size of the quad increases or if the offset changes. Here, the offset is incremented to shift the Texture to the left in order to animate the Background.
-
-```c#
-void Update()
-    {
-        material.mainTextureOffset += offset * Time.deltaTime;
-    }
-```
-
-Tiling in somehow tricky for custom images as the left and right bounds must be the same so the that the shift gives the illusion that the BackGround is an infinite. The final result is a scrolling repeating background that is actually static.
-
-### Spawning of the floating objects
+### Game difficulty
 
 Once the **Fish** location boundaries are defined the floating objects are spawned based on probability rules:
 The floating objects are spawned at random frequency **f**. **f** follows a uniform distribution between **f1** and **f2** to make the game unpredictable. **f1** and **f2** evolve along the game to increase the difficulty.
@@ -459,9 +472,20 @@ private void HandleFloatingObjectSpawning()
     }
 ```
 
-### Question Generation
+### The continuous scrolling Background
 
-### Boat Speed 
+The background is composed of a **Quad**, it is a a 3D GameObject that represents flat surfaces in Unity (a **Plane** could have been an alternative alternative).
+
+The Texture/Image associated to the **Background** is set to *Repeat Wrap Mode* which mean the texture will be tiling on the **Quad**. This mode will make the texture repeat itself infinitely if the size of the quad increases or if the offset changes. Here, the offset is incremented to shift the Texture to the left in order to animate the Background.
+
+```c#
+void Update()
+    {
+        material.mainTextureOffset += offset * Time.deltaTime;
+    }
+```
+
+Tiling in somehow tricky for custom images as the left and right bounds must be the same so the that the shift gives the illusion that the BackGround is an infinite. The final result is a scrolling repeating background that is actually static.
 
 [Back to contents](#Contents)
 
