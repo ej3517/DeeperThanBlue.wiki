@@ -308,6 +308,8 @@ if (reef.GetXPosition() < MyGlobals.DESTROY_X_POSITION)
 
 The game is somehow periodic as the **Pipes** and **Reefs** are continuously spawned. In order to optimise this a characteristic, GameObjects are created during the game using prefabs and destroy when they become useless to the game. As the result the number of GameObject on the scene is almost constant. It reduces the computational cost of the game while and running and prevents the Engine to encounter any memory limitation.
 
+### Object Spawning
+
 ##### Colliders
 
 Both Pipes and Reefs are bounded by **2DColliders** that are triggered when never then come in contact with the **Fish Collider** in which case the gravity is inverted to force the player to be always in motion.
