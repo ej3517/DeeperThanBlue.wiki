@@ -57,8 +57,6 @@ As our experience grew during the project, the first objects we designed are gen
 
 #### The ```Instance()``` and the ```Destroy()``` methods explained with the ground generation
 
-#### Object pooling explained with the Quiz Game
-
 ##### Description
 
 The game is designed so that the **Fish** remains in the centre of the scene and everything else moves horizontally from the left to the right. It gives the illusion that the **Fish** is moving forward.
@@ -122,6 +120,8 @@ List of the GameObjects that use the ```Instance()```/```Destruction()``` option
 * The trash : ```Obstacles``` class
 * The shell : ```SpeedRing``` class
 * The Skull : ```QuestionBlob``` class
+
+#### Object pooling explained with the Quiz Game
 
 ### Game difficulty
 
