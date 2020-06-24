@@ -43,7 +43,6 @@ This page host the pitch, and directs you to all the project documentation.
 
 ![Arcade Game Story Line](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/Arcade-Game-Story-Line.gif)
 
-
 ## Idea 3 
 
 #### Open world learning resource:
@@ -313,7 +312,6 @@ An example can be seen here:
 Our game is currently composed of 7 Scenes:
 
 ![Game Architecture](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/game-architecture.png)
-
 
 ### Camera
 
