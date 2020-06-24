@@ -151,5 +151,5 @@ Controls all the **Buttons** functionalities.  You should rather create a new me
 
 ## Spawning new GameObjects
 
-Object Spawning is one most important feature and subject of the game. If you wish to spawn new object I would recommend to look at [Arcade game](https://github.com/ej3517/DeeperThanBlue/wiki/Home/#Arcade-game) section in the Home page.
+Object Spawning is one most important feature and subject of the game. If you wish to spawn new object I would recommend to look at [Arcade game](https://github.com/ej3517/DeeperThanBlue/wiki/Home/##Arcade-game) section in the Home page.
 
