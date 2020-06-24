@@ -123,7 +123,29 @@ public class StateController : MonoBehaviour
 ```
 
 #### QuizGameController.cs 
+
+The *QuizGameController.cs* is the script that controls the quiz game.
+
+#####  public void AnswerButtonClicked(bool isCorrect)
+
+This methods updates the ```StateController.currentState```, the ```Level.birdSpeed``` and the ```playerScore```  using the player answers.
+
+public void AnswerButtonClicked(bool isCorrect)
+{
+   if (isCorrect) // The answer is correct 
+   {
+      playerScore += MyGlobals.POINTS_EASY_QUESTION; 
+      levelScript.birdSpeed += MyGlobals.SPEED_RING_BOOST;
+   }
+   else // The answer is wrong 
+   {
+      stateControllerScript.currentState = StateController.State.Dead;
+   }
+}
+
 #### ButtonHandler.cs 
+
+Controls all the **Buttons** functionalities.  You should rather create a new method for your button in this script instead of creating a file if you want to add a new **Button** to the game.
 
 ## Spawning new GameObjects
 
