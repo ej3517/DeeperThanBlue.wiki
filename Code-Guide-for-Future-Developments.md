@@ -286,3 +286,24 @@ Object Spawning is one of the most important feature and subject of the game. If
 Cloudant has mentioned in the the homepage has a great HTTP REST API interface. This was one of the main reasons why we chose it as our database. 
 
 One of its advantages is one can make the basic CRUD requests - Create, read, update, delete - with simple HTTP requests. To do this in the game, we had to create our own container which performs these operations - ```CloudantInterface.cs```.  
+
+```C# 
+ using System.Net.Http;  
+ using System.Net;
+ using System.Net.Http.Headers;
+
+ public class Interface {
+        
+        // Cloudant Interface constructor which requires the System.Net.Http container
+        private static readonly HttpClient client;  
+        static Interface ()
+        {
+            client = new HttpClient(); 
+        }
+
+        // Custom function to make Http request
+        public async Type<T> functionName() {
+     
+        }
+ }
+```
