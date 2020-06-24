@@ -195,6 +195,115 @@ The link between the Unity Game and the local database will be made through an H
 
 [Back to contents](#Contents)
 
+## Data Controller
+
+The game requires to be connected with the Cloudant Database in some way. It is from the Cloudant Database that the game will fetch the username details such as its school, modules signed up to and corresponding highscore. As a summary, the game will need to fetch: 
+
+  * Classes and modules to which the user is signed up to; 
+  * Questions and corresponding answers for each of these modules; 
+  * Scores from other players signed up to this modules so that it can fill leaderboard.
+
+Fetching this data as it is required would be unpractical as it would require the user to have constant access to a Wifi connection as well as it would cause an overhead at the database server. To solve this problem, all required data is fetched from the Cloud database after the login. This is done in three steps as the bullet points above. First, fetch the data corresponding to the user, then the questions for the user and, lastly, fetch the scores of other students signed up to the modules being played. 
+
+This process is handled by the ```DataController.cs``` script. 
+
+```C# 
+// Creates a new Interface Object defined in the CloudantInterface container
+interfaceLink = new Interface();
+// Gets JSON string from the queried Cloudant data
+var classesJson = await interfaceLink.GetSignUpClasses(gameUser); 
+// Converts JSON string to C# object used throughout the game 
+UserSpecs specs = JsonConvert.DeserializeObject<UserSpecs>(classesJson);
+``` 
+
+Because Cloudant returns a list of JSON data which needs to be converted to another object type, each JSON string conversion will require several a child object for every query. In this case:
+> UserSpecs
+
+> > StudyItem
+
+> > > _id
+
+> > > email
+
+> > > school 
+
+> > > classes
+
+> > > > Maths
+
+> > > > Bio
+
+> > > > etc...
+
+> > > etc... 
+ 
+The same process is done for each of the following data requirements - questions and scores. However, these will require us to process the new object into another object which is better suited for the game. 
+
+An example can be seen here: 
+```C#
+// Initialize RoundData for Elliot and Array of set 
+        questionSet = new RoundData[moduleSize];
+
+        for (int i = 0; i < moduleSize; i++)
+        {
+            questionSet[i] = new RoundData();
+            questionSet[i].module = specs.docs[0].classTag[i];
+
+            // Initialize array of easy and hard questions 
+            questionSet[i].hardOrEasy = new DifficultyData[2];
+            questionSet[i].hardOrEasy[0] = new DifficultyData();
+            questionSet[i].hardOrEasy[1] = new DifficultyData();
+
+            questionSet[i].hardOrEasy[0].isHard = true;
+            questionSet[i].hardOrEasy[1].isHard = false;
+
+            // Get number of "Easy" and "Hard" questions
+            int[] diffCount = GetEasyNumber(questionList[i].docs);
+
+            // Define number of questions per module 
+            questionSet[i].hardOrEasy[0].questions = new QuestionsList[diffCount[0]];
+            questionSet[i].hardOrEasy[1].questions = new QuestionsList[diffCount[1]];
+
+            int easyCount = 0;
+            int hardCount = 0;
+
+            for (int j = 0; j < questionList[i].docs.Count; j++)
+            {
+                // Check number of options for question 
+                int numberAnswers = GetNumberAnswers(questionList[i].docs[j]);
+
+                // Fill easy questions with difficulty == hard
+                if (questionList[i].docs[j].difficulty == "Hard") {
+
+                    // Create question instance 
+                    questionSet[i].hardOrEasy[0].questions[hardCount] = new QuestionsList();
+                    // Fill question
+                    questionSet[i].hardOrEasy[0].questions[hardCount].question = questionList[i].docs[j].question;
+                    // Fill answers for the question 
+                    questionSet[i].hardOrEasy[0].questions[hardCount].answers = new AnswersList[numberAnswers];
+                    FillEasyAnswers(numberAnswers, questionSet[i].hardOrEasy[0].questions[hardCount].answers, i, j);
+
+                    hardCount++;
+                }
+
+                // Fill hard questions with difficulty == easy 
+                else if (questionList[i].docs[j].difficulty == "Easy") {
+
+                    // Create question instance 
+                    questionSet[i].hardOrEasy[1].questions[easyCount] = new QuestionsList();
+
+                    // Fill question
+                    questionSet[i].hardOrEasy[1].questions[easyCount].question = questionList[i].docs[j].question;
+                    // Fill answers for the question 
+                    questionSet[i].hardOrEasy[1].questions[easyCount].answers = new AnswersList[numberAnswers];
+                    FillEasyAnswers(numberAnswers, questionSet[i].hardOrEasy[1].questions[easyCount].answers, i, j);
+
+                    easyCount++;
+                }
+            }
+        }
+```
+
 ## Arcade game
 
 ### Different Scene 
@@ -457,114 +566,7 @@ The reset button activates a window on top of the scene (a picture can be found 
 
 Confirming the reset allows to clear the information stored in PlayerPrefs regarding the best scores and statistics on the performance and number of questions correctly answered, without deleting the rest of the information stored in PlayerPrefs (username and password). The code that does this is ```profileButtonHnadler.cs``` 
 
-## Data Controller
 
-The game requires to be connected with the Cloudant Database in some way. It is from the Cloudant Database that the game will fetch the username details such as its school, modules signed up to and corresponding highscore. As a summary, the game will need to fetch: 
-
-  * Classes and modules to which the user is signed up to; 
-  * Questions and corresponding answers for each of these modules; 
-  * Scores from other players signed up to this modules so that it can fill leaderboard.
-
-Fetching this data as it is required would be unpractical as it would require the user to have constant access to a Wifi connection as well as it would cause an overhead at the database server. To solve this problem, all required data is fetched from the Cloud database after the login. This is done in three steps as the bullet points above. First, fetch the data corresponding to the user, then the questions for the user and, lastly, fetch the scores of other students signed up to the modules being played. 
-
-This process is handled by the ```DataController.cs``` script. 
-
-```C# 
-// Creates a new Interface Object defined in the CloudantInterface container
-interfaceLink = new Interface();
-// Gets JSON string from the queried Cloudant data
-var classesJson = await interfaceLink.GetSignUpClasses(gameUser); 
-// Converts JSON string to C# object used throughout the game 
-UserSpecs specs = JsonConvert.DeserializeObject<UserSpecs>(classesJson);
-``` 
-
-Because Cloudant returns a list of JSON data which needs to be converted to another object type, each JSON string conversion will require several a child object for every query. In this case:
-> UserSpecs
-
-> > StudyItem
-
-> > > _id
-
-> > > email
-
-> > > school 
-
-> > > classes
-
-> > > > Maths
-
-> > > > Bio
-
-> > > > etc...
-
-> > > etc... 
- 
-The same process is done for each of the following data requirements - questions and scores. However, these will require us to process the new object into another object which is better suited for the game. 
-
-An example can be seen here: 
-```C#
-// Initialize RoundData for Elliot and Array of set 
-        questionSet = new RoundData[moduleSize];
-
-        for (int i = 0; i < moduleSize; i++)
-        {
-            questionSet[i] = new RoundData();
-            questionSet[i].module = specs.docs[0].classTag[i];
-
-            // Initialize array of easy and hard questions 
-            questionSet[i].hardOrEasy = new DifficultyData[2];
-            questionSet[i].hardOrEasy[0] = new DifficultyData();
-            questionSet[i].hardOrEasy[1] = new DifficultyData();
-
-            questionSet[i].hardOrEasy[0].isHard = true;
-            questionSet[i].hardOrEasy[1].isHard = false;
-
-            // Get number of "Easy" and "Hard" questions
-            int[] diffCount = GetEasyNumber(questionList[i].docs);
-
-            // Define number of questions per module 
-            questionSet[i].hardOrEasy[0].questions = new QuestionsList[diffCount[0]];
-            questionSet[i].hardOrEasy[1].questions = new QuestionsList[diffCount[1]];
-
-            int easyCount = 0;
-            int hardCount = 0;
-
-            for (int j = 0; j < questionList[i].docs.Count; j++)
-            {
-                // Check number of options for question 
-                int numberAnswers = GetNumberAnswers(questionList[i].docs[j]);
-
-                // Fill easy questions with difficulty == hard
-                if (questionList[i].docs[j].difficulty == "Hard") {
-
-                    // Create question instance 
-                    questionSet[i].hardOrEasy[0].questions[hardCount] = new QuestionsList();
-                    // Fill question
-                    questionSet[i].hardOrEasy[0].questions[hardCount].question = questionList[i].docs[j].question;
-                    // Fill answers for the question 
-                    questionSet[i].hardOrEasy[0].questions[hardCount].answers = new AnswersList[numberAnswers];
-                    FillEasyAnswers(numberAnswers, questionSet[i].hardOrEasy[0].questions[hardCount].answers, i, j);
-
-                    hardCount++;
-                }
-
-                // Fill hard questions with difficulty == easy 
-                else if (questionList[i].docs[j].difficulty == "Easy") {
-
-                    // Create question instance 
-                    questionSet[i].hardOrEasy[1].questions[easyCount] = new QuestionsList();
-
-                    // Fill question
-                    questionSet[i].hardOrEasy[1].questions[easyCount].question = questionList[i].docs[j].question;
-                    // Fill answers for the question 
-                    questionSet[i].hardOrEasy[1].questions[easyCount].answers = new AnswersList[numberAnswers];
-                    FillEasyAnswers(numberAnswers, questionSet[i].hardOrEasy[1].questions[easyCount].answers, i, j);
-
-                    easyCount++;
-                }
-            }
-        }
-```
 
 ## Leaderboard 
 
