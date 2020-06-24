@@ -616,15 +616,24 @@ The scene can be accessed with buttons both from the MainMenu and the GameOver w
 ![Profile2](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/ProfileScene2.png)
 
 ### Coding
-(TO DO)
+This section deals with the decisions behind the coding of the personal leaderboard. It involves a description of the overall structure of he scene; a more detailed description of the coding behind the highscores table and the statistics pie graphs; a justification of the choice of using PlayerPrefs to store the data.
+
+#### General Structure
+
+#### Highscores
+
+#### Statistics
 
 #### PlayerPrefs
-The information is stored in PlayerPrefs (i.e. in the game) rather than in the database because personal information does not need to be shared with anyone else, apart from the case when one achieves a particularly good result, in which case this is likely to be included in the Leaderboard. Moreover, using playerPrefs is much less expensive in terms of computational effort when compared to sending data to the cloud. 
+The information is stored in PlayerPrefs (i.e. in the game) rather than in the database because personal information does not need to be shared with anyone else, apart from the case when one achieves a particularly good result, in which case this is likely to be included in the Leaderboard. Moreover, using playerPrefs is much less expensive in terms of computational effort when compared to sending data to the cloud.
+
+The method **SetString** is used to set the value of the preference identified by the chosen key. The keys that are used are _timesWon_ and _timesLost_ for information on whether a player has scored more than 50, _timesRight_ and _timesWrong_ for the number of times one answered correctly or wrongly to the questions.
+The method **Save** writes all the modified preferences to disk.
 
 ### Reset
 The reset button activates a window on top of the scene (a picture can be found at the end of the subsection), where one can choose to preserve the information and go back to the menu, or reset its data.
 
-Confirming the reset allows to clear the information stored in PlayerPrefs regarding the best scores and statistics on the performance and number of questions correctly answered, without deleting the rest of the information stored in PlayerPrefs (username and password). The code that does this is ```profileButtonHnadler.cs``` 
+Confirming the reset allows to clear the information stored in PlayerPrefs regarding the best scores and statistics on the performance and number of questions correctly answered, without deleting the rest of the information stored in PlayerPrefs (username and password). The code that does this is ```profileButtonHandler.cs``` 
 
 
 
