@@ -130,6 +130,7 @@ The *QuizGameController.cs* is the script that controls the quiz game.
 
 This methods updates the ```StateController.currentState```, the ```Level.birdSpeed``` and the ```playerScore```  using the player answers.
 
+```C#
 public void AnswerButtonClicked(bool isCorrect)
 {
    if (isCorrect) // The answer is correct 
@@ -142,6 +143,7 @@ public void AnswerButtonClicked(bool isCorrect)
       stateControllerScript.currentState = StateController.State.Dead;
    }
 }
+```
 
 #### ButtonHandler.cs 
 
