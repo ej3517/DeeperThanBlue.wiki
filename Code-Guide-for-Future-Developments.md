@@ -370,3 +370,5 @@ To make a successful request to the database, you will require an authorisation 
             }
         }
 ``` 
+
+The AuthenticationValue string to be sent is a BASIC token produced in the following manner: 
