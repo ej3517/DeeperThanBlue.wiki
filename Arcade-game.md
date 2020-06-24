@@ -126,13 +126,13 @@ The ```Answer Button``` pooling is performed in *QuizGameController.cs* and *Sim
 ```C#
  private void ShowQuestion()
     {
-        // First phase : 
+        //////////////////////////  FIRST PHASE  //////////////////////////// 
         while (answerButtonGameObjects.Count > 0)
         {
             answerButtonObjectPool.ReturnObject(answerButtonGameObjects[0]);
             answerButtonGameObjects.RemoveAt(0);
         }
-        // Second phase : 
+        //////////////////////////  SECOND PHASE  ///////////////////////////  
         // for all the possible answers to this question
         for (int i = 0; i < questionData.answers.Length; i++) 
         {
