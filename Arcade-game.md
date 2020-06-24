@@ -121,73 +121,21 @@ List of the GameObjects that use the ```Instance()```/```Destruction()``` option
 
 ![QuizGame](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/QuizGameScene.png)
 
+The ```Answer Button``` pooling is performed in *QuizGameController.cs* and *SimpleObjectPool.cs*.
 
 ```C#
-// A very simple object pooling class
-public class SimpleObjectPool : MonoBehaviour
-{
-    // the prefab of the answer button
-    public GameObject prefab;
-    // collection of currently inactive instances of the prefab
-    private Stack<GameObject> inactiveInstances = new Stack<GameObject>();
-
-    // Returns an instance of the prefab which is here an answer Button
-    public GameObject GetObject() 
+ private void ShowQuestion()
     {
-        GameObject spawnedGameObject;
-
-        // if there is an inactive instance of the prefab ready to return, return that
-        if (inactiveInstances.Count > 0) 
+        RemoveAnswerButton(); // deactivate the previous answer buttons without destroying 
+        // for all the possible answers to this question
+        for (int i = 0; i < questionData.answers.Length; i++) 
         {
-            // remove the instance from the collection of inactive instances
-            spawnedGameObject = inactiveInstances.Pop();
-        }
-        // otherwise, create a new instance
-        else 
-        {
-            spawnedGameObject = Instantiate(prefab);
-
-            // add the PooledObject component to the prefab so we know it came from this pool
-            PooledObject pooledObject = spawnedGameObject.AddComponent<PooledObject>();
-            pooledObject.pool = this;
-        }
-
-        // enable the instance
-        spawnedGameObject.SetActive(true);
-
-        // return a reference to the instance
-        return spawnedGameObject;
-    }
-
-    // Return an instance of the prefab to the pool
-    public void ReturnObject(GameObject toReturn) 
-    {
-        PooledObject pooledObject = toReturn.GetComponent<PooledObject>();
-
-        // if the instance came from this pool, return it to the pool
-        if(pooledObject != null && pooledObject.pool == this)
-        {
-            // disable the instance
-            toReturn.SetActive(false);
-
-            // add the instance to the collection of inactive instances
-            inactiveInstances.Push(toReturn);
-        }
-        // otherwise, just destroy it
-        else
-        {
-            Debug.LogWarning(toReturn.name + " was returned to a pool it wasn't spawned from! Destroying.");
-            Destroy(toReturn);
+            GameObject answerButtonGameObject = answerButtonObjectPool.GetObject(); // activate the inactive answer buttons or Instantiate new ones if necessary
+        // add the buttons to the Answer panel
+            answerButtonGameObject.transform.SetParent(answerButtonParent, false); // worldPositionStays argument set to false -> This will retain local orientation and scale
         }
     }
-}
-
-// a component that simply identifies the pool that a GameObject came from
-public class PooledObject : MonoBehaviour
-{
-    public SimpleObjectPool pool;
-}
-```
+``` 
 
 ### Game difficulty
 
