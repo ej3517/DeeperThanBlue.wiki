@@ -312,4 +312,61 @@ As seen above, the Interface class, which is in the ```CloudantInterface``` cont
 ```C# 
 public Interface interfaceLink = new Interface();
 ```
+Because, these requests response time depends on the internet connection speed and the Cloud Database, they are made asynchronously and can only be called in asynchronously run scripts as ```DataController.cs```. 
 
+To make use of the HTTP REST API, we encourage a reading of the [Cloudant Docs](https://cloud.ibm.com/docs/Cloudant?topic=Cloudant-api-reference-overview). Testing was done using the ```curl``` command line at the terminal. 
+
+To make a successful request to the database, you will require an authorisation token which is sent in the Authentication Header as seen in one example function. 
+
+```C# 
+ public async Task<string> GetLeaderboard(string module = null, string school = null) {
+        
+            // Set boolean logic
+            bool hasModule = true, hasSchool = true;  
+           
+            if (module == null) hasModule = false;
+            if (school == null) hasSchool = false; 
+    
+            string payload = ""; 
+
+            // Set header authorization 
+            client.DefaultRequestHeaders.Accept.Clear();
+            //client.DefaultRequestHeaders.Accept.Add(new System.Net.Http.MediaTypeWithQualityHeaderValue("application/json"));
+            client.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("Basic", "NWEzOTVkNDktZmJlMy00ZDdkLWE5OTktMjlhMTQ2MzkzMmYxLWJsdWVtaXg6NjFlYTc2M2Y0YzIzNDc0YjYzMjgyNTlkZjI0ZmY3NGU2YWE4MmZmMTU0OTFhZWQ4M2U5ZGE5YWI5OWEzMjU4NQ==");
+            client.DefaultRequestHeaders.Accept.Add(new MediaTypeWithQualityHeaderValue("application/json"));//ACCEPT header
+
+            // Get every module data score or not
+            if (hasModule & hasSchool)
+            {
+                payload = "{\"selector\":{\"type\":{\"$eq\":\"user\"},\"school\":{\"$eq\":\"" + school +  "\"},\"classTag\":{\"$elemMatch\":{\"$eq\":\"" + module +  "\"}}},\"fields\":[\"score\",\"_id\",\"classTag\"]}";
+            } else if (!hasModule & hasSchool) 
+            {
+                payload = "{\"selector\":{\"type\":{\"$eq\":\"user\"},\"school\":{\"$eq\":\"" + school +  "\"}},\"fields\":[\"score\",\"_id\"]}";
+            } else if (hasModule & !hasSchool) 
+            {
+                payload = "{\"selector\":{\"type\":{\"$eq\":\"user\"},\"classTag\":{\"$eq\":\"" + module +  "\"}},\"fields\":[\"score\",\"_id\"]}";
+            } else if (!hasSchool & !hasModule) 
+            {
+                payload = "{\"selector\":{\"type\":{\"$eq\":\"user\"}},\"fields\":[\"score\",\"_id\"]}";
+            }
+
+
+            // Feed it as content
+            HttpContent content = new StringContent(payload, Encoding.UTF8, "application/json");
+
+            // Call asynchronous network methods in a try/catch block to handle exceptions.
+            try	
+            {
+                HttpResponseMessage response = await client.PostAsync("https://5a395d49-fbe3-4d7d-a999-29a1463932f1-bluemix.cloudant.com/mydb/_find", content);
+                response.EnsureSuccessStatusCode();
+                string responseBody = await response.Content.ReadAsStringAsync();
+                return responseBody; 
+            }
+            catch(HttpRequestException e)
+            {
+                Debug.Log("\nException Caught!");	
+                Debug.Log("Message : " + e.Message);
+                return ("Error is:" +e.Message).ToString();
+            }
+        }
+``` 
