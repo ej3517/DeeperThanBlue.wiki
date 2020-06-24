@@ -91,7 +91,35 @@ private void Move(float speed)
 
 #### Level.cs 
 
-The *Level.cs* handles the spawning of the Ground (```C# Reef ```), the  power-ups and the obstacles. Use this file control the difficulty of the game or the **Fish** speed.
+The *Level.cs* handles the spawning of the Ground (```Reef```), the  power-ups (```SpeedRing``` and ```QuestionBlob```)  and the obstacles (```Obstacles```). Use this file control the difficulty of the game or the **Fish** speed.
+
+
+##### Difficulty
+
+The game designer doesn't change the difficulty of the quiz game as the questions are written by the teacher. However you can control the level of the game by changing the frequency of appearance of the power-ups. For instance, spawning less ```Obstacles``` will make the game easier.
+
+```C#
+private void HandleFloatingObjectSpawning() {
+        if (0f <= randomSelector && randomSelector < 0.70f) // The obstacles are spawned 70% of the time 
+        {
+            HandleObstacles.CreateGarbage(garbageList);
+        }
+        else if (0.70f <= randomSelector && randomSelector < 0.95f) //  The "Speed ring" (easy question) should be spawned 25% of the time 
+        {
+            HandleSpeedRing.CreateSpeedRing(MyGlobals.SPAWN_X_POSITION + birdScript.transform.position.x, speedRingList);
+        }
+        else // The "Question Blob" (hard question) are spawned 5% of the time 
+        {
+            HandleQuestionBlob.SpawnQuestion(height/2 , MyGlobals.SPAWN_X_POSITION, questionBlobList);
+        }
+   }
+```
+
+##### Fish speed
+
+```C#
+    public float birdSpeed;
+```
 
 #### StateController.cs 
 #### QuizGameController.cs 
