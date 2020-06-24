@@ -4,7 +4,7 @@
 
 Unity is the game engine where are going to design our 2D game. As game designers, our role is going to create scenes, levels and sprites, to apply 2D physics to the GameObjects, to write scripts and to add audio and animation.
 
-### Different Scene 
+### Scenes 
 
 **Definition** : Scenes contain the environments and menus of your game. Think of each unique Scene file as a unique level. In each Scene, you place your environments, obstacles, and decorations, essentially designing and building your game in pieces.
 
@@ -12,22 +12,19 @@ Our game is currently composed of 7 Scenes:
 
 ![Game Architecture](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/game-architecture.png)
 
-### Camera
-
-A Camera is a device through which the player views the world.
-A screen space point is defined in pixels. The bottom-left of the screen is (0,0); the right-top is (pixelWidth,pixelHeight). The z position is in world units from the Camera.
-
-A world space point is defined in global coordinates (for example, Transform.position).
-
 ### Handle GameObjects
 
 **Definition of Game Objects** : GameObjects are the fundamental objects in Unity that represent characters, props and scenery. They do not accomplish much in themselves but they act as containers for Components, which implement the real functionality.
 
-Your 
-### Fish move
-The **Fish** is the GameObject, the main character, that the user can control. It contains a **Rigidbody2d** which puts it under the control of the physics engine. By itself, this means that the avatar will be affected by gravity and can be controlled from scripts using forces. By adding the appropriate collider component, the sprite will also respond to collisions with other sprites. 
+#### The Fish
 
-Here the **Fish** movement is constrains to the vertical axis. While playing it falls naturally and by pressing the space bar, its **Velocity** varies to make is move upward.
+##### Rigidbody2D
+
+The **Fish** is the main character of the game, it is the only GameObject that the user can control. 
+
+It contains a **Rigidbody2d** which puts it under the control of the physics engine. By itself, this means that the avatar will be affected by gravity and can be controlled from scripts using forces. Although physics is outside of the scope of the project, having a basic understanding of it will help us design some realistic behaviours.
+
+For instance, here the **Fish** movements are constrained to the vertical axis. While playing, the fish falls naturally because of the gravity . The only command available for the player is to modify the **Fish**'s vertical **Velocity** to make it move upward by pressing the space bar.
 
 ```c#
 private void Jump()
@@ -36,8 +33,14 @@ private void Jump()
     }
 ```
 
-During the game the gravity of the **Fish** is inverted for certain cases. Pressing the space bat will result in downward movement.
+#### Colliders
 
+Now that we have added a Rigidbody2D to the **Fish**, it has a mass and it can interact with forces applied to it. However, it also needs to to understand when it comes in contact with these other elements. The **Fish** needs a collision type that will allow it to be affected by these forces it comes in contact with. There are different collision types available to us. We will use here 2 **Circle collider 2D** to cover the entire **Fish** sprite. 
+
+**Is trigger** is an important collider attribute, it triggers an event when it colliders with another GameObject. In the **Game Scene**, all the GameObjects but the **Fish** have their **Is trigger** unchecked. This means that when the **Fish** collides with any of the other GameObject, an even is triggers.
+
+Example : ```Fish collides Boat -> event = Game Over```  
+ 
 ### How is the ground generated
 
 #### Description
