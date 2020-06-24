@@ -139,8 +139,10 @@ The *Bird.cs* is the script of the **Fish GameObject**. Everything related to ga
 
 ##### Command
 
-```C#
+The **Fish** is given a ```RigidBody2D``` which places it under the control of the physics engine. You can move the **Fish** if you exert physical forces and modify its ```RigidBody2D.velocity```.
+.
 
+```C#
 private void Update()
 {
     switch (stateControllerScript.currentState)
@@ -162,6 +164,8 @@ private void Jump()
 
 ##### Collision
 
+Every GameObject can be tagged in Unity with a string ```name```. When an 2 Objects ```Collider2D.gameObject.CompareTag(tagName)``` compare ```name``` and ```tagName```.
+
 ```C#
 private void OnTriggerEnter2D(Collider2D col)
 {
@@ -169,7 +173,7 @@ private void OnTriggerEnter2D(Collider2D col)
     {
         stateControllerScript.currentState = StateController.State.WaitingAnswer;
         // SpeedRing corresponds to the "Shell" in the game and is one of the power-ups.
-        // If Fish collides with it a question pops up and and the game "State" becomes "WaitingAnswer
+        // If Fish collides with it a question pops up and and the game StateController.currentState becomes StateController.State.WaitingAnswer
     }
     ...
 }
@@ -230,7 +234,11 @@ private void HandleFloatingObjectSpawning() {
 
 #### StateController.cs 
 
-The whole game is based of state transition. All the ```GameObject``` behaviour are controlled with the different ```currentState``` variable. Before calling or modifying any ```Object``` property within another script try to update the ```currentState``` first.
+The whole game is based of ```StateController.currentState``` value. In OOP, abstraction is essential and hides all but the relevant data about an object in order to reduce complexity and increase efficiency. 
+
+The **StateController** is a GameObject that has the **Level*, the **Bird** and the  **Boat** as children. It aims reduce the mutual call between these Objects  and controls them with the single public variable ```StateController.currentState```. 
+
+The best way to add a new feature to the game would be to create a new ```StateController.State.NewState``` and to update the other GameObjects accordingly with the ```StateController.currentState```
 
 ```C#
 public class StateController : MonoBehaviour
@@ -255,11 +263,11 @@ public class StateController : MonoBehaviour
 
 #### QuizGameController.cs 
 
-The *QuizGameController.cs* is the script that controls the quiz game.
+The *QuizGameController.cs* is the script that controls the quiz game. You should focus on this file if you want to add new feature to the quiz game.
 
 #####  public void AnswerButtonClicked(bool isCorrect)
 
-This methods updates the ```StateController.currentState```, the ```Level.birdSpeed``` and the ```playerScore```  using the player answers.
+This methods updates the ```StateController.currentState```, the ```Level.birdSpeed``` and the ```playerScore```  using the player answers. It is calls when the player clicks on one of the **Answer Button**.
 
 ```C#
 public void AnswerButtonClicked(bool isCorrect)
@@ -278,7 +286,14 @@ public void AnswerButtonClicked(bool isCorrect)
 
 #### ButtonHandler.cs 
 
-Controls all the **Buttons** functionalities.  You should rather create a new method for your button in this script instead of creating a file if you want to add a new **Button** to the game.
+Controls all the **Buttons** functionalities.  Use this file to create a new button.
+
+```C#
+public void PlayButton()
+    {
+        Loader.Load(Loader.Scene.GameScene); // Loads the GameScene
+    }
+```
 
 ### Spawning new GameObjects
 
