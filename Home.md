@@ -872,6 +872,8 @@ In terms of the economical model of the project there are several options availa
 * Free-to-Play but add a cost to the creation of a teacher account.
 * Spliting game features such as the arcade and coding game into Free-to-Play and Pay-to-Play content.
 
+The model of choice will depend on the stage of development of the game. In the initial stages a more simple model such as the advertisement model will be used. However, during later stages any of the other three could be chosen depending on which one is more appropriate given the state of the game.
+
 
 # Sources 
 
