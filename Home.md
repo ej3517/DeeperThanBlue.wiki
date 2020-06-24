@@ -454,7 +454,12 @@ The information is stored in PlayerPrefs (i.e. in the game) rather than in the d
 ### Reset
 The reset button activates a window on top of the scene (a picture can be found at the end of the subsection), where one can choose to preserve the information and go back to the menu, or reset its data.
 
-Confirming the reset allows to clear the information stored in PlayerPrefs regarding the best scores and statistics on the performance and number of questions correctly answered, without deleting the rest of the information stored in PlayerPrefs (username and password). The code that does this is profileButtonHnadler.cs 
+Confirming the reset allows to clear the information stored in PlayerPrefs regarding the best scores and statistics on the performance and number of questions correctly answered, without deleting the rest of the information stored in PlayerPrefs (username and password). The code that does this is ```profileButtonHnadler.cs``` 
+
+## Leaderboard 
+
+The Leaderboard is an important feature in Flappy Fish which allows students to compare their performance with their classmates. Because each student can sign up to different modules. The Leaderboard UI was designed to let students choose which module leaderboard they want to sign up to. 
+
 
 [Back to contents](#Contents)
 
