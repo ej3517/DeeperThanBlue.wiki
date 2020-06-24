@@ -139,8 +139,7 @@ The answer buttons in the answer panel of the question window pop-up are updated
             GameObject answerButtonGameObject = answerButtonObjectPool.GetObject(); // SimpleObjectPool.GetObject()
             AnswerButton answerButton = answerButtonGameObject.GetComponent<AnswerButton>();
             answerButton.SetUp(questionData.answers[i]);
-        // add the buttons to the Answer panel
-            answerButtonGameObject.transform.SetParent(answerButtonParent, false); // worldPositionStays argument set to false -> This will retain local orientation and scale
+            answerButtonGameObject.transform.SetParent(answerButtonParent, false); // add the buttons to the Answer panel
         }
     } 
 ``` 
