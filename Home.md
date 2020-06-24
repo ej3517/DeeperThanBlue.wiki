@@ -31,7 +31,7 @@ Additional Documentation:
 * **A general overview and showcase of the game can be found here:**
 [Arcade Game](https://github.com/ej3517/DeeperThanBlue/wiki/Arcade-game). 
 
-* **In addition to the following general documentation, an in-depth description and guide for future developments of the code can be found here:**
+* **An in-depth description and guide for future developments of the code can be found here:**
 [Code guide for future developments](https://github.com/ej3517/DeeperThanBlue/wiki/Code-Guide-for-Future-Developments). 
 
 * **Information on currently known bugs and testing conducted can be found here:**
