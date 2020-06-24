@@ -404,7 +404,7 @@ However, the loop block would need to check if the content of it's loop is valid
         return inside && below;
     }
 ```
-![Polymorphism](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/BlockInheritance.png)
+![Polymorphism](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/UML_diagram.png)
 
 <!---
 Write about some blocks and how they are overloaded
