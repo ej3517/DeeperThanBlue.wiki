@@ -484,10 +484,12 @@ Because Cloudant returns a list of JSON data which needs to be converted to anot
 > > > _id
 > > > email
 > > > school 
+
 > > > classes
 > > > > Maths
 > > > > Bio
 > > > > etc...
+
 > > > etc... 
  
 
