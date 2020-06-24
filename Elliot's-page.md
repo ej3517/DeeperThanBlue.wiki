@@ -151,3 +151,5 @@ Controls all the **Buttons** functionalities.  You should rather create a new me
 
 ## Spawning new GameObjects
 
+Object Spawning is one most important feature of the game. If you wish to spawn new object I would recommend to look at 
+
