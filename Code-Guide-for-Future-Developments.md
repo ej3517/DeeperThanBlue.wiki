@@ -72,7 +72,7 @@ If you wish to read data from the database, this will be allowed so far. To do i
 ```
 <img src="https://github.com/ej3517/DeeperThanBlue/blob/master/Images/Cloudant.png" width="1000">
 
-## Advices to add features to the Arcade Game
+## Arcade Game
 
 ### How to connect Objects together
 
