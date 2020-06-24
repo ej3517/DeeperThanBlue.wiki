@@ -378,6 +378,17 @@ private void HandleFloatingObjectSpawning()
 #### Description
 The coding challenge aims to teach children the fundamental reasoning behind programming. This is done by using a simple drag and drop interface for them to create their programs. The blue [Blocks Area](#Blocks-Area) bellow shows which blocks they can use as well as making it clear what each block does. The user can drag blocks from here over to the red [Coding Area](#Coding-Area) on the right to build their programs. When the user presses play, the green arrow will guide them through their program and showing the output in the [Game Area](#Game-Area).
 #### Design Decisions
+The main decision to be made was how to structure the game. There were two main options. Option 1 was to create a large text box where the user could type their scripts, and option 2 was to drag and drop instruction blocks. 
+
+The advantage of using the text box option was that it would use considerably less space than the drag and drop method. It would be a lot easier to implement new features which in turn would give the user more freedom to create programs. 
+The disadvantage of using the text box approach however is that it is not very user friendly to type on a mobile application as well as being more difficult to learn. This in turn would mean that tutorials would have needed to be made so that the user would understand how to use our language. We came to the conclusion that this would make the game less entertaining. Making the player type would also in turn result in more mistakes, causing the user to have to debug their typing rather than their actual algorithm. 
+
+The block approach solves most of the disadvantages of the scriptable text box. The drag and drop approach makes it very simple to use as well as the user can clearly see what needs to be done. This approach also makes it easy for the user to use trial and error, as they are able to visualise the program as it runs. 
+The disadvantage of using blocks to code is that it is quite difficult to implement new blocks, in particular blocks with scopes. This means that the user is limited to the few operations given to them, and are not able to explore more advanced options once they have mastered the basics. 
+
+
+The conclusion was to go for the block approach as the game is targetting KS2 students who most likely have very little coding experience. The aim of the coding challenge is to give them a gentle introduction to the coding principles. 
+
 #### Blocks Area
 [Currently under development]
 
