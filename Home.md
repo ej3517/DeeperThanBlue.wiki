@@ -499,7 +499,72 @@ Because Cloudant returns a list of JSON data which needs to be converted to anot
 
 > > > etc... 
  
+The same process is done for each of the following data requirements - questions and scores. However, these will require us to process the new object into another object which is better suited for the game. 
 
+An example can be seen here: 
+```C#
+// Initialize RoundData for Elliot and Array of set 
+        questionSet = new RoundData[moduleSize];
+
+        for (int i = 0; i < moduleSize; i++)
+        {
+            questionSet[i] = new RoundData();
+            questionSet[i].module = specs.docs[0].classTag[i];
+
+            // Initialize array of easy and hard questions 
+            questionSet[i].hardOrEasy = new DifficultyData[2];
+            questionSet[i].hardOrEasy[0] = new DifficultyData();
+            questionSet[i].hardOrEasy[1] = new DifficultyData();
+
+            questionSet[i].hardOrEasy[0].isHard = true;
+            questionSet[i].hardOrEasy[1].isHard = false;
+
+            // Get number of "Easy" and "Hard" questions
+            int[] diffCount = GetEasyNumber(questionList[i].docs);
+
+            // Define number of questions per module 
+            questionSet[i].hardOrEasy[0].questions = new QuestionsList[diffCount[0]];
+            questionSet[i].hardOrEasy[1].questions = new QuestionsList[diffCount[1]];
+
+            int easyCount = 0;
+            int hardCount = 0;
+
+            for (int j = 0; j < questionList[i].docs.Count; j++)
+            {
+                // Check number of options for question 
+                int numberAnswers = GetNumberAnswers(questionList[i].docs[j]);
+
+                // Fill easy questions with difficulty == hard
+                if (questionList[i].docs[j].difficulty == "Hard") {
+
+                    // Create question instance 
+                    questionSet[i].hardOrEasy[0].questions[hardCount] = new QuestionsList();
+                    // Fill question
+                    questionSet[i].hardOrEasy[0].questions[hardCount].question = questionList[i].docs[j].question;
+                    // Fill answers for the question 
+                    questionSet[i].hardOrEasy[0].questions[hardCount].answers = new AnswersList[numberAnswers];
+                    FillEasyAnswers(numberAnswers, questionSet[i].hardOrEasy[0].questions[hardCount].answers, i, j);
+
+                    hardCount++;
+                }
+
+                // Fill hard questions with difficulty == easy 
+                else if (questionList[i].docs[j].difficulty == "Easy") {
+
+                    // Create question instance 
+                    questionSet[i].hardOrEasy[1].questions[easyCount] = new QuestionsList();
+
+                    // Fill question
+                    questionSet[i].hardOrEasy[1].questions[easyCount].question = questionList[i].docs[j].question;
+                    // Fill answers for the question 
+                    questionSet[i].hardOrEasy[1].questions[easyCount].answers = new AnswersList[numberAnswers];
+                    FillEasyAnswers(numberAnswers, questionSet[i].hardOrEasy[1].questions[easyCount].answers, i, j);
+
+                    easyCount++;
+                }
+            }
+        }
+```
 
 ## Leaderboard 
 
