@@ -308,4 +308,7 @@ One of its advantages is one can make the basic CRUD requests - Create, read, up
  }
 ```
 
-As seen above, the Interface class, which is in the ```CloudantInterface``` container, will hold every function required to make the requests wherever needed throughout the code. This class should only be instantiated once, at the start of the game as we did in ```DataController.cs``` where most data of the game is managed. This can be easily instantiated with ```C# interfaceLink = new Interface();```
+As seen above, the Interface class, which is in the ```CloudantInterface``` container, will hold every function required to make the requests wherever needed throughout the code. This class should only be instantiated once, at the start of the game as we did in ```DataController.cs``` where most data of the game is managed. This can be easily instantiated with:
+```C# 
+interfaceLink = new Interface();
+```
