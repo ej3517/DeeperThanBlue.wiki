@@ -88,7 +88,11 @@ private void Move(float speed)
     // exertion of forward force 
 }
 ```
+
 #### Level.cs 
+
+The *Level.cs* handles the spawning of the Ground (```C# Reef ```), the  power-ups and the obstacles. Use this file control the difficulty of the game or the **Fish** speed.
+
 #### StateController.cs 
 #### QuizGameController.cs 
 #### ButtonHandler.cs 
