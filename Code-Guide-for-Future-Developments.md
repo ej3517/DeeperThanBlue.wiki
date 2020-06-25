@@ -10,9 +10,9 @@ To do this we will show which folders contain what part of the code and how they
    * Main Game
      * [Managing objects](#arcade-game)
      * [Cloudant Interface](#cloudant-interface)
-   * Multiplayer scripts
+   * [Multiplayer scripts](#Multiplayer-Scripts)
 
-   * IBM Watson Api
+   * [IBM Watson Api](#Watson-Python-Scripts)
 
    * Web App - Teacher Platform 
      * [IBM Cloud Foundry Files](#IBM-Cloud-Foundry-Files)
@@ -391,3 +391,14 @@ To make a successful request to the database, you will require an authorisation 
 ``` 
 
 The AuthenticationValue string to be sent is a BASIC token produced by using a Python script. A tutorial on how to produce this authorization token can be found [here](https://cloud.ibm.com/docs/Cloudant?topic=Cloudant-authorized-curl-acurl-). 
+
+
+## Multiplayer Scripts
+The scrips in this folder are based on the unity networking tutorials created by [Tom Weiland](https://www.youtube.com/playlist?list=PLXkn83W0QkfnqsK8I0RAz5AbUxfg3bOQ5). The scripts are not used in the current version of the game based on [recommendations from McNamara](https://github.com/ej3517/DeeperThanBlue/wiki#meeting-2-with-jon-mcnamara). The folder contains both the client and server-side. A UDP connection is used to transmit the player's position from the server to all players. The player rotation is sent from the client to the server so that the server can then forward the rotation to all other clients. The reason to do it this way is to make sure there is no cheating involved where players can just send their position to the server. The rotation is controlled by the player as there is no big advantage of having the server control the rotation, as well as the user, could experience a slight lag with their mouse movements. A TCP connection is also created to transmit more important data such as login details. 
+
+
+## Watson Python Scripts
+The folder with Watson Python scripts was created to try out the Watson APIs in an easy environment. There are three separate APIs tested. The first one being the tone analyser. That will take the text and return a JSON with the tone for each line as well as for the text as a whole. The scripts will print the output to the console in a neater format. The image recognition does the same but takes an URL to an image instead. The last script is the natural language understanding. This is almost the same as the tone analyser, except for that it is more advanced with a few more parameters returned. The Watson services used here were never added to the current version of the game, but could potentially be added to a later version. 
+
+The folder also contains a very simple batch script to install the required pip packages on windows.
+
