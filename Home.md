@@ -876,8 +876,8 @@ The model of choice will depend on the stage of development of the game. In the 
 # Sources 
 
  - IBM, 2020. Sea Trials Begin For Mayflower Autonomous Ship's 'AI Captain'. [online] IBM News Room. Available at: [https://newsroom.ibm.com/2020-03-05-Sea-Trials-Begin-for-Mayflower-Autonomous-Ships-AI-Captain>](https://newsroom.ibm.com/2020-03-05-Sea-Trials-Begin-for-Mayflower-Autonomous-Ships-AI-Captain)
-- [UNITY EXAMPLE - HOW TO SIMULATE AND TRAIN AN IMAGE SET WITH UNITY](https://www.youtube.com/watch?v=E-uk9DtcOS8) 
-- [Github Tutorial - Tom Clarke](https://github.com/tomcl/HowToUseGitTJWC)
+- Jabrils, 2019. Making AI App To Save Lives. [online] YouTube. Available at: [https://www.youtube.com/watch?v=E-uk9DtcOS8](https://www.youtube.com/watch?v=E-uk9DtcOS8)
+- Clarke, T., 2019. How To Use Git: Operations And Core Concepts. [online] GitHub. Available at: (https://github.com/tomcl/HowToUseGitTJWC)[https://github.com/tomcl/HowToUseGitTJWC]
 - [Weather API](https://openweathermap.org/current)
 - [Unity web GET](https://docs.unity3d.com/ScriptReference/WWW.html)
 - [Github IBM examples with Watson and more](https://github.com/johnwalicki?tab=repositories)
