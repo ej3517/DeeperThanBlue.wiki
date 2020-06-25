@@ -897,7 +897,8 @@ Draft leaflet produced and sent to supervisors for further feedback. Version 1 o
 |16/05/20| The Escape game is finished : Game scene working with background, moving fish and boat. The obstacles and the power-ups (```speedRings``` and ```questionBlobs```) are correctly spawned. The game is over when the fish collides with either the boat or the ```questionBlobs```| The floating objects are overlapping. Fixed by creating a timer in the ```Level``` script that triggers only one of the spawning methods every few seconds|
 | 28/05/20 | Quiz Game : the questions with the dynamic answer panel are tested using a local database that can be manually filled in the editor | The content of the Answer buttons is correct but none of them are displayed in play mode. Fixed by setting ```worldPositionStays``` argument to false. This retains local orientation and scale.|
 | 09/05/20 | Profile Scene with reset option | After reset, the Highscores window in the Profile fails to load. This was solved by initiating an empty list and storing it in PlayerPrefs when the information is deleted |
-|20/06/20| Game Build-in : the final app can be downloaded on GitHub for Mac and windows | No problems, the game is finished !!!|
+| 19/05/20 | Running the realeased version in debug mode. This was to ensure that all the errors created in the released build were errors we expected | No new bugs found |
+| 20/06/20 | Game Build-in : the final app can be downloaded on GitHub for Mac and windows | No problems, the game is finished !!!|
 
 [Back to top](#Contents)
 
