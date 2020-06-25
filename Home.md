@@ -581,16 +581,17 @@ When the user hits the play button in the coding area, the button will fire off 
 
 The profile scene is the place where the user can access their personal best scores and have access to a list of the questions that were not answered correctly or remained unanswered in the past. This enables to view the questions, together with an explanation on the correct answer. 
 
-The scene can be accessed with buttons both from the MainMenu and the GameOver windows. Once in scene, the left part of the screen remains fixed as a menu, whilst the right side changes according to what the player decides to view. The implementation can be seen in the following pictures.
+The scene can be accessed with buttons both from the MainMenu and the GameOver scenes. Once in scene, the left part of the screen remains fixed as a menu, whilst the right side changes according to what the player decides to view. The implementation can be seen in the following pictures.
 
 ![Profile1](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/ProfileScene1.png)
 
 ![Profile2](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/ProfileScene2.png)
 
 ### Coding
-This section deals with the decisions behind the coding of the personal leaderboard. It involves a description of the overall structure of he scene; a more detailed description of the coding behind the highscores table and the statistics pie graphs; a justification of the choice of using PlayerPrefs to store the data.
+This section deals with the decisions behind the coding of the personal leaderboard. It involves a description of the overall structure of he scene; a more detailed description of the coding behind the Highscores table and the Statistics pie graphs; a justification on the choice of using PlayerPrefs to store the data.
 
 #### General Structure
+The personal profile is implemented as a separate scene, that is loaded from the MainMenu or the GameOver scenes when the user chooses to access its profile. 
 
 #### Highscores
 
