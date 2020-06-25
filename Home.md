@@ -89,7 +89,7 @@ Based on discussions with our supervisor, the game could include the following:
 2. Include a leaderboards: promoting healthy competition to make the game more engaging for students as well as promoting them to answer questions to the best of their abilities.
 3. Teacher and student profiles: An interface where teachers can add questions themselves and monitor progress of individual students over time. Arrange a way for teachers to be able to create separate question banks differentiated by subject. This fits the brief even better since there is the scope for the game to comply with the entire key stage 2 curriculum rather than just a few subjects.
 
-[Back to contents](#Contents)
+[Back to top](#Contents)
 
 # Final solution implementation and build
 
@@ -155,7 +155,7 @@ The management of this data is done with a local MongoDB framework database and 
 
 The link between the Unity Game and the local database will be made through an HTTP request to the 
 
-[Back to contents](#Contents)
+[Back to top](#Contents)
 
 ## Data Controller
 
@@ -283,6 +283,8 @@ An example can be seen here:
 |:----:|:------------:|:--------:|:------:|:----------:|:--------------:|
 | tom  | tom@mail.com |  fakeT   |   ICL  | {EEE, BIO} |   {ENG, MAT}   |
 
+[Back to top](#Contents)
+
 ## Arcade game
 
 ### Unity
@@ -338,7 +340,7 @@ Additionally, Unity uses Garbage Collection to deallocate memory that’s no lon
 
 As our experience grew during the project, the first objects we designed are generated with the ```Instance()/Destroy()``` methods but the last ones were designed using **Object Pooling**.
 
-![Object Spawning](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/spawningObjectExplained.png)
+<img src="https://github.com/ej3517/DeeperThanBlue/blob/master/Images/spawningObjectExplained.png" width="500">
 
 #### The ```Instance()``` and the ```Destroy()``` methods explained with the ground generation
 
@@ -487,7 +489,7 @@ void Update()
 
 Tiling in somehow tricky for custom images as the left and right bounds must be the same so the that the shift gives the illusion that the BackGround is an infinite. The final result is a scrolling repeating background that is actually static.
 
-[Back to contents](#Contents)
+[Back to top](#Contents)
 
 ## Coding game
 
@@ -573,6 +575,8 @@ When the user hits the play button in the coding area, the button will fire off 
 
 ### Game Over UI
 
+[Back to top](#Contents)
+
 ## Profile and leaderboard
 ### Introduction and design
 
@@ -628,7 +632,7 @@ Confirming the reset allows to clear the information stored in PlayerPrefs regar
 
 The Leaderboard is an important feature in Flappy Fish which allows students to compare their performance with their classmates. Because each student can sign up to different modules. The Leaderboard UI was designed to let students choose which module leaderboard they want to sign up to. 
 
-[Back to contents](#Contents)
+[Back to top](#Contents)
 
 # Ethical and sustainability report
 
@@ -658,7 +662,7 @@ Taking the above into account, the game has been designed such that profiles can
 #### Physical Sustainability Impacts
 The game requires no manufacturing and hence there are no negative impacts from development.
 
-[Back to contents](#Contents)
+[Back to top](#Contents)
 
 # Record of meeting
 
@@ -872,26 +876,35 @@ Draft leaflet produced and sent to supervisors for further feedback. Version 1 o
 * Added dynamic module registering to the database
 * Fixed minor bugs throughout the App 
 
+[Back to top](#Contents)
+
 # Record of testing
 
+### Watson/IBM Cloud
 |Date| What is being tested | Any problems encountered|
-|---|---|---| 
-|Watson/IBM Cloud| 
+|---|---|---|  
 |04/05/2020|How well does Watson translator API work|Tested on NodeRED but found that the time taken for translation is too long for it to be feasible for playing during the game|
 |05/05/2020|How well does Watson speech to text work|Tested in Unity but found that the accuracy was low on short sentences as well as the response time being slightly long for an arcade game|
 |06/05/2020|How well does Watson text to speech work|Tested in Unity and found that the response is clear and easy to understand, however, Mathematical formulas come out distorted|
-|Database| 
-|---|MongoDB and node.js CRUD app's ability to process post, get, put and post requests with the EJS interface| Worked fine, small problem with MongoDB collections but fixed with replacing the old collection|
-|Website|
+
+### Database/Website
+|Date| What is being tested | Any problems encountered|
+|---|---|---|  
+|08/06/2020|MongoDB and node.js CRUD app's ability to process post, get, put and post requests with the EJS interface| Worked fine, small problem with MongoDB collections but fixed with replacing the old collection|
 |---|---|---|
-|Game/Unity| 
-|daily|Play mode tests : you can run Play Mode tests as a standalone in a Player or inside the Editor. Play Mode tests allow you to exercise your game code, as the tests run as coroutines if marked with the UnityTest attribute.| The Play Mode is used with a console that returns the possible warning and errors in the game with some detailed explanation.|
+
+### Game/Unity
+|Date| What is being tested | Any problems encountered|
+|---|---|---|   
+|Daily|Play mode tests : you can run Play Mode tests as a standalone in a Player or inside the Editor. Play Mode tests allow you to exercise your game code, as the tests run as coroutines if marked with the UnityTest attribute.| The Play Mode is used with a console that returns the possible warning and errors in the game with some detailed explanation.|
 |07/05/20| Testing to see if the multiplayer scripts are workable | No majour issues, but collisons would need to be resolved some how|
 |08/05/20| The Flappy Fish is finished : Game scene working with background, moving bird, death when collides with the ground and the pipes| GameObjects continues after death of character. Fixed with creating an event in the script which turns the Fish Rigidbody2D to static, freezes the other Objects and displays the 'Game Over' window pop up |
 |16/05/20| The Escape game is finished : Game scene working with background, moving fish and boat. The obstacles and the power-ups (```speedRings``` and ```questionBlobs```) are correctly spawned. The game is over when the fish collides with either the boat or the ```questionBlobs```| The floating objects are overlapping. Fixed by creating a timer in the ```Level``` script that triggers only one of the spawning methods every few seconds|
 | 28/05/20 | Quiz Game : the questions with the dynamic answer panel are tested using a local database that can be manually filled in the editor | The content of the Answer buttons is correct but none of them are displayed in play mode. Fixed by setting ```worldPositionStays``` argument to false. This retains local orientation and scale.|
 | 09/05/20 | Profile Scene with reset option | After reset, the Highscores window in the Profile fails to load. This was solved by initiating an empty list and storing it in PlayerPrefs when the information is deleted |
 |20/06/20| Game Build-in : the final app can be downloaded on GitHub for Mac and windows | No problems, the game is finished !!!|
+
+[Back to top](#Contents)
 
 # Conclusion
 
@@ -914,6 +927,8 @@ In terms of the economical model of the project there are several options availa
 * Spliting game features such as the arcade and coding game into Free-to-Play and Pay-to-Play content.
 
 The model of choice will depend on the stage of development of the game. In the initial stages a more simple model such as the advertisement model will be used. However, during later stages any of the other three could be chosen depending on which one is more appropriate given the state of the game.
+
+[Back to top](#Contents)
 
 # Sources 
 
