@@ -4,6 +4,8 @@ In this page, future developers can find a basic guide through our code. The goa
 
 To do this we will show which folders contain what part of the code and how they might be dependent on other scripts. 
 
+[Return to the home page](https://github.com/ej3517/DeeperThanBlue/wiki)
+
 ## Main Repo Tree
 
  * Repo
