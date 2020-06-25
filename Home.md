@@ -34,9 +34,6 @@ As a project started in the midst of a quarantine due to COVID-19, we realised t
 * **An in-depth description and guide for future developments of the code can be found here:**
 [Code guide for future developments](https://github.com/ej3517/DeeperThanBlue/wiki/Code-Guide-for-Future-Developments). 
 
-* **Information on currently known bugs and testing conducted can be found here:**
-[Testing](https://github.com/ej3517/DeeperThanBlue/wiki/Testing). 
-
 # Idea development
 
 ## Idea 1 
