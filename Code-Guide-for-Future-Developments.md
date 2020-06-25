@@ -303,6 +303,80 @@ public void PlayButton()
 Object Spawning is one of the most important feature and subject of the game. If you wish to spawn new object I would recommend to look at [Object Spawning](https://github.com/ej3517/DeeperThanBlue/wiki/Home/#Object-Spawning) in the Arcade Game section of the Home page (warning : the link is unstable so you might end up in the wrong section of the  [Home page](https://github.com/ej3517/DeeperThanBlue/wiki/Home)).
 
 
+## Coding Challenge
+There are three main parts of the backend of the coding challenge. The coding blocks and how they work, the game area, and the memory and program management.
+### GameAreaGrid.cs
+This is the core of the game. The class will create the map onto the canvas for the player to see. This is done by converting the map which is written with characters into a two-dimensional array of structs. The structs keep track of the transforms for each cell and what type of cell it is. 
+```C#
+private struct GridStruct
+{
+    public Type type;
+    public Transform grid;
+    public Transform content;
+};
+```
+The class also keeps track of the fish position and direction. 
+
+To do any operation you would need to call the CodingAreaInstruction function with the instruction type as the argument. To add new behavior for example to pick up items, you would have to add a new instruction to the enum and create an implementation of it inside the function. 
+
+### CodingArea.cs
+This class keeps track of the execution of the program the player creates. When the start button is pressed, it runs the ButtonStart function. This will first check if it is a valid build. If it succeeds it will then start traversing the start-block which it has a reference to.
+
+The coding area also keeps track of the variables that are available to the player. The blocks can access these by using the GetVar and SetVar functions. Currently, the values are limited to be between 0 and 99. This can easily be changed in the SetVar function if necessary. 
+
+The CodingArea class also keeps track of the return stack. This is used for blocks with scopes. These will add their position to the stack so that when a block has no block underneath to call, it will return back to that same location. If the stack is empty it will have to return back to the start. 
+```C#
+public void AddReturn(Transform t)
+{
+    scopeReturns.Push(t);
+}
+
+public Transform PopReturn()
+{
+    if (scopeReturns.Count > 0)
+        return scopeReturns.Pop();
+    else
+        throw new Exception();
+}
+```
+It is also worth mentioning that the CodingArea script is linked very closely to the StartButton object, as it uses this object as a kind of connection between the blocks and the backend.  
+
+### How to add new blocks (Blocks.cs)
+The easiest way to create new blocks is to modify a copy of one of the old ones. All the blocks inherit from the Blocks class and would all need to have their own implementation of the traverse function. The block function also has a lot of functions that can be overloaded to customise the behavior of the block.  An example of this is for example BlockRays(bool). This will make it possible to make certain parts of your new block interactable. 
+
+If you want to make a block with a scope you would need sure to override the GetSizeHeigthBelow and the BroadcastSize, so that the two functions include the size of the scope as well, and also the SetBelow, so that you would be able to choose to either add the next block into the scope or after. 
+
+The block class also contains a few helper functions, for example, the GetDDVar which takes in the dropdown menu transform as an argument, and returns the string which is currently selected. 
+
+## Multiplayer Scripts
+The scrips in this folder are based on the unity networking tutorials created by [Tom Weiland](https://www.youtube.com/playlist?list=PLXkn83W0QkfnqsK8I0RAz5AbUxfg3bOQ5). The scripts are not used in the current version of the game based on [recommendations from McNamara](https://github.com/ej3517/DeeperThanBlue/wiki#meeting-2-with-jon-mcnamara). The folder contains both the client and server-side. A UDP connection is used to transmit the player's position from the server to all players. The player rotation is sent from the client to the server so that the server can then forward the rotation to all other clients. The reason to do it this way is to make sure there is no cheating involved where players can just send their position to the server. The rotation is controlled by the player as there is no big advantage of having the server control the rotation, as well as the user, could experience a slight lag with their mouse movements. A TCP connection is also created to transmit more important data such as login details. 
+
+
+## Watson Python Scripts
+The folder with Watson Python scripts was created to try out the Watson APIs in an easy environment. There are three separate APIs tested. The first one being the tone analyser. That will take the text and return a JSON with the tone for each line as well as for the text as a whole. The scripts will print the output to the console in a neater format. The image recognition does the same but takes an URL to an image instead. The last script is the natural language understanding. This is almost the same as the tone analyser, except for that it is more advanced with a few more parameters returned. The Watson services used here were never added to the current version of the game, but could potentially be added to a later version.
+
+```Python
+def toneAnalyser(text, server='https://api.eu-gb.tone-analyzer.watson.cloud.ibm.com'):
+    TONE_API_KEY = os.getenv('TONEANALYSERAPI')
+    tone_analyser = ToneAnalyzerV3(version='2020-04-27',authenticator=IAMAuthenticator(TONE_API_KEY))
+    tone_analyser.set_service_url(server)
+    tone_analysis = tone_analyser.tone( {'text': text}, content_type='application/json').get_result()
+    
+    documentTone = [(i["tone_name"],i["score"]) for i in tone_analysis["document_tone"]["tones"]]
+    #sentenceTone = tone_analysis["sentences_tone"]  # Returns the tone for each sentence
+   
+    def sortTones(lst):
+        lst.sort(key = lambda x: x[1], reverse=True)  
+        return lst
+    return sortTones(documentTone)
+
+```
+The function fetches the API key from the enviroment file. It will then create an instance of the ToneAnalyzer which is a part of the IBM Watson python package.
+
+The folder also contains a very simple batch script to install the required pip packages on windows.
+
+
+
 ## Cloudant Interface 
 
 Cloudant has mentioned in the the homepage has a great HTTP REST API interface. This was one of the main reasons why we chose it as our database. 
@@ -395,77 +469,4 @@ To make a successful request to the database, you will require an authorisation 
 
 The AuthenticationValue string to be sent is a BASIC token produced by using a Python script. A tutorial on how to produce this authorization token can be found [here](https://cloud.ibm.com/docs/Cloudant?topic=Cloudant-authorized-curl-acurl-). 
 
-
-## Multiplayer Scripts
-The scrips in this folder are based on the unity networking tutorials created by [Tom Weiland](https://www.youtube.com/playlist?list=PLXkn83W0QkfnqsK8I0RAz5AbUxfg3bOQ5). The scripts are not used in the current version of the game based on [recommendations from McNamara](https://github.com/ej3517/DeeperThanBlue/wiki#meeting-2-with-jon-mcnamara). The folder contains both the client and server-side. A UDP connection is used to transmit the player's position from the server to all players. The player rotation is sent from the client to the server so that the server can then forward the rotation to all other clients. The reason to do it this way is to make sure there is no cheating involved where players can just send their position to the server. The rotation is controlled by the player as there is no big advantage of having the server control the rotation, as well as the user, could experience a slight lag with their mouse movements. A TCP connection is also created to transmit more important data such as login details. 
-
-
-## Watson Python Scripts
-The folder with Watson Python scripts was created to try out the Watson APIs in an easy environment. There are three separate APIs tested. The first one being the tone analyser. That will take the text and return a JSON with the tone for each line as well as for the text as a whole. The scripts will print the output to the console in a neater format. The image recognition does the same but takes an URL to an image instead. The last script is the natural language understanding. This is almost the same as the tone analyser, except for that it is more advanced with a few more parameters returned. The Watson services used here were never added to the current version of the game, but could potentially be added to a later version.
-
-```Python
-def toneAnalyser(text, server='https://api.eu-gb.tone-analyzer.watson.cloud.ibm.com'):
-    TONE_API_KEY = os.getenv('TONEANALYSERAPI')
-    tone_analyser = ToneAnalyzerV3(version='2020-04-27',authenticator=IAMAuthenticator(TONE_API_KEY))
-    tone_analyser.set_service_url(server)
-    tone_analysis = tone_analyser.tone( {'text': text}, content_type='application/json').get_result()
-    
-    documentTone = [(i["tone_name"],i["score"]) for i in tone_analysis["document_tone"]["tones"]]
-    #sentenceTone = tone_analysis["sentences_tone"]  # Returns the tone for each sentence
-   
-    def sortTones(lst):
-        lst.sort(key = lambda x: x[1], reverse=True)  
-        return lst
-    return sortTones(documentTone)
-
-```
-The function fetches the API key from the enviroment file. It will then create an instance of the ToneAnalyzer which is a part of the IBM Watson python package.
-
-The folder also contains a very simple batch script to install the required pip packages on windows.
-
-
-## Coding Challenge
-There are three main parts of the backend of the coding challenge. The coding blocks and how they work, the game area, and the memory and program management.
-### GameAreaGrid.cs
-This is the core of the game. The class will create the map onto the canvas for the player to see. This is done by converting the map which is written with characters into a two-dimensional array of structs. The structs keep track of the transforms for each cell and what type of cell it is. 
-```C#
-private struct GridStruct
-{
-    public Type type;
-    public Transform grid;
-    public Transform content;
-};
-```
-The class also keeps track of the fish position and direction. 
-
-To do any operation you would need to call the CodingAreaInstruction function with the instruction type as the argument. To add new behavior for example to pick up items, you would have to add a new instruction to the enum and create an implementation of it inside the function. 
-
-### CodingArea.cs
-This class keeps track of the execution of the program the player creates. When the start button is pressed, it runs the ButtonStart function. This will first check if it is a valid build. If it succeeds it will then start traversing the start-block which it has a reference to.
-
-The coding area also keeps track of the variables that are available to the player. The blocks can access these by using the GetVar and SetVar functions. Currently, the values are limited to be between 0 and 99. This can easily be changed in the SetVar function if necessary. 
-
-The CodingArea class also keeps track of the return stack. This is used for blocks with scopes. These will add their position to the stack so that when a block has no block underneath to call, it will return back to that same location. If the stack is empty it will have to return back to the start. 
-```C#
-public void AddReturn(Transform t)
-{
-    scopeReturns.Push(t);
-}
-
-public Transform PopReturn()
-{
-    if (scopeReturns.Count > 0)
-        return scopeReturns.Pop();
-    else
-        throw new Exception();
-}
-```
-It is also worth mentioning that the CodingArea script is linked very closely to the StartButton object, as it uses this object as a kind of connection between the blocks and the backend.  
-
-### How to add new blocks (Blocks.cs)
-The easiest way to create new blocks is to modify a copy of one of the old ones. All the blocks inherit from the Blocks class and would all need to have their own implementation of the traverse function. The block function also has a lot of functions that can be overloaded to customise the behavior of the block.  An example of this is for example BlockRays(bool). This will make it possible to make certain parts of your new block interactable. 
-
-If you want to make a block with a scope you would need sure to override the GetSizeHeigthBelow and the BroadcastSize, so that the two functions include the size of the scope as well, and also the SetBelow, so that you would be able to choose to either add the next block into the scope or after. 
-
-The block class also contains a few helper functions, for example, the GetDDVar which takes in the dropdown menu transform as an argument, and returns the string which is currently selected. 
 
