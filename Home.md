@@ -138,23 +138,6 @@ Another great feature of Cloudant is its REST HTTP API. This means Cloudant can 
 
 <img src="https://github.com/ej3517/DeeperThanBlue/blob/master/Images/appstruct.png" width="500">
 
-#### Database classes:
-##### Question database
-
-| Module |         Questions         |  Difficulty | Number Question | Answer 1 | Answer 2  | Answer 3 |
-|:------:|:-------------------------:|:-----------:|:---------------:|----------|-----------|----------|
-| French | How do you say a canvas ? | Easy / Hard |        3        | toile    | sac       | cave     | 
-
-##### User account data 
-| User |      Email    | Password | School | Classes | Highest score | Modules signed up |
-|:----:|:-------------:|:--------:|:------:|:-------:|:-------------:|:-----------------:|
-| jmb  | jmb@mail.com  |   fakeP  |  ICL   |   EEE   |      24       |  {ENG, MAT, SCI}  |
-
-##### Teacher account data 
-| User |     Email    | Password | School |   Classes  | Modules taught | 
-|:----:|:------------:|:--------:|:------:|:----------:|:--------------:|
-| tom  | tom@mail.com |  fakeT   |   ICL  | {EEE, BIO} |   {ENG, MAT}   |
-
 #### Backend programming language - Node.js 
 
 Another decision taken was the language and asynchronous event driven runtime chosen to program the server. 
@@ -285,6 +268,23 @@ An example can be seen here:
             }
         }
 ```
+
+#### Database classes:
+##### Question database
+
+| Module |         Questions         |  Difficulty | Number Question | Answer 1 | Answer 2  | Answer 3 |
+|:------:|:-------------------------:|:-----------:|:---------------:|----------|-----------|----------|
+| French | How do you say a canvas ? | Easy / Hard |        3        | toile    | sac       | cave     | 
+
+##### User account data 
+| User |      Email    | Password | School | Classes | Highest score | Modules signed up |
+|:----:|:-------------:|:--------:|:------:|:-------:|:-------------:|:-----------------:|
+| jmb  | jmb@mail.com  |   fakeP  |  ICL   |   EEE   |      24       |  {ENG, MAT, SCI}  |
+
+##### Teacher account data 
+| User |     Email    | Password | School |   Classes  | Modules taught | 
+|:----:|:------------:|:--------:|:------:|:----------:|:--------------:|
+| tom  | tom@mail.com |  fakeT   |   ICL  | {EEE, BIO} |   {ENG, MAT}   |
 
 ## Arcade game
 
