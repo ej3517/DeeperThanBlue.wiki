@@ -1,9 +1,9 @@
 |Date| What is being tested | Any problems encountered|
 |---|---|---| 
 |Watson/IBM Cloud| 
-|---|How well does Watson translator API work|Tested on NodeRED but found that the time taken for translation is too long for it to be feasible for playing during the game|
-|---|How well does Watson speech to text work|Tested in Unity but found that the accuracy was low on short sentences as well as the response time being slightly long for an arcade game|
-| |How well does Watson text to speech work|Tested in Unity and found that the response is clear and easy to understand, however, Mathematical formulas come out distorted|
+|04/05/2020|How well does Watson translator API work|Tested on NodeRED but found that the time taken for translation is too long for it to be feasible for playing during the game|
+|05/05/2020|How well does Watson speech to text work|Tested in Unity but found that the accuracy was low on short sentences as well as the response time being slightly long for an arcade game|
+|06/05/2020|How well does Watson text to speech work|Tested in Unity and found that the response is clear and easy to understand, however, Mathematical formulas come out distorted|
 |Database| 
 |---|MongoDB and node.js CRUD app's ability to process post, get, put and post requests with the EJS interface| Worked fine, small problem with MongoDB collections but fixed with replacing the old collection|
 |Website|
