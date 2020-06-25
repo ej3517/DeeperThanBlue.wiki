@@ -805,8 +805,9 @@ MongoDB is suitable but doesn't have a good HTTP REST API and because of that, i
 
 #### Unity
 * Designed the quiz game : the question appear with a timer when the fish hits a shell.
-* tuned the score update and the fish state with the player answer.
+* Tuned the score update and the fish state with the player answer.
 * Added the loop block and fixed so that the size changes with the scope length. 
+* Added a profile scene to the game.
 
 #### Web App
 * Implemented basic website on the IBM Cloud Foundry server
@@ -824,6 +825,7 @@ Draft leaflet produced and sent to supervisors for further feedback. Version 1 o
 * Design a continuous scrolling background (animation)
 * Change the design of the game, choose the final sprites for the game
 * Added the variable blocks and block spawning
+* Designed the Highscores window in the profile scene
 
 
 #### WebApp 
@@ -847,6 +849,7 @@ Draft leaflet produced and sent to supervisors for further feedback. Version 1 o
 #### Unity
 * Used the loading page to fetch the question from the database and then use the data to update the quiz game.
 * Added menus and pop-up boxes to the coding game
+* Designed the Statistics window in the profile scene, and perfectioned the reset option.
 
 #### Web App 
 * Website: 
@@ -863,6 +866,7 @@ Draft leaflet produced and sent to supervisors for further feedback. Version 1 o
 * Leaderboard:
   * Added the Leaderboard UI 
   * Matched module and school queries to fill leaderboard entries for TOP 10 students on each module
+* Added the Login scene
 * Cloudant Interface:
   * Implemented the ```CloudantInterface.cs``` container and processed the JSON string data into a C# object to be used by the ```QuizGameController.cs```
 * Fixed bugs and improved the overall player experience. 
