@@ -596,6 +596,7 @@ The personal profile is implemented as a separate scene, that is loaded from the
 The right part is the menu, that is a window always active (i.e. visible in the scene). The buttons are used to control the other windows that appear and disappear on the right, making sure that only one window is active at the same time. This is done in```profileButtonHandler.cs```.
 
 #### Highscores
+The code ```myHighscoreTable.cs``` stores and displays the best scores. These are stored in an ordered list containing the 10 best scores and the date and time when these were performed. Code is also added to deal with the cases when the list is empty and needs to be initialised. This would happen before the user has started playing and whenever he decides to reset its information. 
 
 #### Statistics
 The codes ```PieGraph.cs```  and ```PieGraphQ.cs``` produce the pie graph for the win/lose statistics and for the questions respectively. The graphs are displayed by instantiating the wedges with the correct amplitude (based on the percentage that is to be represented) and rotation (based on the amplitude of the previous wedges). The data for the charts is retrieved from PlayerPrefs with the keys _timesWon_ and _timesLost_, _timesRight_ and _timesWrong_.
@@ -607,7 +608,7 @@ The method **SetString** is used to set the value of the preference identified b
 
 The keys that are used are _timesWon_ and _timesLost_ for information on whether a player has scored more than 50, _timesRight_ and _timesWrong_ for the number of times one answered correctly or wrongly to the questions. 
 
-The key _highscoreTable_ stores (as a json) an object **Highscores** that is a list of highscore entries (each containing information on the score + the date and time this was performed). The reason why the list can not be used directly is that only a single object can be transformed into a json. The problem is easily solved by creating the object **Highscores** that only comprises of the highscores entry list. To illustrate this, a piece of code from ```myHighscoreTable.cs``` is shown below:
+The key _highscoreTable_ stores (as a json) an object **Highscores** that is a list of highscore entries (each containing information on the score + the date and time when this was performed). The reason why the list can not be used directly is that only a single object can be transformed into a json. The problem is easily solved by creating the object **Highscores** that only comprises of the highscores entry list. To illustrate this, a piece of code from ```myHighscoreTable.cs``` showing the structures discussed is shown below:
 
 ```c#
     private class Highscores{
