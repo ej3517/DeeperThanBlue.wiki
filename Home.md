@@ -807,7 +807,7 @@ MongoDB is suitable but doesn't have a good HTTP REST API and because of that, i
 * Designed the quiz game : the question appear with a timer when the fish hits a shell.
 * Tuned the score update and the fish state with the player answer.
 * Added the loop block and fixed so that the size changes with the scope length. 
-* Added a profile scene to the game.
+* Added a Profile scene.
 
 #### Web App
 * Implemented basic website on the IBM Cloud Foundry server
