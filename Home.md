@@ -100,10 +100,6 @@ Based on discussions with our supervisor, the game could include the following:
 
 ### Initial implementation: Language questions - 20/05/2020
 
-<img src="https://github.com/ej3517/DeeperThanBlue/blob/nl1117/wiki.jpeg" width="250">
-
-Image above shows the use cases and their respective solutions.
-
 1. Database stores questions inputted from a webpage and translates using the Watson language translator API. MongoDB atlas is the database that is being used.
 2. Upon the game asking for a translation, unity records the voice, which is converted to text (with watson services and nodered).
 3. the transcription is assessed by comparing it to what has been stored in the database. It is then indicated whether the player is correct.
@@ -116,28 +112,10 @@ Image above shows the use cases and their respective solutions.
 * MongoDB lite wasn't appropriate for our use: problems encountered with hosting on a public domain
 
 ### Changed implementation - 04/06/2020
- [insert new diagram]
 * Not using Watson
 * Using IBM Cloud Foundry technologies: Database is now stored using IBM Cloudant and the user interface is now deployed on IBM Bluemix.
 
 **Added feature**: enables several profiles which can play and track points for the leaderboard.
-
-### Database classes:
-#### Question database
-
-| Module |         Questions         |  Difficulty | Number Question | Answer 1 | Answer 2  | Answer 3 |
-|:------:|:-------------------------:|:-----------:|:---------------:|----------|-----------|----------|
-| French | How do you say a canvas ? | Easy / Hard |        3        | toile    | sac       | cave     | 
-
-#### User account data 
-| User |      Email    | Password | School | Classes | Highest score | Modules signed up |
-|:----:|:-------------:|:--------:|:------:|:-------:|:-------------:|:-----------------:|
-| jmb  | jmb@mail.com  |   fakeP  |  ICL   |   EEE   |      24       |  {ENG, MAT, SCI}  |
-
-#### Teacher account data 
-| User |     Email    | Password | School |   Classes  | Modules taught | 
-|:----:|:------------:|:--------:|:------:|:----------:|:--------------:|
-| tom  | tom@mail.com |  fakeT   |   ICL  | {EEE, BIO} |   {ENG, MAT}   |
 
 [Back to contents](#Contents)
 
@@ -182,6 +160,23 @@ Nevertheless, our team decided to choose Cloudant. Cloudant has a similar NoSQL 
 Another great feature of Cloudant is its REST HTTP API. This means Cloudant can be used as a serverless database, processing data CRUD requests directly at the database location. This facilitated the game development as new highscores and queries from the player would not require any server request. One can visualise the application structure in the image below. 
 
 <img src="https://github.com/ej3517/DeeperThanBlue/blob/master/Images/appstruct.png" width="500">
+
+#### Database classes:
+##### Question database
+
+| Module |         Questions         |  Difficulty | Number Question | Answer 1 | Answer 2  | Answer 3 |
+|:------:|:-------------------------:|:-----------:|:---------------:|----------|-----------|----------|
+| French | How do you say a canvas ? | Easy / Hard |        3        | toile    | sac       | cave     | 
+
+##### User account data 
+| User |      Email    | Password | School | Classes | Highest score | Modules signed up |
+|:----:|:-------------:|:--------:|:------:|:-------:|:-------------:|:-----------------:|
+| jmb  | jmb@mail.com  |   fakeP  |  ICL   |   EEE   |      24       |  {ENG, MAT, SCI}  |
+
+##### Teacher account data 
+| User |     Email    | Password | School |   Classes  | Modules taught | 
+|:----:|:------------:|:--------:|:------:|:----------:|:--------------:|
+| tom  | tom@mail.com |  fakeT   |   ICL  | {EEE, BIO} |   {ENG, MAT}   |
 
 #### Backend programming language - Node.js 
 
@@ -633,12 +628,9 @@ The reset button activates a window on top of the scene (a picture can be found 
 
 Confirming the reset allows to clear the information stored in PlayerPrefs regarding the best scores and statistics on the performance and number of questions correctly answered, without deleting the rest of the information stored in PlayerPrefs (username and password). The code that does this is ```profileButtonHandler.cs``` 
 
-
-
 ## Leaderboard 
 
 The Leaderboard is an important feature in Flappy Fish which allows students to compare their performance with their classmates. Because each student can sign up to different modules. The Leaderboard UI was designed to let students choose which module leaderboard they want to sign up to. 
-
 
 [Back to contents](#Contents)
 
@@ -772,64 +764,61 @@ We described the game that we are changing to since the last meeting we had with
 Following this meeting, we went and further developed the idea (explained in detail in the Idea Development section). After this, we split up tasks to start developing the game.
 
 ### Work done during week
-#### Elliot, Joao and Toby: Unity
-- Designed Flappy bird as a base for the project
-- Added object spawning : trash, speedRing and QuestionBlob
-- Created Multiplayer scripts in case McNamara accepted it to be multiplayer compatible.
-- Started basic work on designing the coding game
-
-
-#### Nikki and Leo: Database
+#### Database
 Used node.js and MongoDB (as suggested by Jon) to create a CRUD app that would allow teachers to set questions. Basic framework used is found on [this website](https://zellwk.com/blog/crud-express-mongodb/). Tried using HTML to make the UI but there was no way of dynamically adding content which is what would be required for the teachers. Hence, used a template engine (embedded JavaScript) to generate the HTML.
 
 No serious problems encountered during the development of the CRUD app but at one point the server couldn't process the post request because of an issue with the MongoDB collection (perhaps because of error in typing the collection name). This was overcome by replacing the faulty collection with a new one.
 
+#### Unity
+* Designed Flappy bird as a base for the project
+* Added object spawning : trash, speedRing and QuestionBlob
+* Created Multiplayer scripts in case McNamara accepted it to be multiplayer compatible.
+* Started basic work on designing the coding game
+
 ### Work for next time:
 * Include Watson Language Translator API such that when the teacher inputs a word to be translated, the translation is done automatically.
+    * Database stores questions inputted from a webpage and translates using the Watson language translator API. MongoDB atlas is the database that is being used.
+    * Upon the game asking for a translation, unity records the voice, which is converted to text (with watson services and nodered).
+    * The transcription is assessed by comparing it to what has been stored in the database. It is then indicated whether the player is correct.
+* Game : spawn obstacles and power-ups in the game scene and change the design to stand out from Flappy Fish.
+
 ## Week 4 - 18/05
 
 ### Work done during week
-#### Nikki and Leo: Database
+#### Database
 From last week, Watson has been integrated with the database and the translations come up automatically on the host website. However, the quality of translations was not always acceptable for the use. For words with several correct translations, Watson would only identify one. For the purposes of teaching children languages, this would not be effective. **Hence, Watson is no longer used to aid the language translation features.** We discussed this with Jon and he agreed that our alternative solution (whereby the teacher would input the correct answers themselves) is more suitable. 
 
-#### Elliot and Toby: Unity
+#### Unity
 - Added the Game Over UI
 - Added a score counter
 - Designed the boat and tuned the relative speed of the fish with respect to the boat. The fish speed is fluctuation according to the objects touched.
 - Added drag and drop blocks to the coding game.
 
-#### Joao: Web App
+#### Web App
 - Started to build web app in Node.js 
 - Looked at hosting solutions for the website
 - Created the first form page without any added functionality 
 
 ## Week 5 - 25/05
-
-### Changes in database:
-After 
+### Work done during week
+#### Database:
 MongoDB is suitable but doesn't have a good HTTP REST API and because of that, it is easier to integrate a serverless database with IBM Cloudant. Moreover, Cloudant is built on open source Apache CouchDB: this means that it is easy to replicate data across different databases. It is logical to use IBM Bluemix to host this website.
 
-### Miscellaneous
-Draft leaflet produced and sent to supervisors for further feedback. Version 1 of the leaflet was modified to reduce the amount of text and include more diagrams for clearer view of how technologies link to each other.
-
-### Work done during week
-#### Elliot and Toby: Unity
+#### Unity
 * Designed the quiz game : the question appear with a timer when the fish hits a shell.
 * tuned the score update and the fish state with the player answer.
 * Added the loop block and fixed so that the size changes with the scope length. 
 
-#### Joao: Web App
+#### Web App
 * Implemented basic website on the IBM Cloud Foundry server
 * Experimented with different databases and did research on which would suit the project better
 
+#### Miscellaneous
+Draft leaflet produced and sent to supervisors for further feedback. Version 1 of the leaflet was modified to reduce the amount of text and include more diagrams for clearer view of how technologies link to each other.
+
 ## Week 6 - 1/06
-
-### Miscellaneous
-* Leaflet changed according to feedback from supervisors and submitted
-* For next week, create an introductory video about the project for McNamara
-
 ### Work done during week
-#### Elliot and Toby: Unity
+#### Unity
 * Tuned the all game :
    * Fish speed / Boat speed / Floating object speed
    * The way the points are gained : distance / easy question / hard question
@@ -838,7 +827,7 @@ Draft leaflet produced and sent to supervisors for further feedback. Version 1 o
 * Added the variable blocks and block spawning
 
 
-#### Joao: WebApp 
+#### WebApp 
 * WebApp MainPage:
   * Added login and register page with redirect to main form 
   * Implemented login with cookie emission
@@ -846,26 +835,30 @@ Draft leaflet produced and sent to supervisors for further feedback. Version 1 o
   * Associated Cloudant to the server App
   * Implemented basic insert and query functions in server on Node.js 
 
+### Miscellaneous
+* Leaflet changed according to feedback from supervisors and submitted
+
+### Work for next week
+#### Miscellaneous
+* Create an introductory video about the project for McNamara
 
 ## Week 7 - 8/06
 
 ### Work done during week
-#### Elliot and Toby: Unity
+#### Unity
 * Used the loading page to fetch the question from the database and then use the data to update the quiz game.
 * Added menus and pop-up boxes to the coding game
 
-
-#### Joao and Leo: Web App 
+#### Web App 
 * Website: 
   * Added side bar for account navigation
   * Added question view form to give user info in regard to submitted questions
 * Database: 
   * Tested database with CURL command line to get better API intuition
 
-
 ## Week 8 - 15/06
-
-#### Elliot, Joao and Toby: Unity
+### Work done during week
+#### Unity
 * Added animation to the game
 * Added music and sound effect
 * Leaderboard:
@@ -875,14 +868,11 @@ Draft leaflet produced and sent to supervisors for further feedback. Version 1 o
   * Implemented the ```CloudantInterface.cs``` container and processed the JSON string data into a C# object to be used by the ```QuizGameController.cs```
 * Fixed bugs and improved the overall player experience. 
 
-#### Joao and Leo: WebApp 
+#### WebApp 
 * Added dynamic module registering to the database
 * Fixed minor bugs throughout the App 
 
-
 # Record of testing
-
-
 
 # Conclusion
 
@@ -906,7 +896,6 @@ In terms of the economical model of the project there are several options availa
 
 The model of choice will depend on the stage of development of the game. In the initial stages a more simple model such as the advertisement model will be used. However, during later stages any of the other three could be chosen depending on which one is more appropriate given the state of the game.
 
-
 # Sources 
 
 - [IBM older project](https://newsroom.ibm.com/2020-03-05-Sea-Trials-Begin-for-Mayflower-Autonomous-Ships-AI-Captain)
@@ -918,6 +907,3 @@ The model of choice will depend on the stage of development of the game. In the 
 - [Flappy Bird Unity tutorial](https://www.youtube.com/watch?v=b5Wpni9KPik)
 - [Scrolling Background](https://www.youtube.com/watch?v=epRPKFsOPck)
 - [Quiz Game Tutorial](https://learn.unity.com/tutorial/live-session-quiz-game-1)
-
-
-
