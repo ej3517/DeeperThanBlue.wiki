@@ -596,6 +596,7 @@ The personal profile is implemented as a separate scene, that is loaded from the
 #### Highscores
 
 #### Statistics
+The codes ‘’’ PieGraph.cs ’’’  and ’’ PieGraphQ.cs ’’’ produce the pie graph for the win/lose statistics and for the questions respectively. The graphs are displayed by instantiating the wedges with the correct amplitude (based on the percentage that is to be represented) and rotation (based on the amplitude of the previous wedges). The data for the charts is retrieved from PlayerPrefs with the keys _timesWon_ and _timesLost_, _timesRight_ and _timesWrong_.
 
 #### PlayerPrefs
 The information is stored in PlayerPrefs (i.e. in the game) rather than in the database because personal information does not need to be shared with anyone else, apart from the case when one achieves a particularly good result, in which case this is likely to be included in the Leaderboard. Moreover, using playerPrefs is much less expensive in terms of computational effort when compared to sending data to the cloud.
