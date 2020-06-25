@@ -603,8 +603,23 @@ The codes ```PieGraph.cs```  and ```PieGraphQ.cs``` produce the pie graph for th
 #### PlayerPrefs
 The information is stored in PlayerPrefs (i.e. in the game) rather than in the database because personal information does not need to be shared with anyone else, apart from the case when one achieves a particularly good result, in which case this is likely to be included in the Leaderboard. Moreover, using playerPrefs is much less expensive in terms of computational effort when compared to sending data to the cloud.
 
-The method **SetString** is used to set the value of the preference identified by the chosen key. The keys that are used are _timesWon_ and _timesLost_ for information on whether a player has scored more than 50, _timesRight_ and _timesWrong_ for the number of times one answered correctly or wrongly to the questions.
-The method **Save** writes all the modified preferences to disk.
+The method **SetString** is used to set the value of the preference identified by the chosen key. The method **Save** writes all the modified preferences to disk.
+
+The keys that are used are _timesWon_ and _timesLost_ for information on whether a player has scored more than 50, _timesRight_ and _timesWrong_ for the number of times one answered correctly or wrongly to the questions. 
+
+The key _highscoreTable_ stores (as a json) an object **Highscores** that is a list of highscore entries (each containing information on the score + the date and time this was performed). The reason why the list can not be used directly is that only a single object can be transformed into a json. The problem is easily solved by creating the object **Highscores** that only comprises of the highscores entry list. To illustrate this, a piece of code from ```myHighscoreTable.cs``` is shown below:
+
+```c#
+    private class Highscores{
+        public List<HighscoreEntry> highscoreEntryList;
+    }
+
+    [System.Serializable]
+    private class HighscoreEntry{
+        public int score;
+        public string date;
+    }
+```
 
 ### Reset
 The reset button activates a window on top of the scene (a picture can be found at the end of the subsection), where one can choose to preserve the information and go back to the menu, or reset its data.
