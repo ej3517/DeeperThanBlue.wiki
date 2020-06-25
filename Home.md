@@ -877,10 +877,9 @@ The model of choice will depend on the stage of development of the game. In the 
 
  - IBM, 2020. Sea Trials Begin For Mayflower Autonomous Ship's 'AI Captain'. [online] IBM News Room. Available at: [https://newsroom.ibm.com/2020-03-05-Sea-Trials-Begin-for-Mayflower-Autonomous-Ships-AI-Captain>](https://newsroom.ibm.com/2020-03-05-Sea-Trials-Begin-for-Mayflower-Autonomous-Ships-AI-Captain)
 - Jabrils, 2019. Making AI App To Save Lives. [online] YouTube. Available at: [https://www.youtube.com/watch?v=E-uk9DtcOS8](https://www.youtube.com/watch?v=E-uk9DtcOS8)
-- Clarke, T., 2019. How To Use Git: Operations And Core Concepts. [online] GitHub. Available at: (https://github.com/tomcl/HowToUseGitTJWC)[https://github.com/tomcl/HowToUseGitTJWC]
-- [Weather API](https://openweathermap.org/current)
-- [Unity web GET](https://docs.unity3d.com/ScriptReference/WWW.html)
-- [Github IBM examples with Watson and more](https://github.com/johnwalicki?tab=repositories)
-- [Flappy Bird Unity tutorial](https://www.youtube.com/watch?v=b5Wpni9KPik)
-- [Scrolling Background](https://www.youtube.com/watch?v=epRPKFsOPck)
-- [Quiz Game Tutorial](https://learn.unity.com/tutorial/live-session-quiz-game-1)
+- Clarke, T., 2019. How To Use Git: Operations And Core Concepts. [online] GitHub. Available at: [https://github.com/tomcl/HowToUseGitTJWC](https://github.com/tomcl/HowToUseGitTJWC)
+- Unity Technologies, 2020. Unity Documentation. [online] Docs.unity3d.com. Available at: [https://docs.unity3d.com/Manual/index.html](https://docs.unity3d.com/Manual/index.html)
+- Walicki, J., 2020. Node-RED Tutorials. [online] GitHub. Available at: [https://github.com/johnwalicki?tab=repositories](https://github.com/johnwalicki?tab=repositories)
+- Code Monkey, 2019. Making Flappy Bird In Unity 2019 (Complete Unity Tutorial For Beginners). [online] YouTube. Available at: [https://www.youtube.com/watch?v=b5Wpni9KPik](https://www.youtube.com/watch?v=b5Wpni9KPik)
+- Charger Games, 2018. Unity 2D Infinite Scrolling Background ( For Endless Runner Games ). [online] YouTube. Available at: [https://www.youtube.com/watch?v=epRPKFsOPck](https://www.youtube.com/watch?v=epRPKFsOPck)
+- Unity Technologies, 2019. Recorded Video Session: Quiz Game 1 - Unity Learn. [online] Unity Learn. Available at: [https://learn.unity.com/tutorial/live-session-quiz-game-1](https://learn.unity.com/tutorial/live-session-quiz-game-1)
