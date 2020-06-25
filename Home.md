@@ -1,7 +1,7 @@
-[//]: # (This may be the most platform independent comment)
+[//]: # (This may be the most platform independent comment
 Welcome to the DeeperThanBlue wiki!
 
-This page host the pitch, and directs you to all the project documentation.
+This page host the pitch, and directs you to all the project documentation.)
 
 # Contents
 
