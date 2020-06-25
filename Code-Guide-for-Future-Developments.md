@@ -398,7 +398,25 @@ The scrips in this folder are based on the unity networking tutorials created by
 
 
 ## Watson Python Scripts
-The folder with Watson Python scripts was created to try out the Watson APIs in an easy environment. There are three separate APIs tested. The first one being the tone analyser. That will take the text and return a JSON with the tone for each line as well as for the text as a whole. The scripts will print the output to the console in a neater format. The image recognition does the same but takes an URL to an image instead. The last script is the natural language understanding. This is almost the same as the tone analyser, except for that it is more advanced with a few more parameters returned. The Watson services used here were never added to the current version of the game, but could potentially be added to a later version. 
+The folder with Watson Python scripts was created to try out the Watson APIs in an easy environment. There are three separate APIs tested. The first one being the tone analyser. That will take the text and return a JSON with the tone for each line as well as for the text as a whole. The scripts will print the output to the console in a neater format. The image recognition does the same but takes an URL to an image instead. The last script is the natural language understanding. This is almost the same as the tone analyser, except for that it is more advanced with a few more parameters returned. The Watson services used here were never added to the current version of the game, but could potentially be added to a later version.
+
+```Python
+def toneAnalyser(text, server='https://api.eu-gb.tone-analyzer.watson.cloud.ibm.com'):
+    TONE_API_KEY = os.getenv('TONEANALYSERAPI')
+    tone_analyser = ToneAnalyzerV3(version='2020-04-27',authenticator=IAMAuthenticator(TONE_API_KEY))
+    tone_analyser.set_service_url(server)
+    tone_analysis = tone_analyser.tone( {'text': text}, content_type='application/json').get_result()
+    
+    documentTone = [(i["tone_name"],i["score"]) for i in tone_analysis["document_tone"]["tones"]]
+    #sentenceTone = tone_analysis["sentences_tone"]  # Returns the tone for each sentence
+   
+    def sortTones(lst):
+        lst.sort(key = lambda x: x[1], reverse=True)  
+        return lst
+    return sortTones(documentTone)
+
+```
+The function fetches the API key from the enviroment file. It will then create an instance of the ToneAnalyzer which is a part of the IBM Watson python package.
 
 The folder also contains a very simple batch script to install the required pip packages on windows.
 
