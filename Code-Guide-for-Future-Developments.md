@@ -420,3 +420,49 @@ The function fetches the API key from the enviroment file. It will then create a
 
 The folder also contains a very simple batch script to install the required pip packages on windows.
 
+
+## Coding Challenge
+There are three main parts of the backend of the coding challenge. The coding blocks and how they work, the game area, and the memory and program management.
+### GameAreaGrid.cs
+This is the core of the game. The class will create the map onto the canvas for the player to see. This is done by converting the map which is written with characters into a two-dimensional array of structs. The structs keep track of the transforms for each cell and what type of cell it is. 
+```C#
+private struct GridStruct
+{
+    public Type type;
+    public Transform grid;
+    public Transform content;
+};
+```
+The class also keeps track of the fish position and direction. 
+
+To do any operation you would need to call the CodingAreaInstruction function with the instruction type as the argument. To add new behavior for example to pick up items, you would have to add a new instruction to the enum and create an implementation of it inside the function. 
+
+### CodingArea.cs
+This class keeps track of the execution of the program the player creates. When the start button is pressed, it runs the ButtonStart function. This will first check if it is a valid build. If it succeeds it will then start traversing the start-block which it has a reference to.
+
+The coding area also keeps track of the variables that are available to the player. The blocks can access these by using the GetVar and SetVar functions. Currently, the values are limited to be between 0 and 99. This can easily be changed in the SetVar function if necessary. 
+
+The CodingArea class also keeps track of the return stack. This is used for blocks with scopes. These will add their position to the stack so that when a block has no block underneath to call, it will return back to that same location. If the stack is empty it will have to return back to the start. 
+```C#
+public void AddReturn(Transform t)
+{
+    scopeReturns.Push(t);
+}
+
+public Transform PopReturn()
+{
+    if (scopeReturns.Count > 0)
+        return scopeReturns.Pop();
+    else
+        throw new Exception();
+}
+```
+It is also worth mentioning that the CodingArea script is linked very closely to the StartButton object, as it uses this object as a kind of connection between the blocks and the backend.  
+
+### How to add new blocks (Blocks.cs)
+The easiest way to create new blocks is to modify a copy of one of the old ones. All the blocks inherit from the Blocks class and would all need to have their own implementation of the traverse function. The block function also has a lot of functions that can be overloaded to customise the behavior of the block.  An example of this is for example BlockRays(bool). This will make it possible to make certain parts of your new block interactable. 
+
+If you want to make a block with a scope you would need sure to override the GetSizeHeigthBelow and the BroadcastSize, so that the two functions include the size of the scope as well, and also the SetBelow, so that you would be able to choose to either add the next block into the scope or after. 
+
+The block class also contains a few helper functions, for example, the GetDDVar which takes in the dropdown menu transform as an argument, and returns the string which is currently selected. 
+
