@@ -14,7 +14,7 @@ This page host the pitch, and directs you to all the project documentation.
    5. [Final idea development](#Final-idea-development)
 3. [Final solution implementation and build](#Final-solution-implementation-and-build)
    1. [Database](#Database)
-   2. [Website and Backend decision making](#Website-and-Backend-decision-making)
+   2. [Website and Backend](#Website-and-Backend)
    3. [Data Controller](#Data-Controller)
    4. [Arcade game](#Arcade-game)
    5. [Coding game](#Coding-game)
@@ -97,30 +97,7 @@ Based on discussions with our supervisor, the game could include the following:
 
 # Final solution implementation and build
 
-## Database
-
-### Initial implementation: Language questions - 20/05/2020
-
-1. Database stores questions inputted from a webpage and translates using the Watson language translator API. MongoDB atlas is the database that is being used.
-2. Upon the game asking for a translation, unity records the voice, which is converted to text (with watson services and nodered).
-3. the transcription is assessed by comparing it to what has been stored in the database. It is then indicated whether the player is correct.
-   
-**Problems identified when developing this implementation:**
-* Watson tested and found to be inaccurate.
-* Watson gives only one translation for a word/phrase which may have different translations.For example, if an English phrase has 2 English translations, on one of these translation would be seen as correct.
-* The teacher does not have control over which translation to present to the students.
-* Would need for a different way to add other subjects (for example, the previous method would not work for inputting maths questions since Watson would not be used)
-* MongoDB lite wasn't appropriate for our use: problems encountered with hosting on a public domain
-
-### Changed implementation - 04/06/2020
-* Not using Watson
-* Using IBM Cloud Foundry technologies: Database is now stored using IBM Cloudant and the user interface is now deployed on IBM Bluemix.
-
-**Added feature**: enables several profiles which can play and track points for the leaderboard.
-
-[Back to contents](#Contents)
-
-## Website and Backend decision making 
+## Website and Backend 
 
 The website for this application served the important purpose of providing a platform for the teachers to submit new material which will be accessed by the students in the game and offer feedback on their performance and participation. 
 The most pressing decisions focused on:
