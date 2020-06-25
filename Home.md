@@ -30,8 +30,6 @@ As a project started in the midst of a quarantine due to COVID-19, we realised t
 <br />
 
 **Additional Resources:**
-* **A general overview and showcase of the game can be found here:**
-[Arcade Game](https://github.com/ej3517/DeeperThanBlue/wiki/Arcade-game). 
 
 * **An in-depth description and guide for future developments of the code can be found here:**
 [Code guide for future developments](https://github.com/ej3517/DeeperThanBlue/wiki/Code-Guide-for-Future-Developments). 
