@@ -886,8 +886,7 @@ Draft leaflet produced and sent to supervisors for further feedback. Version 1 o
 |Date| What is being tested | Any problems encountered|
 |---|---|---|  
 |08/06/2020|MongoDB and node.js CRUD app's ability to process post, get, put and post requests with the EJS interface| Worked fine, small problem with MongoDB collections but fixed with replacing the old collection|
-|12/06/20|What is being tested: Using Node.js and EJS in conjunction to make a dynamic interface| Any problems encountered:
-No problems encountered at current stage of development, potential future rework required in case of increase of users.|
+|12/06/20|What is being tested: Using Node.js and EJS in conjunction to make a dynamic interface| Any problems encountered: No problems encountered at current stage of development, potential future rework required in case of increase of users.|
 
 ### Game/Unity
 |Date| What is being tested | Any problems encountered|
