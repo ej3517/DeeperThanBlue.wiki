@@ -875,9 +875,7 @@ The model of choice will depend on the stage of development of the game. In the 
 
 # Sources 
 
-IBM, 2020. Sea Trials Begin For Mayflower Autonomous Ship's 'AI Captain'. [online] IBM News Room. Available at: [https://newsroom.ibm.com/2020-03-05-Sea-Trials-Begin-for-Mayflower-Autonomous-Ships-AI-Captain>](https://newsroom.ibm.com/2020-03-05-Sea-Trials-Begin-for-Mayflower-Autonomous-Ships-AI-Captain) [Accessed 25 June 2020].
-
-- [IBM older project](https://newsroom.ibm.com/2020-03-05-Sea-Trials-Begin-for-Mayflower-Autonomous-Ships-AI-Captain)
+ - IBM, 2020. Sea Trials Begin For Mayflower Autonomous Ship's 'AI Captain'. [online] IBM News Room. Available at: [https://newsroom.ibm.com/2020-03-05-Sea-Trials-Begin-for-Mayflower-Autonomous-Ships-AI-Captain>](https://newsroom.ibm.com/2020-03-05-Sea-Trials-Begin-for-Mayflower-Autonomous-Ships-AI-Captain)
 - [UNITY EXAMPLE - HOW TO SIMULATE AND TRAIN AN IMAGE SET WITH UNITY](https://www.youtube.com/watch?v=E-uk9DtcOS8) 
 - [Github Tutorial - Tom Clarke](https://github.com/tomcl/HowToUseGitTJWC)
 - [Weather API](https://openweathermap.org/current)
