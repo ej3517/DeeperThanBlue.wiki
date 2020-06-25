@@ -10,8 +10,9 @@ To do this we will show which folders contain what part of the code and how they
 
  * Repo
    * Main Game
-     * [Managing objects](#arcade-game)
      * [Cloudant Interface](#cloudant-interface)
+     * [Managing objects](#arcade-game)
+     * [Modifying the Coding challenge](#Coding-Challenge)
    * [Multiplayer scripts](#Multiplayer-Scripts)
 
    * [IBM Watson Api](#Watson-Python-Scripts)
