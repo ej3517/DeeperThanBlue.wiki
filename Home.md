@@ -570,10 +570,6 @@ The map file can currently contain the following symbols to specify the state of
 
 When the user hits the play button in the coding area, the button will fire off events as it traverses the program. These events will be caught by the game area which will update the grid. 
 
-### Game Score
-
-### Game Over UI
-
 [Back to top](#Contents)
 
 ## Profile and leaderboard
