@@ -510,7 +510,7 @@ The disadvantage of using blocks to code is that it is quite difficult to implem
 The conclusion was to go for the block approach as the game is targetting KS2 students who most likely have very little coding experience. The aim of the coding challenge is to give them a gentle introduction to the coding principles. 
 
 #### Blocks Area
-[Currently under development]
+The blocks area is the blue area along the bottom. Here the player can see which blocks are available from them to use. To use a block you drag it over to the coding area on the right. When you start dragging a new instance of the block is created.
 
 The blocks use a polymorphic approach so that they can easily link together and be traversed by a single function call. Each program block inherits from the _block_ class. Most blocks have the same implementation of a function, so it will not overload the base class. An example of this is the validate function. As most blocks do not directly depend on another block and the structure will always be valid. 
 
@@ -546,9 +546,9 @@ However, the loop block would need to check if the content of it's loop is valid
 ```
 ![Polymorphism](https://github.com/ej3517/DeeperThanBlue/blob/master/Images/UML_Diagram.png)
 
-<!---
-Write about some blocks and how they are overloaded
--->
+All the blocks have to have an overloaded version of the traverse function. This is because each block has it's own unique properties. The block class and the loop class contain a few more helper functions so that the scope can grow along with its content. To make this work each block will broadcast it's size to the block above. Loop blocks will check if the broadcast comes from the block bellow, or a block within the scope. To make sure nested loops work, the loop block will also broadcast it's size to the block above.
+
+The getParent function is an example of a function that would never be overloaded as each block will always only be connected to a single block above.
 
 #### Coding Area
 
@@ -559,6 +559,8 @@ Blocks can be dragged around and dropped on top of other blocks to link them tog
 The bin is used to remove blocks that are not needed. The user can either drag a single block or a section of blocks on to the bin to delete them. They can also click the bin to have the option to delete all blocks. 
 
 Once the user has built their program they can hit the play button which will always be pointing next to the start block. The start block can neither be moved nor deleted. The first thing that is done is to check if the program is a valid structure. If it is not, the program will not run at all. Each block behaves differently as explained in the block area section above. As the program is traversed each block will send off a different event to be caught by the game area. 
+
+The player can move several blocks at a time by dragging the top block. This was achieved by setting the block as a child of the block they are attached to. This is a feature of Unity where the objects local Coordinates are always in respect of the parent object.
 
 #### Game Area
 The game area is where the user can see the map they need to navigate through. The grid-map is currently being loaded from a file and scaled to fit the given area.
